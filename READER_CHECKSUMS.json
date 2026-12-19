@@ -351,12 +351,12 @@
     },
     {
       "path": "Kourovka1531AUniformLinearBoundForClass/PGroupBridge.lean",
-      "source_sha256": "a31321049c8ff91b84c6809ddd502389c43937f6514e76bcead35dc2a47130e4",
-      "source_lines": 2983,
-      "reader_sha256": "a31321049c8ff91b84c6809ddd502389c43937f6514e76bcead35dc2a47130e4",
-      "reader_lines": 2983,
+      "source_sha256": "d023556e33d7e62a336cb891e6ba43ba978edf826001d33286328bc7353231f5",
+      "source_lines": 2984,
+      "reader_sha256": "d023556e33d7e62a336cb891e6ba43ba978edf826001d33286328bc7353231f5",
+      "reader_lines": 2984,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
-      "dossier_sha256": "94de9f95d381e360a5c84231bbf6356e29883e8a2e4dd0c2cdebd6434ec61ad5",
+      "dossier_sha256": "a31321049c8ff91b84c6809ddd502389c43937f6514e76bcead35dc2a47130e4",
       "dossier_code_sha256": "ae089c82aea5c3cb67909e2fc08c740c557f48e3d7a35802e944ab02ef9a73ae",
       "dossier_doc_slots": [
         [
@@ -699,6 +699,10 @@
           false,
           "decl_doc"
         ]
+      ],
+      "dossier_sha256s": [
+        "a31321049c8ff91b84c6809ddd502389c43937f6514e76bcead35dc2a47130e4",
+        "94de9f95d381e360a5c84231bbf6356e29883e8a2e4dd0c2cdebd6434ec61ad5"
       ]
     },
     {
@@ -2226,10 +2230,10 @@
     },
     {
       "path": "Kourovka1531AUniformLinearBoundForClass/ThreeHalvesLie.lean",
-      "source_sha256": "862d1bd108ac31273768d36dfc3c2aad76fcb9fff51631bd4ba648937d0f0cdf",
-      "source_lines": 3095,
-      "reader_sha256": "862d1bd108ac31273768d36dfc3c2aad76fcb9fff51631bd4ba648937d0f0cdf",
-      "reader_lines": 3095,
+      "source_sha256": "7c1a3f5885f51ce0d42c54cc2bb842b9fcee17a294d1d54647285fdeb87be369",
+      "source_lines": 3096,
+      "reader_sha256": "7c1a3f5885f51ce0d42c54cc2bb842b9fcee17a294d1d54647285fdeb87be369",
+      "reader_lines": 3096,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
       "dossier_sha256": "d30ab1c08f5572fae0c96917ebc25f550ebcda0f3dc868779f4db61697ad18cf",
       "dossier_code_sha256": "d19266546405b691ca9d2f40bebc21023125cebb49093d5899a5640155ab0b55",
@@ -2437,15 +2441,15 @@
       "path": "Kourovka1531AUniformLinearBoundForClass/fidelity.json",
       "source_sha256": "c21a2e582e0d43efb6107d1d5bae3e8cdaf2234f5fae67d6ae46601d73056d77",
       "source_lines": 173,
-      "reader_sha256": "cee2a002f158eec3868a679d8a3f225d85082eda79497711436c5ac6e610320e",
+      "reader_sha256": "5ef170bdb4d8f7b4493ab87cce0205ab18aa56e072c8bd1357a25a00587439d7",
       "reader_lines": 124,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "Kourovka1531AUniformLinearBoundForClass/receipt.json",
-      "source_sha256": "7c64db9ea8698007225ab1dae246a6ff43f4df39b3849bd518b554752104d650",
+      "source_sha256": "76d9b78ddc95a41aa4195eb35a7b5228bf5c92734d96419f8c1edd624f032278",
       "source_lines": 5021,
-      "reader_sha256": "4d459d11d792530bdccd0233f176da22b042a68c52507cea96942f65eee790c8",
+      "reader_sha256": "2f4a49a395b70697e4b009233216099f6bd75f6be57e7b996ba1ac82ba658067",
       "reader_lines": 4901,
       "summary": "standalone reader metadata export"
     },

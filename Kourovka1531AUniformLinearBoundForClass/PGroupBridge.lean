@@ -38,8 +38,9 @@ Finite p-group to Z_{>=0}^d-graded alternating Lie ring bridge (class-bound and 
         Second Isomorphism Theorem => ∑_{i < c} finrank (range (adW x i)) ≤ n,
         hence finrank (ZMod p) (range (adTot x)) ≤ n for every x ∈ S.
 
-    Step 2 (Minimal generating subset + lexicographic content filtration -> GradedLieRing d):
-      Choose a minimal-length generating list gs in S reaching W (c - 1) ≠ 0 (length d).
+    Step 2 (Minimal bracket-witness subset + lexicographic content filtration -> GradedLieRing d):
+      Choose a minimal-length list gs from S supporting a nonzero degree-c bracket tree
+      in W (c - 1) ≠ 0 (length d; gs need not generate G).
       Order Content d lexicographically within each ordinary degree and form the
       associated graded Lie ring L with pieces F_le α ⧸ F_lt α.
       * Taking the lex-least α* of degree c with F_le α* ≠ ⊥ yields a nonzero
