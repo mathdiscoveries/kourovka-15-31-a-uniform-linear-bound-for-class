@@ -1,0 +1,2482 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, `dossier_code_sha256` equals the normalized Lean code SHA-256 of the shipped file under the rule above, and matches `receipt.json` `per_file_code_signatures[path].code_sha256` for audited proof-library files listed in that map (specification files such as `Challenge.lean` are not listed in `per_file_code_signatures` and are verified directly by normalizing the shipped file). In verification receipts and fidelity manifests, `sources_sha256` hashes the shipped `.lean` source files, whereas `source_doc_sha256` (when present) hashes the shipped `source_doc` file itself.",
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "source_sha256": "8f221b81245688c631d6803696cf19b3ac3bd42b8cf4719ce2f4ef1acd817ade",
+      "source_lines": 94,
+      "reader_sha256": "71a725ac35c53780622077f6b0b9a24344c9d29ccd1098f9b6688f53a75bd6b5",
+      "reader_lines": 119,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "CITATION.cff",
+      "source_sha256": "113f729c5c43b71445d5fd675379c13877d2602b41d02123d445b4ead65e6b43",
+      "source_lines": 22,
+      "reader_sha256": "c4e4eaec7fb53f74b4debedd8f7ea3071b095068d7e71fbd03e559f71a9f838c",
+      "reader_lines": 21,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "Kourovka1531AUniformLinearBoundForClass/Charge.lean",
+      "source_sha256": "d69c77d1b3fe62e57b3f507a5f9a9ccb813fc1fe9c8b3562d107bbb2edc10b52",
+      "source_lines": 247,
+      "reader_sha256": "d69c77d1b3fe62e57b3f507a5f9a9ccb813fc1fe9c8b3562d107bbb2edc10b52",
+      "reader_lines": 247,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "72b8dbb56096cf3a8bebc1b2dd54a04109da6a636689c1eebadf1c75dd4cd9ce",
+      "dossier_code_sha256": "e68091a5162a784b0eee0fadb1ab82efb315b614c579ece72e0223438a54b540",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          118,
+          false,
+          "decl_doc"
+        ],
+        [
+          158,
+          false,
+          "decl_doc"
+        ],
+        [
+          193,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "Kourovka1531AUniformLinearBoundForClass/Depth.lean",
+      "source_sha256": "e5534b2c51a7cd8f24352fe9ed44a5ca0deed1057327d5c62d280752a0f5e665",
+      "source_lines": 180,
+      "reader_sha256": "e5534b2c51a7cd8f24352fe9ed44a5ca0deed1057327d5c62d280752a0f5e665",
+      "reader_lines": 180,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "1ec747b5a01f470b62c80bf8db3453f390068a98b842d501e37b1de591427b12",
+      "dossier_code_sha256": "ee5a891cfe58b53084cb75a5144f2c94a0e926e5d947d20af3ebaf16dcb41950",
+      "dossier_doc_slots": [
+        [
+          1,
+          false,
+          "mod_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          133,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "Kourovka1531AUniformLinearBoundForClass/NearLinearLie.lean",
+      "source_sha256": "2006e38dc9ead8fd3d141c06edfc57107ed4fe6d519a35e0e3290aaad3016c89",
+      "source_lines": 2805,
+      "reader_sha256": "2006e38dc9ead8fd3d141c06edfc57107ed4fe6d519a35e0e3290aaad3016c89",
+      "reader_lines": 2805,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "45e2cb8f30871c5a3f9e284af3c8a43d0fb8d813e4debae764375ab99dd88af0",
+      "dossier_code_sha256": "8870f5c1d6548d3a9d720bdf75f3bf02a8d5c174de58440eeae8486f13c0e276",
+      "dossier_doc_slots": [
+        [
+          1,
+          false,
+          "mod_doc"
+        ],
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          103,
+          false,
+          "decl_doc"
+        ],
+        [
+          154,
+          false,
+          "decl_doc"
+        ],
+        [
+          156,
+          false,
+          "decl_doc"
+        ],
+        [
+          170,
+          false,
+          "decl_doc"
+        ],
+        [
+          197,
+          false,
+          "decl_doc"
+        ],
+        [
+          338,
+          false,
+          "mod_doc"
+        ],
+        [
+          405,
+          false,
+          "decl_doc"
+        ],
+        [
+          462,
+          false,
+          "decl_doc"
+        ],
+        [
+          556,
+          false,
+          "decl_doc"
+        ],
+        [
+          605,
+          false,
+          "decl_doc"
+        ],
+        [
+          718,
+          false,
+          "mod_doc"
+        ],
+        [
+          1071,
+          false,
+          "mod_doc"
+        ],
+        [
+          1071,
+          false,
+          "decl_doc"
+        ],
+        [
+          1074,
+          false,
+          "decl_doc"
+        ],
+        [
+          1079,
+          false,
+          "decl_doc"
+        ],
+        [
+          1162,
+          false,
+          "decl_doc"
+        ],
+        [
+          1189,
+          false,
+          "decl_doc"
+        ],
+        [
+          1201,
+          false,
+          "decl_doc"
+        ],
+        [
+          1218,
+          false,
+          "decl_doc"
+        ],
+        [
+          1300,
+          false,
+          "decl_doc"
+        ],
+        [
+          1302,
+          false,
+          "decl_doc"
+        ],
+        [
+          1304,
+          false,
+          "decl_doc"
+        ],
+        [
+          1501,
+          false,
+          "mod_doc"
+        ],
+        [
+          1501,
+          false,
+          "decl_doc"
+        ],
+        [
+          1580,
+          false,
+          "decl_doc"
+        ],
+        [
+          1617,
+          false,
+          "decl_doc"
+        ],
+        [
+          1680,
+          false,
+          "decl_doc"
+        ],
+        [
+          1696,
+          false,
+          "mod_doc"
+        ],
+        [
+          1753,
+          false,
+          "decl_doc"
+        ],
+        [
+          1784,
+          false,
+          "decl_doc"
+        ],
+        [
+          1815,
+          false,
+          "decl_doc"
+        ],
+        [
+          1968,
+          false,
+          "decl_doc"
+        ],
+        [
+          2012,
+          false,
+          "mod_doc"
+        ],
+        [
+          2012,
+          false,
+          "decl_doc"
+        ],
+        [
+          2083,
+          false,
+          "decl_doc"
+        ],
+        [
+          2118,
+          false,
+          "decl_doc"
+        ],
+        [
+          2523,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "Kourovka1531AUniformLinearBoundForClass/PGroupBounds.lean",
+      "source_sha256": "dbf6eb5423bb9b1845711e16b4af593721255200f0742f74edbbe81cedbbd60b",
+      "source_lines": 274,
+      "reader_sha256": "dbf6eb5423bb9b1845711e16b4af593721255200f0742f74edbbe81cedbbd60b",
+      "reader_lines": 274,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "5883861c3ef90ca178cc9f2869a244524df2e5015d4722a596cce7ec7474f672",
+      "dossier_code_sha256": "274366422a39b2fd54b103eabf495b275ed5809c53aa35f10d13e57b373af503",
+      "dossier_doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          99,
+          false,
+          "decl_doc"
+        ],
+        [
+          116,
+          false,
+          "decl_doc"
+        ],
+        [
+          132,
+          false,
+          "decl_doc"
+        ],
+        [
+          147,
+          false,
+          "decl_doc"
+        ],
+        [
+          181,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "Kourovka1531AUniformLinearBoundForClass/PGroupBridge.lean",
+      "source_sha256": "a31321049c8ff91b84c6809ddd502389c43937f6514e76bcead35dc2a47130e4",
+      "source_lines": 2983,
+      "reader_sha256": "a31321049c8ff91b84c6809ddd502389c43937f6514e76bcead35dc2a47130e4",
+      "reader_lines": 2983,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "94de9f95d381e360a5c84231bbf6356e29883e8a2e4dd0c2cdebd6434ec61ad5",
+      "dossier_code_sha256": "ae089c82aea5c3cb67909e2fc08c740c557f48e3d7a35802e944ab02ef9a73ae",
+      "dossier_doc_slots": [
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          17,
+          false,
+          "mod_doc"
+        ],
+        [
+          111,
+          false,
+          "decl_doc"
+        ],
+        [
+          157,
+          false,
+          "mod_doc"
+        ],
+        [
+          242,
+          false,
+          "mod_doc"
+        ],
+        [
+          244,
+          false,
+          "decl_doc"
+        ],
+        [
+          251,
+          false,
+          "decl_doc"
+        ],
+        [
+          255,
+          false,
+          "decl_doc"
+        ],
+        [
+          267,
+          false,
+          "decl_doc"
+        ],
+        [
+          297,
+          false,
+          "decl_doc"
+        ],
+        [
+          317,
+          false,
+          "decl_doc"
+        ],
+        [
+          332,
+          false,
+          "decl_doc"
+        ],
+        [
+          347,
+          false,
+          "decl_doc"
+        ],
+        [
+          351,
+          false,
+          "decl_doc"
+        ],
+        [
+          374,
+          false,
+          "decl_doc"
+        ],
+        [
+          381,
+          false,
+          "decl_doc"
+        ],
+        [
+          397,
+          false,
+          "decl_doc"
+        ],
+        [
+          411,
+          false,
+          "decl_doc"
+        ],
+        [
+          418,
+          false,
+          "decl_doc"
+        ],
+        [
+          427,
+          false,
+          "decl_doc"
+        ],
+        [
+          477,
+          false,
+          "decl_doc"
+        ],
+        [
+          533,
+          false,
+          "decl_doc"
+        ],
+        [
+          589,
+          false,
+          "decl_doc"
+        ],
+        [
+          695,
+          false,
+          "decl_doc"
+        ],
+        [
+          778,
+          false,
+          "decl_doc"
+        ],
+        [
+          797,
+          false,
+          "decl_doc"
+        ],
+        [
+          799,
+          false,
+          "decl_doc"
+        ],
+        [
+          814,
+          false,
+          "decl_doc"
+        ],
+        [
+          829,
+          false,
+          "decl_doc"
+        ],
+        [
+          903,
+          false,
+          "decl_doc"
+        ],
+        [
+          949,
+          false,
+          "decl_doc"
+        ],
+        [
+          958,
+          false,
+          "decl_doc"
+        ],
+        [
+          1087,
+          false,
+          "mod_doc"
+        ],
+        [
+          1087,
+          false,
+          "decl_doc"
+        ],
+        [
+          1089,
+          false,
+          "decl_doc"
+        ],
+        [
+          1095,
+          false,
+          "decl_doc"
+        ],
+        [
+          1135,
+          false,
+          "decl_doc"
+        ],
+        [
+          1147,
+          false,
+          "decl_doc"
+        ],
+        [
+          1192,
+          false,
+          "decl_doc"
+        ],
+        [
+          1218,
+          false,
+          "decl_doc"
+        ],
+        [
+          1360,
+          false,
+          "decl_doc"
+        ],
+        [
+          1393,
+          false,
+          "decl_doc"
+        ],
+        [
+          1398,
+          false,
+          "decl_doc"
+        ],
+        [
+          1490,
+          false,
+          "mod_doc"
+        ],
+        [
+          1491,
+          false,
+          "decl_doc"
+        ],
+        [
+          1565,
+          false,
+          "decl_doc"
+        ],
+        [
+          1589,
+          false,
+          "decl_doc"
+        ],
+        [
+          1607,
+          false,
+          "decl_doc"
+        ],
+        [
+          1615,
+          false,
+          "decl_doc"
+        ],
+        [
+          1619,
+          false,
+          "decl_doc"
+        ],
+        [
+          1647,
+          false,
+          "decl_doc"
+        ],
+        [
+          1714,
+          false,
+          "decl_doc"
+        ],
+        [
+          1717,
+          false,
+          "decl_doc"
+        ],
+        [
+          1734,
+          false,
+          "decl_doc"
+        ],
+        [
+          1742,
+          false,
+          "decl_doc"
+        ],
+        [
+          1749,
+          false,
+          "decl_doc"
+        ],
+        [
+          1786,
+          false,
+          "decl_doc"
+        ],
+        [
+          1800,
+          false,
+          "decl_doc"
+        ],
+        [
+          1872,
+          false,
+          "decl_doc"
+        ],
+        [
+          1873,
+          false,
+          "decl_doc"
+        ],
+        [
+          1907,
+          false,
+          "decl_doc"
+        ],
+        [
+          1970,
+          false,
+          "decl_doc"
+        ],
+        [
+          2190,
+          false,
+          "decl_doc"
+        ],
+        [
+          2196,
+          false,
+          "decl_doc"
+        ],
+        [
+          2237,
+          false,
+          "decl_doc"
+        ],
+        [
+          2269,
+          false,
+          "decl_doc"
+        ],
+        [
+          2429,
+          false,
+          "mod_doc"
+        ],
+        [
+          2429,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "Kourovka1531AUniformLinearBoundForClass/PGroupSqrtLog.lean",
+      "source_sha256": "ccaf59b6c2863ebf319160737a5bd28c5992a8818b9172a6712c13ed85fee3af",
+      "source_lines": 58,
+      "reader_sha256": "ccaf59b6c2863ebf319160737a5bd28c5992a8818b9172a6712c13ed85fee3af",
+      "reader_lines": 58,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "1af0c8853adcc37dfcbaa25ed40590572a6ba6abf625f7533eedd915c7f41e25",
+      "dossier_code_sha256": "8b3e942ba10f4baca256e616cb875d058e5a338ec9d08dc9d45b6f739d684221",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "Kourovka1531AUniformLinearBoundForClass/RecordsLie.lean",
+      "source_sha256": "c23579d75f575f23de923fae64d7a5f5acaa920186208e8af029ab9fcabce93a",
+      "source_lines": 2845,
+      "reader_sha256": "c23579d75f575f23de923fae64d7a5f5acaa920186208e8af029ab9fcabce93a",
+      "reader_lines": 2845,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "fca808cffc594b865629005fc29d83b183fd746e3f74d854294d720de4bf5da7",
+      "dossier_code_sha256": "4153402185d534ead719d9cc7ce75c083dc6b4a2ff8474dc6ddc747dd66cb228",
+      "dossier_doc_slots": [
+        [
+          1,
+          false,
+          "mod_doc"
+        ],
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          103,
+          false,
+          "decl_doc"
+        ],
+        [
+          154,
+          false,
+          "decl_doc"
+        ],
+        [
+          156,
+          false,
+          "decl_doc"
+        ],
+        [
+          170,
+          false,
+          "decl_doc"
+        ],
+        [
+          197,
+          false,
+          "decl_doc"
+        ],
+        [
+          338,
+          false,
+          "mod_doc"
+        ],
+        [
+          405,
+          false,
+          "decl_doc"
+        ],
+        [
+          462,
+          false,
+          "decl_doc"
+        ],
+        [
+          556,
+          false,
+          "decl_doc"
+        ],
+        [
+          605,
+          false,
+          "decl_doc"
+        ],
+        [
+          718,
+          false,
+          "mod_doc"
+        ],
+        [
+          1071,
+          false,
+          "mod_doc"
+        ],
+        [
+          1071,
+          false,
+          "decl_doc"
+        ],
+        [
+          1074,
+          false,
+          "decl_doc"
+        ],
+        [
+          1079,
+          false,
+          "decl_doc"
+        ],
+        [
+          1162,
+          false,
+          "decl_doc"
+        ],
+        [
+          1189,
+          false,
+          "decl_doc"
+        ],
+        [
+          1201,
+          false,
+          "decl_doc"
+        ],
+        [
+          1218,
+          false,
+          "decl_doc"
+        ],
+        [
+          1300,
+          false,
+          "decl_doc"
+        ],
+        [
+          1302,
+          false,
+          "decl_doc"
+        ],
+        [
+          1304,
+          false,
+          "decl_doc"
+        ],
+        [
+          1501,
+          false,
+          "mod_doc"
+        ],
+        [
+          1501,
+          false,
+          "decl_doc"
+        ],
+        [
+          1598,
+          false,
+          "decl_doc"
+        ],
+        [
+          1635,
+          false,
+          "decl_doc"
+        ],
+        [
+          1698,
+          false,
+          "decl_doc"
+        ],
+        [
+          1714,
+          false,
+          "mod_doc"
+        ],
+        [
+          1788,
+          false,
+          "decl_doc"
+        ],
+        [
+          1819,
+          false,
+          "decl_doc"
+        ],
+        [
+          1850,
+          false,
+          "decl_doc"
+        ],
+        [
+          2003,
+          false,
+          "decl_doc"
+        ],
+        [
+          2047,
+          false,
+          "mod_doc"
+        ],
+        [
+          2047,
+          false,
+          "decl_doc"
+        ],
+        [
+          2054,
+          false,
+          "decl_doc"
+        ],
+        [
+          2115,
+          false,
+          "decl_doc"
+        ],
+        [
+          2143,
+          false,
+          "decl_doc"
+        ],
+        [
+          2560,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "Kourovka1531AUniformLinearBoundForClass/Reuse.lean",
+      "source_sha256": "6433e0e9a823556665f1531028d9ebf8ec6ed93465b870ca3bd0dd4e87564b68",
+      "source_lines": 238,
+      "reader_sha256": "6433e0e9a823556665f1531028d9ebf8ec6ed93465b870ca3bd0dd4e87564b68",
+      "reader_lines": 238,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "091d69357a066c6056625ba81640287af62838af74cd31f58098de6fa060a96a",
+      "dossier_code_sha256": "810a4cbf1a5054eb1545871ee16e59bceae92b44a341511907d8f27b863870c4",
+      "dossier_doc_slots": [
+        [
+          1,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          106,
+          false,
+          "decl_doc"
+        ],
+        [
+          173,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "Kourovka1531AUniformLinearBoundForClass/SqrtLogCore.lean",
+      "source_sha256": "73ef072eb4a479be6b5f891d088b4b42abc62242faa5c4abe22232f267c22053",
+      "source_lines": 318,
+      "reader_sha256": "73ef072eb4a479be6b5f891d088b4b42abc62242faa5c4abe22232f267c22053",
+      "reader_lines": 318,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "9a4b1095e95f8247d4939f16be5911df7485938576a45236a04435eebd2afab4",
+      "dossier_code_sha256": "5dfa834286a370da69483a136ca81eac5499a1f927aea57c5e6ea44cdd46d6be",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "mod_doc"
+        ],
+        [
+          95,
+          false,
+          "decl_doc"
+        ],
+        [
+          97,
+          false,
+          "decl_doc"
+        ],
+        [
+          123,
+          false,
+          "decl_doc"
+        ],
+        [
+          142,
+          false,
+          "decl_doc"
+        ],
+        [
+          167,
+          false,
+          "decl_doc"
+        ],
+        [
+          213,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "Kourovka1531AUniformLinearBoundForClass/SqrtLogCount.lean",
+      "source_sha256": "783a62321c87697e374e5edeb2b3db91913dc90161a1c3933ccb7dc9d392a940",
+      "source_lines": 359,
+      "reader_sha256": "783a62321c87697e374e5edeb2b3db91913dc90161a1c3933ccb7dc9d392a940",
+      "reader_lines": 359,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "a834045b0eeb57978295a53cb2ccd19fef6aca270c3abe91dce8dac3f74a902f",
+      "dossier_code_sha256": "9f2293177f4655b34e001790a79f556082d246a98eeac46804707cc0994757de",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "mod_doc"
+        ],
+        [
+          199,
+          false,
+          "mod_doc"
+        ],
+        [
+          225,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "Kourovka1531AUniformLinearBoundForClass/SqrtLogDefs.lean",
+      "source_sha256": "c9e9583059b6a2dc6d0fa06ede69930773be26e955321c74a08c4bcda39e3b71",
+      "source_lines": 87,
+      "reader_sha256": "c9e9583059b6a2dc6d0fa06ede69930773be26e955321c74a08c4bcda39e3b71",
+      "reader_lines": 87,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "6c7333072bdfab5dc716f49ad4004fd5b6172b4329e497ba576d56c588e7cc0b",
+      "dossier_code_sha256": "6579aa829aa8376569e29679787e83748e982860cd61e776e66fc4c48d851832",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "mod_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "mod_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "Kourovka1531AUniformLinearBoundForClass/SqrtLogEvents.lean",
+      "source_sha256": "d443e3b00340b2a45f8b1fc7f3ab1a2ef2e5402c7bd335a9cf7d0bd183d8e453",
+      "source_lines": 65,
+      "reader_sha256": "d443e3b00340b2a45f8b1fc7f3ab1a2ef2e5402c7bd335a9cf7d0bd183d8e453",
+      "reader_lines": 65,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "c4c8a0c0c0543b9efd38e0c67248cb70ad25333d060425040c21fc0250eb8e69",
+      "dossier_code_sha256": "95696d187e2f14f31980ca4f1e44abe1f2d170497e0d52b4a08f23922a43acb3",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "Kourovka1531AUniformLinearBoundForClass/SqrtLogForest.lean",
+      "source_sha256": "23b4b5dac94d297bfbf89cf8ea81d95b14205f5cbe96a43362ae17c6b44e38e0",
+      "source_lines": 510,
+      "reader_sha256": "23b4b5dac94d297bfbf89cf8ea81d95b14205f5cbe96a43362ae17c6b44e38e0",
+      "reader_lines": 510,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "15240376a98b0d7a5dceee9d8b755923474e07382a3881ab5839149cbeabe5f6",
+      "dossier_code_sha256": "3de8ea43296ef4ab2d3581f0ee47de43f16ac6efddd249681c791225c41bfa82",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          68,
+          false,
+          "mod_doc"
+        ],
+        [
+          74,
+          false,
+          "decl_doc"
+        ],
+        [
+          115,
+          false,
+          "mod_doc"
+        ],
+        [
+          129,
+          false,
+          "decl_doc"
+        ],
+        [
+          141,
+          false,
+          "decl_doc"
+        ],
+        [
+          178,
+          false,
+          "mod_doc"
+        ],
+        [
+          178,
+          false,
+          "decl_doc"
+        ],
+        [
+          182,
+          false,
+          "decl_doc"
+        ],
+        [
+          202,
+          false,
+          "decl_doc"
+        ],
+        [
+          227,
+          false,
+          "decl_doc"
+        ],
+        [
+          248,
+          false,
+          "mod_doc"
+        ],
+        [
+          248,
+          false,
+          "decl_doc"
+        ],
+        [
+          358,
+          false,
+          "decl_doc"
+        ],
+        [
+          409,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "Kourovka1531AUniformLinearBoundForClass/SqrtLogHalve.lean",
+      "source_sha256": "5b6e6fa4add3a37ad0147e38bc4219613bb2d43d24ad64e64c0558e5d9f4693b",
+      "source_lines": 185,
+      "reader_sha256": "5b6e6fa4add3a37ad0147e38bc4219613bb2d43d24ad64e64c0558e5d9f4693b",
+      "reader_lines": 185,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "84e4965b0b335e37f9239952b2775ebe2831d82aceb4aac3cc5054cf451a5b0b",
+      "dossier_code_sha256": "86b113c963ae896d95bbdc0b473a4929225f31d99a3921f0c7c35670c022fd7c",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "Kourovka1531AUniformLinearBoundForClass/SqrtLogLie.lean",
+      "source_sha256": "8db8e05f486f7a12dc67c0f3f3a75f0958215f2ee40e362b73a9621afd7bb21e",
+      "source_lines": 70,
+      "reader_sha256": "8db8e05f486f7a12dc67c0f3f3a75f0958215f2ee40e362b73a9621afd7bb21e",
+      "reader_lines": 70,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "9425fca92c2559d03c96d8ba7c97d76e241ca31b659d8ee8b237c47aa0aa0505",
+      "dossier_code_sha256": "2f191009368552958cfa36c7f3e63f1e6a48e50c4d763cf4e0013794c4d27586",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "Kourovka1531AUniformLinearBoundForClass/SqrtLogLocal.lean",
+      "source_sha256": "97afda49fc5edf1bda93eb33cdfb190f55afbda5c2d24d80f8691678950de2a5",
+      "source_lines": 341,
+      "reader_sha256": "97afda49fc5edf1bda93eb33cdfb190f55afbda5c2d24d80f8691678950de2a5",
+      "reader_lines": 341,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "2844de5519b2de1dc04725f5b07ada50e3f8f80c52bcfb0c4dfeca3d4f6a2713",
+      "dossier_code_sha256": "9ce031bf65e8d31fdcf285889989e5c178ec129b28637bf33a6366901a83694b",
+      "dossier_doc_slots": [
+        [
+          1,
+          false,
+          "mod_doc"
+        ],
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          113,
+          false,
+          "decl_doc"
+        ],
+        [
+          123,
+          false,
+          "decl_doc"
+        ],
+        [
+          129,
+          false,
+          "decl_doc"
+        ],
+        [
+          220,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "Kourovka1531AUniformLinearBoundForClass/SqrtLogPath.lean",
+      "source_sha256": "ed54a3a9631209663be3faef2ce2b67964ce7524d94a3c728b0c8beabc2015a9",
+      "source_lines": 606,
+      "reader_sha256": "ed54a3a9631209663be3faef2ce2b67964ce7524d94a3c728b0c8beabc2015a9",
+      "reader_lines": 606,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "42a37b0d41edfcf9e3d7da187e69062d3f3dee3994c4ac1117682695a4427fdf",
+      "dossier_code_sha256": "757de34bf3c7a0e7fa5f47c26113855d92ca5a52076e7093f7ce2b89401575fb",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "mod_doc"
+        ],
+        [
+          84,
+          false,
+          "mod_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          177,
+          false,
+          "mod_doc"
+        ],
+        [
+          199,
+          false,
+          "mod_doc"
+        ],
+        [
+          226,
+          false,
+          "mod_doc"
+        ],
+        [
+          258,
+          false,
+          "mod_doc"
+        ],
+        [
+          258,
+          false,
+          "decl_doc"
+        ],
+        [
+          263,
+          false,
+          "decl_doc"
+        ],
+        [
+          268,
+          false,
+          "decl_doc"
+        ],
+        [
+          279,
+          false,
+          "decl_doc"
+        ],
+        [
+          285,
+          false,
+          "decl_doc"
+        ],
+        [
+          318,
+          false,
+          "decl_doc"
+        ],
+        [
+          495,
+          false,
+          "mod_doc"
+        ],
+        [
+          495,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "Kourovka1531AUniformLinearBoundForClass/SqrtLogPathHit.lean",
+      "source_sha256": "58384774aeae3ecffdd3c7f1f69d8549853a2546577429d9b24dafabdba5ed45",
+      "source_lines": 204,
+      "reader_sha256": "58384774aeae3ecffdd3c7f1f69d8549853a2546577429d9b24dafabdba5ed45",
+      "reader_lines": 204,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "9b7bd1c36b1955e539ba7512363a39ca7e22d59ce11e6de9a26dc237658651d8",
+      "dossier_code_sha256": "334bb192a8a0320ce808ce91363c345a5cb4809f68a7211adc8c2a56aae507d6",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ],
+        [
+          127,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "Kourovka1531AUniformLinearBoundForClass/SqrtLogTerm.lean",
+      "source_sha256": "853a6caa9c0ea5202900e6a4d92c7938e8e30286a999bc352cfbad8bcb0403bc",
+      "source_lines": 447,
+      "reader_sha256": "853a6caa9c0ea5202900e6a4d92c7938e8e30286a999bc352cfbad8bcb0403bc",
+      "reader_lines": 447,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "213620dd080b1648f3f9bb20b0b424d2c0d3e663f2813969460878ed1a981c10",
+      "dossier_code_sha256": "f22557baed4755d53d97ee3a0ded9101c0e26f220318df55846c02c92e9c257b",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          72,
+          false,
+          "decl_doc"
+        ],
+        [
+          95,
+          false,
+          "decl_doc"
+        ],
+        [
+          157,
+          false,
+          "mod_doc"
+        ],
+        [
+          180,
+          false,
+          "mod_doc"
+        ],
+        [
+          209,
+          false,
+          "mod_doc"
+        ],
+        [
+          228,
+          false,
+          "mod_doc"
+        ],
+        [
+          228,
+          false,
+          "decl_doc"
+        ],
+        [
+          231,
+          false,
+          "decl_doc"
+        ],
+        [
+          235,
+          false,
+          "decl_doc"
+        ],
+        [
+          317,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "Kourovka1531AUniformLinearBoundForClass/SqrtLogTransport.lean",
+      "source_sha256": "033e4483d4c9a472bd23e0b15e6ff6436460937671b95aa050af4db6a394adda",
+      "source_lines": 278,
+      "reader_sha256": "033e4483d4c9a472bd23e0b15e6ff6436460937671b95aa050af4db6a394adda",
+      "reader_lines": 278,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "9ae6319747dc8aa28b83be2a2a2294de8c6757d7bb55b033fc387c47f2a65d19",
+      "dossier_code_sha256": "c3694befb6550f16555feb247502f2eebe058648aacd3fabf79478635f951078",
+      "dossier_doc_slots": [
+        [
+          1,
+          false,
+          "mod_doc"
+        ],
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          102,
+          false,
+          "decl_doc"
+        ],
+        [
+          136,
+          false,
+          "decl_doc"
+        ],
+        [
+          141,
+          false,
+          "decl_doc"
+        ],
+        [
+          157,
+          false,
+          "decl_doc"
+        ],
+        [
+          185,
+          false,
+          "decl_doc"
+        ],
+        [
+          204,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "Kourovka1531AUniformLinearBoundForClass/SubexpFiveLie.lean",
+      "source_sha256": "6f1a11b273eb6fdd4988dcdac1f411533aee81fd46eed4f0d49547ab335d6599",
+      "source_lines": 2816,
+      "reader_sha256": "6f1a11b273eb6fdd4988dcdac1f411533aee81fd46eed4f0d49547ab335d6599",
+      "reader_lines": 2816,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "b7e38271ec49043a63bae105fbbe06220888d99dc6a177f4cc2eed89acce2846",
+      "dossier_code_sha256": "fe0aaa6918aa2bc09125bdd0b6a25f45f4a4a0a4ea6f168e7d0d5b25f81293b6",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          192,
+          false,
+          "decl_doc"
+        ],
+        [
+          212,
+          false,
+          "decl_doc"
+        ],
+        [
+          221,
+          false,
+          "decl_doc"
+        ],
+        [
+          522,
+          false,
+          "decl_doc"
+        ],
+        [
+          627,
+          false,
+          "mod_doc"
+        ],
+        [
+          835,
+          false,
+          "mod_doc"
+        ],
+        [
+          1209,
+          false,
+          "mod_doc"
+        ],
+        [
+          1209,
+          false,
+          "decl_doc"
+        ],
+        [
+          1227,
+          false,
+          "decl_doc"
+        ],
+        [
+          1953,
+          false,
+          "mod_doc"
+        ],
+        [
+          1953,
+          false,
+          "decl_doc"
+        ],
+        [
+          2002,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "Kourovka1531AUniformLinearBoundForClass/SubexpLie.lean",
+      "source_sha256": "827c93157ef24df7e97615c3639c469a9b6ee4921b9d0a39fab2ec294b55417b",
+      "source_lines": 3875,
+      "reader_sha256": "827c93157ef24df7e97615c3639c469a9b6ee4921b9d0a39fab2ec294b55417b",
+      "reader_lines": 3875,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "d2edd942342ae0ac1b7872d0ad532420dd19ae53f48a774c617db3fac28f89fc",
+      "dossier_code_sha256": "3447d401a95e9a988fae2492e28a5d586b7bb31e8fb97f1b8b9ead78ee5dbf70",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          93,
+          false,
+          "mod_doc"
+        ],
+        [
+          93,
+          false,
+          "decl_doc"
+        ],
+        [
+          123,
+          false,
+          "decl_doc"
+        ],
+        [
+          175,
+          false,
+          "decl_doc"
+        ],
+        [
+          186,
+          false,
+          "decl_doc"
+        ],
+        [
+          207,
+          false,
+          "mod_doc"
+        ],
+        [
+          207,
+          false,
+          "decl_doc"
+        ],
+        [
+          216,
+          false,
+          "decl_doc"
+        ],
+        [
+          224,
+          false,
+          "decl_doc"
+        ],
+        [
+          241,
+          false,
+          "decl_doc"
+        ],
+        [
+          287,
+          false,
+          "decl_doc"
+        ],
+        [
+          304,
+          false,
+          "decl_doc"
+        ],
+        [
+          309,
+          false,
+          "decl_doc"
+        ],
+        [
+          341,
+          false,
+          "decl_doc"
+        ],
+        [
+          386,
+          false,
+          "decl_doc"
+        ],
+        [
+          412,
+          false,
+          "decl_doc"
+        ],
+        [
+          443,
+          false,
+          "decl_doc"
+        ],
+        [
+          465,
+          false,
+          "decl_doc"
+        ],
+        [
+          478,
+          false,
+          "decl_doc"
+        ],
+        [
+          483,
+          false,
+          "decl_doc"
+        ],
+        [
+          524,
+          false,
+          "decl_doc"
+        ],
+        [
+          587,
+          false,
+          "decl_doc"
+        ],
+        [
+          614,
+          false,
+          "decl_doc"
+        ],
+        [
+          630,
+          false,
+          "decl_doc"
+        ],
+        [
+          659,
+          false,
+          "decl_doc"
+        ],
+        [
+          661,
+          false,
+          "decl_doc"
+        ],
+        [
+          700,
+          false,
+          "decl_doc"
+        ],
+        [
+          747,
+          false,
+          "mod_doc"
+        ],
+        [
+          747,
+          false,
+          "decl_doc"
+        ],
+        [
+          780,
+          false,
+          "decl_doc"
+        ],
+        [
+          829,
+          false,
+          "decl_doc"
+        ],
+        [
+          839,
+          false,
+          "decl_doc"
+        ],
+        [
+          853,
+          false,
+          "decl_doc"
+        ],
+        [
+          859,
+          false,
+          "decl_doc"
+        ],
+        [
+          867,
+          false,
+          "decl_doc"
+        ],
+        [
+          913,
+          false,
+          "decl_doc"
+        ],
+        [
+          950,
+          false,
+          "decl_doc"
+        ],
+        [
+          1021,
+          false,
+          "decl_doc"
+        ],
+        [
+          1114,
+          false,
+          "decl_doc"
+        ],
+        [
+          1144,
+          false,
+          "decl_doc"
+        ],
+        [
+          1245,
+          false,
+          "mod_doc"
+        ],
+        [
+          1245,
+          false,
+          "decl_doc"
+        ],
+        [
+          1279,
+          false,
+          "decl_doc"
+        ],
+        [
+          1406,
+          false,
+          "decl_doc"
+        ],
+        [
+          1422,
+          false,
+          "decl_doc"
+        ],
+        [
+          1483,
+          false,
+          "decl_doc"
+        ],
+        [
+          1526,
+          false,
+          "decl_doc"
+        ],
+        [
+          1543,
+          false,
+          "decl_doc"
+        ],
+        [
+          1625,
+          false,
+          "decl_doc"
+        ],
+        [
+          1631,
+          false,
+          "decl_doc"
+        ],
+        [
+          1666,
+          false,
+          "decl_doc"
+        ],
+        [
+          1811,
+          false,
+          "decl_doc"
+        ],
+        [
+          1814,
+          false,
+          "decl_doc"
+        ],
+        [
+          2407,
+          false,
+          "mod_doc"
+        ],
+        [
+          2407,
+          false,
+          "decl_doc"
+        ],
+        [
+          2423,
+          false,
+          "decl_doc"
+        ],
+        [
+          2572,
+          false,
+          "mod_doc"
+        ],
+        [
+          2634,
+          false,
+          "decl_doc"
+        ],
+        [
+          2703,
+          false,
+          "decl_doc"
+        ],
+        [
+          2760,
+          false,
+          "decl_doc"
+        ],
+        [
+          2799,
+          false,
+          "decl_doc"
+        ],
+        [
+          2929,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "Kourovka1531AUniformLinearBoundForClass/ThreeHalvesLie.lean",
+      "source_sha256": "d30ab1c08f5572fae0c96917ebc25f550ebcda0f3dc868779f4db61697ad18cf",
+      "source_lines": 3095,
+      "reader_sha256": "d30ab1c08f5572fae0c96917ebc25f550ebcda0f3dc868779f4db61697ad18cf",
+      "reader_lines": 3095,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "dcb94adc499feb8ebe5f59a0f7e77560da923ebb163abb0ab5015a03f9e2e74d",
+      "dossier_code_sha256": "d19266546405b691ca9d2f40bebc21023125cebb49093d5899a5640155ab0b55",
+      "dossier_doc_slots": [
+        [
+          1,
+          false,
+          "mod_doc"
+        ],
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          136,
+          false,
+          "decl_doc"
+        ],
+        [
+          187,
+          false,
+          "decl_doc"
+        ],
+        [
+          196,
+          false,
+          "mod_doc"
+        ],
+        [
+          329,
+          false,
+          "decl_doc"
+        ],
+        [
+          346,
+          false,
+          "mod_doc"
+        ],
+        [
+          346,
+          false,
+          "decl_doc"
+        ],
+        [
+          378,
+          false,
+          "decl_doc"
+        ],
+        [
+          398,
+          false,
+          "decl_doc"
+        ],
+        [
+          522,
+          false,
+          "mod_doc"
+        ],
+        [
+          522,
+          false,
+          "decl_doc"
+        ],
+        [
+          587,
+          false,
+          "decl_doc"
+        ],
+        [
+          687,
+          false,
+          "mod_doc"
+        ],
+        [
+          687,
+          false,
+          "decl_doc"
+        ],
+        [
+          689,
+          false,
+          "decl_doc"
+        ],
+        [
+          713,
+          false,
+          "decl_doc"
+        ],
+        [
+          787,
+          false,
+          "decl_doc"
+        ],
+        [
+          856,
+          false,
+          "mod_doc"
+        ],
+        [
+          862,
+          false,
+          "decl_doc"
+        ],
+        [
+          891,
+          false,
+          "decl_doc"
+        ],
+        [
+          908,
+          false,
+          "decl_doc"
+        ],
+        [
+          987,
+          false,
+          "decl_doc"
+        ],
+        [
+          1025,
+          false,
+          "decl_doc"
+        ],
+        [
+          1227,
+          false,
+          "decl_doc"
+        ],
+        [
+          1286,
+          false,
+          "mod_doc"
+        ],
+        [
+          1286,
+          false,
+          "mod_doc"
+        ],
+        [
+          1654,
+          false,
+          "mod_doc"
+        ],
+        [
+          1691,
+          false,
+          "decl_doc"
+        ],
+        [
+          1819,
+          false,
+          "decl_doc"
+        ],
+        [
+          1954,
+          false,
+          "mod_doc"
+        ],
+        [
+          2042,
+          false,
+          "decl_doc"
+        ],
+        [
+          2080,
+          false,
+          "decl_doc"
+        ],
+        [
+          2458,
+          false,
+          "mod_doc"
+        ],
+        [
+          2548,
+          false,
+          "decl_doc"
+        ],
+        [
+          2777,
+          false,
+          "decl_doc"
+        ],
+        [
+          2788,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "Kourovka1531AUniformLinearBoundForClass/fidelity-packet-record.json",
+      "source_sha256": "061e7947ebfff5b3bf80d481d3ca206454d5302f2306cde8b949f63a25b2497b",
+      "source_lines": 42,
+      "reader_sha256": "9bf793e8650b1d8204f7c375f6a9169eed7c7eadf9778f215e532081e9baa2b2",
+      "reader_lines": 37,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "Kourovka1531AUniformLinearBoundForClass/fidelity.json",
+      "source_sha256": "c21a2e582e0d43efb6107d1d5bae3e8cdaf2234f5fae67d6ae46601d73056d77",
+      "source_lines": 173,
+      "reader_sha256": "bd1e87623219d34c19a7e588be9e2505880e8841ef380f74f5a86dbf836ffb23",
+      "reader_lines": 124,
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
+    },
+    {
+      "path": "Kourovka1531AUniformLinearBoundForClass/receipt.json",
+      "source_sha256": "66e3ec86fbfcf374540136b6d3a6938811939363698554ca0dcac4f7944fb822",
+      "source_lines": 5040,
+      "reader_sha256": "e538d4be5510fbd17d56698bca1cb62de7d7069ad46ba13079aa5cf0f691d090",
+      "reader_lines": 4901,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "80ce38b592249c9770923a63661e58ec0f62e9c5115d8d18f90c842ef097341c",
+      "source_lines": 87,
+      "reader_sha256": "df326695a0403c99b3365ce2399c7700e13b137cccc1acf7a23b20cfbbc4b60a",
+      "reader_lines": 89,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "Solution.lean",
+      "source_sha256": "bad7b623b5d2188b59820610c8a38936d022a9f1295933ca73fba93ef5b42208",
+      "source_lines": 23,
+      "reader_sha256": "bad7b623b5d2188b59820610c8a38936d022a9f1295933ca73fba93ef5b42208",
+      "reader_lines": 23,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "a2097d9cd1df8e3c1f9a7fed5f5bd00763352b0321a24a5e934afc3459aebcec",
+      "dossier_code_sha256": "f7fa57b9ed79cdbf1d9580efe642307d78e3f80ada6d652ddf6afe066c26e5c6",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ]
+    }
+  ]
+}

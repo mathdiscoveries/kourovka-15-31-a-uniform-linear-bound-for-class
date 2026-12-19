@@ -1,0 +1,37 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "027bad5452be642692f2583ede055f4d0fadc0e44dbec1fd95dad7f93778452f",
+    "lake-manifest.json": "840bdfc490bb103c86317d3016e6aa1b22dcb15cf68d0eef246df27ba8fd1f68",
+    "lakefile.toml": "7198c65617348ead9e1b67564b4b630315905e06f33afe5dacc640201e882d76",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "640ef3ccb3e85d027ccdaf0e4f80a470ec3f6c1d67ba422545f4603d357e62b6",
+  "rec": {
+    "footguns": [],
+    "nonvacuity": {
+      "Kourovka1531AUniformLinearBoundForClass.pgroup_near_linear": "∃ (p : ℕ) (n : ℕ) (A : ℕ) (_ : Nat.Prime p) (_ : 1 ≤ A) (_ : 1 ≤ n) (G : Type) (inst : Group G) (_ : Finite G) (_ : IsPGroup p G) (S : Set G) (_ : Kourovka1531AUniformLinearBoundForClass.SmallGenerators p n S), True",
+      "Kourovka1531AUniformLinearBoundForClass.pgroup_quarter_square": "∃ (p : ℕ) (n : ℕ) (_ : Nat.Prime p) (G : Type) (inst : Group G) (_ : Finite G) (_ : IsPGroup p G) (S : Set G) (_ : Kourovka1531AUniformLinearBoundForClass.SmallGenerators p n S), True",
+      "Kourovka1531AUniformLinearBoundForClass.pgroup_records": "∃ (p : ℕ) (n : ℕ) (A : ℕ) (_ : Nat.Prime p) (_ : 1 ≤ A) (_ : 1 ≤ n) (G : Type) (inst : Group G) (_ : Finite G) (_ : IsPGroup p G) (S : Set G) (_ : Kourovka1531AUniformLinearBoundForClass.SmallGenerators p n S), True",
+      "Kourovka1531AUniformLinearBoundForClass.pgroup_sqrtlog": "∃ (p : ℕ) (n : ℕ) (A : ℕ) (_ : Nat.Prime p) (_ : 1 ≤ n) (_ : 8 ≤ A) (_ : 2 * n ≤ 2 ^ A ^ 2) (G : Type) (inst : Group G) (_ : Finite G) (_ : IsPGroup p G) (S : Set G) (_ : Kourovka1531AUniformLinearBoundForClass.SmallGenerators p n S), True",
+      "Kourovka1531AUniformLinearBoundForClass.pgroup_subexp_five": "∃ (p : ℕ) (n : ℕ) (A : ℕ) (_ : Nat.Prime p) (_ : 1 ≤ n) (_ : 1 ≤ A) (_ : 2 * n ≤ 2 ^ A ^ 3) (G : Type) (inst : Group G) (_ : Finite G) (_ : IsPGroup p G) (S : Set G) (_ : Kourovka1531AUniformLinearBoundForClass.SmallGenerators p n S), True",
+      "Kourovka1531AUniformLinearBoundForClass.pgroup_subexp_two_thirds": "∃ (p : ℕ) (n : ℕ) (A : ℕ) (_ : Nat.Prime p) (_ : 1 ≤ n) (_ : 1 ≤ A) (_ : 2 * n ≤ 2 ^ A ^ 3) (G : Type) (inst : Group G) (_ : Finite G) (_ : IsPGroup p G) (S : Set G) (_ : Kourovka1531AUniformLinearBoundForClass.SmallGenerators p n S), True",
+      "Kourovka1531AUniformLinearBoundForClass.pgroup_three_halves": "∃ (p : ℕ) (n : ℕ) (_ : Nat.Prime p) (_ : 1 ≤ n) (G : Type) (inst : Group G) (_ : Finite G) (_ : IsPGroup p G) (S : Set G) (_ : Kourovka1531AUniformLinearBoundForClass.SmallGenerators p n S), True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "Kourovka1531AUniformLinearBoundForClass.pgroup_near_linear": "29764125ec3f5dc751a77008be92f759094a6f406502bd29d35f4c464c963290",
+      "Kourovka1531AUniformLinearBoundForClass.pgroup_quarter_square": "be66e890390b584694f9c2212b0e16eb09696b2643043cbf7af5ce443035b070",
+      "Kourovka1531AUniformLinearBoundForClass.pgroup_records": "897243da494363f5f08c1a2a6e937ed38213685a78f912eb9e32854f7a84cadd",
+      "Kourovka1531AUniformLinearBoundForClass.pgroup_sqrtlog": "647141f19fa274658eeafb3c7c66b7ae754234c6b6bfdc068b71ab47ce04d68b",
+      "Kourovka1531AUniformLinearBoundForClass.pgroup_subexp_five": "3a55cf05bc725c23dd071e279e51a375f8aab1457903ce006f4cad71a718e12c",
+      "Kourovka1531AUniformLinearBoundForClass.pgroup_subexp_two_thirds": "8872e6fee2be6af00721765d723339df17a348bb0205e06a53dfe811b46fecf3",
+      "Kourovka1531AUniformLinearBoundForClass.pgroup_three_halves": "3b3e22d6b8378a78e38983cf0f6e7fd6d0c765da679c3afd6d388dd2939976d3"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "Kourovka1531AUniformLinearBoundForClass"
+}

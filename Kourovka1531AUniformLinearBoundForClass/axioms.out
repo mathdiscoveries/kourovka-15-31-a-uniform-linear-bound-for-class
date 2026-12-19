@@ -1,0 +1,1441 @@
+'Kourovka1531AUniformLinearBoundForClass.Charge.accumulate' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.Charge.binary' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.Charge.block_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.Charge.budget' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.Charge.mass_member' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.Charge.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.Charge.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.Charge.pivot' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.Charge.start_le' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.Charge.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.Depth.average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.Depth.charge' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.Depth.incidences' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.Depth.light_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.Depth.one_block' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.Depth.quota' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.Depth.root_cap' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.Depth.total_add' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.Depth.total_le' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.Depth.total_mul' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.GradedLieRing.activeDeg_of_br' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.GradedLieRing.activeOutput_of_br' depends on axioms: [propext,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.GradedLieRing.add_ne_zero_elim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.GradedLieRing.add_zero' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.GradedLieRing.br_antisym' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.GradedLieRing.neg_add' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.GradedLieRing.neg_ne_zero' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.GradedLieRing.neg_zero' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.LinearCtx.map_zero' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.LinearCtx.ne_zero_arg' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.StageState.U_weight' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.Tree.cDeg_content' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.Tree.combFrom_append' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.Tree.combFrom_content' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.Tree.combFrom_weight' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.Tree.eval_hasContent' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.Tree.weight_pos' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.actFactors_add' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.actFactors_append' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.actFactors_cons' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.actFactors_hasContent' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.actFactors_leaves' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.actFactors_neg' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.actFactors_zero' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.actLetters_add' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.actLetters_append' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.actLetters_cons' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.actLetters_hasContent' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.actLetters_neg' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.actLetters_prefix_ne_zero' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.actLetters_zero' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.allIdxTuples_length' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.allTuples_length' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.allTuples_nodup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.allTuples_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.backwards_suffix_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.bitSumFrom_diff_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.bitSumFrom_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.bitSumFrom_succ_maskToNat' depends on axioms: [propext,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.bit_succ_maskToNat' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.bit_zero_maskToNat' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.buildChain_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.cAdd_assoc' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.cAdd_comm' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.cAdd_zero_left' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.cAdd_zero_right' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.cDeg_add' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.cDeg_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.cDeg_wordContent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.cDeg_zero' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.cSub_add_cancel' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.combFrom_eval_eq_actLetters' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.content_gives_d_lt_n' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.content_multiplicity_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.dedupList_length_eq_of_nodup' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.evalWord_combFrom' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.evalWord_hasContent' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.exists_bin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.exists_ceilRoot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.exists_sliding_comb_ctx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.expand_factors_to_letters_ctx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.expand_tree_to_comb_ctx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.expand_tree_to_letters_ctx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.filter_len_add_not' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.firstPos_lt' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.first_x_activeOutput' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.fsContent_append' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.fsContent_leaves' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.getElem_firstPos' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.length_le_of_tag_cover' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.map_getElem_finRange' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.maskToNat_lt' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.maskedWeightSum_eq_bitSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.mem_allIdxTuples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.mem_dedupList' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.mem_iff_wordContent_pos' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.mem_take_succ_firstPos_iff' depends on axioms: [propext,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.member_pairs' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.near_linear_final_arith' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.near_linear_lie' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.near_linear_lie_deg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.near_linear_short_case' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.nested_jacobi_activeDeg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.nodup_dedupList' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.nodup_filter' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.nodup_le_of_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.nodup_map_on' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.not_mem_take_firstPos' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.pair_count' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.pivot_word_to_front' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.select_bins' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.slide_max_factor_ctx' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.sliding_N_le_two_n_deg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.stepStage_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.unique_pairs' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.window_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.wordContent_append' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.NearLinearLie.wordContent_count' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBounds.evalWord_toNearLinear' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.PGroupBounds.evalWord_toRecords' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.PGroupBounds.evalWord_toThreeHalves' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.PGroupBounds.pgroup_near_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBounds.pgroup_records' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBounds.pgroup_sqrtlog' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBounds.pgroup_subexp_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBounds.pgroup_subexp_two_thirds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBounds.pgroup_three_halves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.F_le_eq_bot_of_cDeg_gt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.F_le_le_F_lt_of_lexLt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.F_le_slot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.F_lt_le_F_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.LinearCtx.map_zero' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.QSubG_le_lcs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.Tree.cDeg_content_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.WMult_mul_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.WMult_pow_p' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.W_mod_nsmul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.W_p_nsmul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.Wcast_piW' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.Wcast_rfl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.Wcast_trans' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.actLetters_add' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.actLetters_append' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.actLetters_neg' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.activeOutput_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.adW_Wcast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.adW_eq_brW' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.adW_piW' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.add_ne_zero_elim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.brGr_add_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.brGr_add_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.brGr_jacobi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.brGr_neg_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.brGr_neg_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.brGr_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.brGr_zero_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.brGr_zero_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.brPieceTo_antisym_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.brPieceTo_eq_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.brPieceTo_mk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.brPieceTo_nested_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.brPieceTo_nested_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.brPieceTo_self_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.brTot_F_le_F_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.brTot_F_le_F_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.brTot_F_lt_F_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.brTot_antisym' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.brTot_injW' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.brTot_jacobi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.brTot_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.brW_Wcast_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.brW_antisym' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.brW_jacobi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.brW_piW' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.brW_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.cAdd_assoc' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.cAdd_cSub_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.cAdd_comm' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.cAdd_zero_left' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.cAdd_zero_right' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.cDeg_add' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.cDeg_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.cDeg_wordContent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.cDeg_zero' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.cOrderLt_irrefl' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.cOrderLt_trans' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.cOrderLt_trichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.cSub_cSub_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.cSub_mem_subContents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.card_sup_mul_card_inf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.conj_eq_in_W' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.coord_le_cDeg' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.evalTreeW_comb_eq_injW' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.evalTreeW_slot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.eval_buildGradedLieRing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.exists_letters_of_br_tree_ctx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.exists_piW' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.exists_word_of_tree_ctx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.finrank_adTot_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.hall_witt_id' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.layer_inf_lcs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.lcs_anti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.lcs_commutator_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.lcs_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.lexLe_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.lexLe_trans' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.lexLt_add_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.lexLt_add_of_lt_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.lexLt_add_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.lexLt_irrefl' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.lexLt_of_lexLt_of_lexLe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.lexLt_trans' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.lexLt_trichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.mem_boundedContents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.mem_iff_wordContent_pos' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.mem_subContents_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.mkPiece_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.mkPiece_eq_zero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.neg_ne_zero' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.pgroup_to_gradedLieRing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.piW_eq_zero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.piW_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.piW_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.piW_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.range_adW_card_mul_layer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.rawBrLeftHom_ker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.rawBrRightHom_ker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.rawBr_mul_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.rawBr_mul_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.span_leftNormed_W_eq_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.sum_finrank_adW_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.sum_skew_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.three_subgroups_lemma' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.top_W_nontrivial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.wordContent_append' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.PGroupBridge.wordContent_count' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.GradedLieRing.activeDeg_of_br' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.GradedLieRing.activeOutput_of_br' depends on axioms: [propext,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.GradedLieRing.add_ne_zero_elim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.GradedLieRing.add_zero' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.GradedLieRing.br_antisym' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.GradedLieRing.neg_add' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.GradedLieRing.neg_ne_zero' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.GradedLieRing.neg_zero' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.LinearCtx.map_zero' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.LinearCtx.ne_zero_arg' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.StageState.U_weight' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.Tree.cDeg_content' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.Tree.combFrom_append' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.Tree.combFrom_content' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.Tree.combFrom_weight' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.Tree.eval_hasContent' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.Tree.weight_pos' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.actFactors_add' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.actFactors_append' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.actFactors_cons' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.actFactors_hasContent' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.actFactors_leaves' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.actFactors_neg' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.actFactors_zero' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.actLetters_add' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.actLetters_append' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.actLetters_cons' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.actLetters_hasContent' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.actLetters_neg' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.actLetters_prefix_ne_zero' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.actLetters_zero' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.allIdxTuples_length' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.allTuples_length' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.allTuples_nodup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.allTuples_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.backwards_suffix_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.bitSumFrom_diff_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.bitSumFrom_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.bitSumFrom_succ_maskToNat' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.bit_succ_maskToNat' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.bit_zero_maskToNat' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.buildChain_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.cAdd_assoc' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.cAdd_comm' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.cAdd_zero_left' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.cAdd_zero_right' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.cDeg_add' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.cDeg_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.cDeg_wordContent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.cDeg_zero' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.cSub_add_cancel' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.combFrom_eval_eq_actLetters' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.content_gives_d_lt_n' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.content_multiplicity_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.dedupList_length_eq_of_nodup' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.evalWord_combFrom' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.evalWord_hasContent' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.exists_bin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.exists_ceilRoot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.exists_sliding_comb_ctx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.expand_factors_to_letters_ctx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.expand_tree_to_comb_ctx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.expand_tree_to_letters_ctx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.filter_len_add_not' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.firstPos_lt' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.first_x_activeOutput' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.fsContent_append' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.fsContent_leaves' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.getElem_firstPos' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.le_four_pow' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.length_le_of_tag_cover' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.map_getElem_finRange' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.maskToNat_lt' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.maskedWeightSum_eq_bitSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.mem_allIdxTuples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.mem_allTuples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.mem_dedupList' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.mem_iff_wordContent_pos' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.mem_take_succ_firstPos_iff' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.member_pairs' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.nested_jacobi_activeDeg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.nodup_dedupList' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.nodup_filter' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.nodup_le_of_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.nodup_map_on' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.not_mem_take_firstPos' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.pair_count' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.pivot_word_to_front' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.records_final_arith' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.records_lie' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.records_lie_deg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.records_short_case' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.slide_max_factor_ctx' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.sliding_N_le_two_n_deg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.stepStage_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.unique_pairs' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.window_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.wordContent_append' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.RecordsLie.wordContent_count' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.Reuse.backwards' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.Reuse.distinct' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.Reuse.dot_add' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.Reuse.dot_unit' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.Reuse.encode' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.Reuse.isolation' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.Reuse.later_indices' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.Reuse.reconstruct' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.A_dD_le_hH' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.LocalTransport.all_codes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.LocalTransport.bill_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.LocalTransport.budget' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.LocalTransport.code_cap' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.LocalTransport.earlier' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.LocalTransport.endpoint_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.LocalTransport.full' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.LocalTransport.local_endpoint' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.LocalTransport.local_rule' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.LocalTransport.path_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.LocalTransport.sum_cap' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.LocalTransport.walk_cap' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.LocalTransport.width' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.Transport.charge_count' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.Transport.compatible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.Transport.cutoff_factor' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.Transport.endpoints' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.Transport.expose' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.Transport.extend' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.Transport.force_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.Transport.many_inputs' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.Transport.offset' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.Transport.prescription_bound' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.Transport.right_append' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.Transport.shift' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.Transport.two_unselected' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.arith_binom_diag_mono' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.arith_binom_mono_top' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.arith_binom_succ_le' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.arith_binom_succ_succ' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.arith_binom_zero' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.arith_binom_zero_succ' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.arith_le_two_pow' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.arith_le_two_pow_pred' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.arith_sP_eq' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.binom_le_pow' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.binom_pos' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.budget' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.c0_le' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.cnt_exists_argmax' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.cnt_exists_argmin' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.cnt_filter_filter_of_imp' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.cnt_le_length' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.cnt_left_aux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.cnt_len_split' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.cnt_not_of_bnot' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.cnt_remove' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.cnt_right_aux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.cnt_sum_ge' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.cnt_sum_map_add' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.cnt_sum_map_zero' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.core_P_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.core_arith' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.core_avg_aux' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.core_bad_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.core_cancel' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.core_content_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.core_contra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.core_forest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.core_prodD_pos' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.core_propBool_or' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.core_sum_ite_le' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.core_sum_map_le' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.core_unsel_mono' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.count_range_inj_sparse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.dD_succ' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.ev_stAt_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.exists_le_average' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.filter_any_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.filter_idxSpace_last_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.filter_or_le' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.forest_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.forest_comb_content' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.forest_comb_nz' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.forest_final' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.forest_hit_cv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.forest_jac_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.forest_neg_ne' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.forest_pend_hit' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.forest_pend_leaf' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.forest_pending' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.forest_process' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.forest_rctx_fn' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.forest_rec_good' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.forest_rec_leaf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.forest_stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.forest_sum_append' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.forest_tr_append' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.forest_tr_content_congr' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.forest_unsel_add' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.forest_unsel_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.forest_wsum_reverse' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.four_n_le_hH' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.hH_le_sP' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.halve_content_assoc' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.halve_content_swap' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.halve_jacobi_move' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.halve_move' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.halve_right_eq' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.halve_route_path' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.halve_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.halving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.hit_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.hit_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.hit_terminal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.idxSpace_one' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.idxSpace_take' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.leftEnd_sparse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.nodeBin_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.nodeBin_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.nodeInputs_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.nodeP_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.node_slide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.node_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.node_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.path_append_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.path_bill_len' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.path_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.path_chain' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.path_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.path_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.path_ds_getD' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.path_ds_len' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.path_flags_cons' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.path_flags_getD' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.path_flags_out' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.path_getD_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.path_head_getD' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.path_mk_getD' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.path_mk_len' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.path_pair_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.path_range_prod' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.path_rare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.path_stage_evidence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.path_step_arith' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.path_sum_le' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.path_tail_getD' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.path_test_sparse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.path_wide' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.phit_chan_none' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.phit_chan_q' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.phit_chan_z' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.phit_chan_zq' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.phit_cnt_mono_right' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.phit_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.phit_evidence' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.phit_hits_le_cnt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.rightEnd_sparse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.runFrom_append_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.run_bin_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.run_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.run_budget_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.run_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.run_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.run_slide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.run_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.run_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.sP_anti_e' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.sP_anti_i' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.sP_le_one_one' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.sP_pascal' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.sP_top' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.sqrtlog_lie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.stAt_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.stAt_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.sum_comm_map' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.sum_map_ite_eq' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_cancel' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_channels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_cnt_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_dD_succ' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_filter_mono' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_final_arith' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_four_le' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_left_arith' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_left_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_left_end' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_pAt_append' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_pAt_take' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_pigeon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_pow_le' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_prodD_one' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_prodD_split' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_right_arith' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_right_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_right_end' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_shift_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_stAt_append' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_stAt_take' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_sum_le' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.two_n_le_pow' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.walk_bin_step_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.walk_bin_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.walk_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.walk_exact_bin_inputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.walk_exists_min_bin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.walk_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.walk_nodeBin_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.walk_nodeInputs_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.walk_nodeNext_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.walk_nodeP_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.walk_nodeW_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.walk_node_input' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.walk_run_pre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.walk_slack_arith' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.walk_stAt_succ_len' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.walk_step_facts' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.walk_step_slide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.walk_step_tree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SqrtLog.walk_take_succ' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.A_le_pow2_half' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.M5_le_pow2' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.absDiff_of_ge' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.absDiff_of_le' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.absDiff_self' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.allProfiles_length' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.allProfiles_mem_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.chooseBin5_mono_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.chooseBin5_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.chooseInputs5_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.decode_window_profile_median' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.exact_bin_inputs_ge5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.exists_min_bin5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.fitExp5_le' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.force_A_ge_6' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.lag_sum_le' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.left_dev_sum_le' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.median_overlap_odd_le' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.mono_le' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.prodD_pow2' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.right_dev_sum_le' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.runWalk5_append' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.runWalk5_inputs_inj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.sch5P_anti_d' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.sch5P_le_P11' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.sch5P_transfer_room' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.slotSum5_add' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.slotSum5_eq_total' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.subexp_five_lie' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.telescoping' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.total_add' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.total_const' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.total_eq' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.total_eq_range_sum' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.total_le' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.total_mul_right' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.total_split' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.total_swap' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.tri_eq_div2' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.two_mul_tri' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.u5_succ_le_pow2' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.win5_budget_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.win5_span_gt' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.winH5_bound' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.winP5_slot_fit' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.window_absDiff_split' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.A_le_pow2_half' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.Fcount_eq_X_of_two_n' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.Fcount_mono_X' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.Fcount_zero_T' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.MinSplitChain.sum_wList' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.MinSplitChain.wList_length' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.Mwin_le_pow2' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.actLeft_add' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.actLeft_neg' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.backward_list_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.childOfSplit_content' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.childOfSplit_ctx' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.childOfSplit_k' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.chooseBin_mono_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.chooseBin_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.chooseInputs_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.decode_window_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.detMinStep_w_le_2n' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.evalWord_append_of_ne_nil' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.evalWord_append_singleton' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.evalWord_take_activeDeg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.exact_bin_inputs_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.exists_admissible_in_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.exists_min_admissible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.exists_min_bin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.expand_br_leftNormed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.expand_tree_leftNormed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.filter_idxSpace_mid_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.filter_idxSpace_split' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.final_contradiction_A_ge_7' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.force_A_ge_7' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.four_A2_plus1_le' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.idxSpace_length' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.idxSpace_nodup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.idxSpace_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.le_of_pow2_le' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.list_dropLast_append_getLast' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.list_drop_append_eq' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.list_filter_filter_le' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.list_filter_or_le' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.list_filter_split_len' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.list_getD_eq_getElem' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.list_getElem_congr_eq' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.list_mem_of_mem_take' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.list_nodup_getElem_inj' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.list_nodup_take' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.list_take_eq_self' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.minSplitChain_jacobi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.minSplitChain_rightNest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.min_split_slide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.min_split_slide_aux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.mono_diff_eq_sum' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.nodup_interval_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.not_admissible_tree_br_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.outer_letters_vanish' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.overlap_sum_le' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.prodD_add' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.prodD_schD' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.prodFn_congr' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.prodFn_const' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.prodFn_mul' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.prodFn_pos' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.prodFn_pow2' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.propBool_eq_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.propBool_eq_true' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.quad_lie_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.quantile_doubling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.runWalk_append' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.runWalk_inputs_inj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.schH_le_pow2' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.schP_anti_d' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.schP_le_P11' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.schP_top_qualifies' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.schP_transfer_room' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.slot_fit_A_ge_7' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.split_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.subexp_two_thirds_lie' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.twoA_plus1_le_pow2' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.window_coeff_le_pow2' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.wordTree_content' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.wordTree_eval' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.SubexpLie.wordTree_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.GradedLieRing.activeOutput_of_br' depends on axioms: [propext,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.GradedLieRing.add_ne_zero_elim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.GradedLieRing.add_zero' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.GradedLieRing.br_antisym' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.GradedLieRing.neg_add' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.GradedLieRing.neg_ne_zero' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.GradedLieRing.neg_zero' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.Tree.cDeg_content' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.Tree.combFrom_append' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.Tree.combFrom_content' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.Tree.combFrom_weight' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.Tree.eval_hasContent' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.Tree.weight_pos' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.actFactors_add' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.actFactors_append' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.actFactors_cons' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.actFactors_hasContent' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.actFactors_leaves' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.actFactors_neg' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.actFactors_prefix_ne_zero' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.actFactors_zero' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.actLetters_add' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.actLetters_append' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.actLetters_cons' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.actLetters_hasContent' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.actLetters_neg' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.actLetters_prefix_ne_zero' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.actLetters_zero' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.allPairs_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.allPairs_length' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.allPairs_nodup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.cAdd_assoc' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.cAdd_comm' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.cAdd_zero_left' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.cAdd_zero_right' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.cDeg_add' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.cDeg_cProj_cUnit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.cDeg_cProj_wordContent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.cDeg_proj_word' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.cDeg_sub' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.cDeg_sub_le' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.cDeg_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.cDeg_wordContent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.cDeg_zero' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.cLe_add_right' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.cProj_add' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.cProj_add_supported' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.cProj_sub_supported' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.cSub_add_cancel' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.case1_triple_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.case2_triple_bound' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.combFrom_eval_eq_actLetters' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.comb_prefix_activeOutput' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.content_gives_d_lt_n' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.content_multiplicity_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.evalWord_combFrom' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.evalWord_hasContent' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.evalWord_split' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.exists_least_nat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.exists_max_side' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.exists_sliding_comb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.expand_factors_to_letters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.expand_tree_to_comb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.expand_tree_to_letters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.filter_disjoint_preserves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.filter_len_add_not' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.firstPos_lt' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.first_x_activeOutput' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.fsContent_append' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.fsContent_leaves' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.getElem_firstPos' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.greedy_square_packing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.greedy_square_packing_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.inSq_both_implies_meet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.interval_classify' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.length_flatMap_eq_sum' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.map_getElem_finRange' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.meet_implies_anchor_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.meeting_squares_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.mem_iff_wordContent_pos' depends on axioms: [propext,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.mem_take_succ_firstPos_iff' depends on axioms: [propext,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.nodup_filter' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.nodup_flatMap_disjoint' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.nodup_le_of_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.nodup_map_filter' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.nodup_map_on' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.not_mem_take_firstPos' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.peel_claim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.peel_induction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.peel_step_activeOutput' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.pigeonhole_side_bound' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.pivot_word_to_front' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.projDeg_attains_N_sub_q' depends on axioms: [propext,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.projDeg_surj' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.quadratic_from_intervals' depends on axioms: [propext,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.short_pairs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.slide_max_factor' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.sliding_N_le_two_n' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.sqsMeet_self' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.square_density_from_N' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.sum_cUnit_nodup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.sum_mul_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.sum_range_sub' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.sum_wordContent_filter_finRange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.supportedOn_mono' does not depend on any axioms
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.three_halves_bound' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.three_halves_interval_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.three_halves_large' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.three_halves_lie' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.three_halves_lie_large' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.wordContent_append' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.wordContent_count' depends on axioms: [propext, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.active_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.activity_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.activity_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.alternate_slots' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.charge_generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.count_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.index_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.layer_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.pair_actions' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.pgroup_near_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.pgroup_quarter_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.pgroup_records' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.pgroup_sqrtlog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.pgroup_subexp_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.pgroup_subexp_two_thirds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.pgroup_three_halves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.QuarterSquare.pgroup_quarter_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.QuarterSquare.quarter_square_lie' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.right_derivation' depends on axioms: [propext]
+'Kourovka1531AUniformLinearBoundForClass.separated_positions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kourovka1531AUniformLinearBoundForClass.transfer_neighbor' depends on axioms: [propext]

@@ -1,0 +1,51 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "Kourovka1531AUniformLinearBoundForClass.SmallGenerators",
+      "type": "{G : Type u_1} → [Group G] → ℕ → ℕ → Set G → Prop",
+      "value": "fun {G : Type u_1} [Group G] (p n : ℕ) (S : Set G) =>\n  Subgroup.closure S = ⊤ ∧ ∀ x ∈ S, (Subgroup.centralizer {x}).index ≤ p ^ n"
+    }
+  ],
+  "footguns": [],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "Kourovka1531AUniformLinearBoundForClass.pgroup_near_linear",
+      "statement": "∀ {p n A : ℕ},\n  Nat.Prime p →\n    1 ≤ A →\n      1 ≤ n →\n        ∀ (G : Type) [inst : Group G] [Finite G],\n          IsPGroup p G →\n            ∀ (S : Set G),\n              Kourovka1531AUniformLinearBoundForClass.SmallGenerators p n S →\n                have h := 2 * A;\n                have K := h ^ A;\n                Group.nilpotencyClass G ^ h ≤ (12 * K * K * 2 ^ K * (K + 1)) ^ h * A * n ^ (h + 4)",
+      "statement_sha256": "29764125ec3f5dc751a77008be92f759094a6f406502bd29d35f4c464c963290"
+    },
+    {
+      "name": "Kourovka1531AUniformLinearBoundForClass.pgroup_quarter_square",
+      "statement": "∀ {p n : ℕ}, Nat.Prime p → ∀ (G : Type) [inst : Group G] [Finite G], IsPGroup p G → ∀ (S : Set G), Kourovka1531AUniformLinearBoundForClass.SmallGenerators p n S → 4 * Group.nilpotencyClass G ≤ (n + 2) ^ 2",
+      "statement_sha256": "be66e890390b584694f9c2212b0e16eb09696b2643043cbf7af5ce443035b070"
+    },
+    {
+      "name": "Kourovka1531AUniformLinearBoundForClass.pgroup_records",
+      "statement": "∀ {p n A : ℕ},\n  Nat.Prime p →\n    1 ≤ A →\n      1 ≤ n →\n        ∀ (G : Type) [inst : Group G] [Finite G],\n          IsPGroup p G →\n            ∀ (S : Set G),\n              Kourovka1531AUniformLinearBoundForClass.SmallGenerators p n S →\n                have K := 4 ^ A;\n                Group.nilpotencyClass G ^ A ≤ (12 * A * K * K * (K + 1) * 2 ^ K) ^ A * n ^ (A + 3)",
+      "statement_sha256": "897243da494363f5f08c1a2a6e937ed38213685a78f912eb9e32854f7a84cadd"
+    },
+    {
+      "name": "Kourovka1531AUniformLinearBoundForClass.pgroup_sqrtlog",
+      "statement": "∀ {p n A : ℕ}, Nat.Prime p → 1 ≤ n → 8 ≤ A → 2 * n ≤ 2 ^ A ^ 2 → ∀ (G : Type) [inst : Group G] [Finite G], IsPGroup p G → ∀ (S : Set G), Kourovka1531AUniformLinearBoundForClass.SmallGenerators p n S → Group.nilpotencyClass G < n * 2 ^ (19 * A)",
+      "statement_sha256": "647141f19fa274658eeafb3c7c66b7ae754234c6b6bfdc068b71ab47ce04d68b"
+    },
+    {
+      "name": "Kourovka1531AUniformLinearBoundForClass.pgroup_subexp_five",
+      "statement": "∀ {p n A : ℕ}, Nat.Prime p → 1 ≤ n → 1 ≤ A → 2 * n ≤ 2 ^ A ^ 3 → ∀ (G : Type) [inst : Group G] [Finite G], IsPGroup p G → ∀ (S : Set G), Kourovka1531AUniformLinearBoundForClass.SmallGenerators p n S → Group.nilpotencyClass G < n * 2 ^ (5 * A ^ 2)",
+      "statement_sha256": "3a55cf05bc725c23dd071e279e51a375f8aab1457903ce006f4cad71a718e12c"
+    },
+    {
+      "name": "Kourovka1531AUniformLinearBoundForClass.pgroup_subexp_two_thirds",
+      "statement": "∀ {p n A : ℕ}, Nat.Prime p → 1 ≤ n → 1 ≤ A → 2 * n ≤ 2 ^ A ^ 3 → ∀ (G : Type) [inst : Group G] [Finite G], IsPGroup p G → ∀ (S : Set G), Kourovka1531AUniformLinearBoundForClass.SmallGenerators p n S → Group.nilpotencyClass G < n * 2 ^ (6 * A ^ 2)",
+      "statement_sha256": "8872e6fee2be6af00721765d723339df17a348bb0205e06a53dfe811b46fecf3"
+    },
+    {
+      "name": "Kourovka1531AUniformLinearBoundForClass.pgroup_three_halves",
+      "statement": "∀ {p n : ℕ}, Nat.Prime p → 1 ≤ n → ∀ (G : Type) [inst : Group G] [Finite G], IsPGroup p G → ∀ (S : Set G), Kourovka1531AUniformLinearBoundForClass.SmallGenerators p n S → Group.nilpotencyClass G ^ 2 ≤ 1024 * n ^ 3",
+      "statement_sha256": "3b3e22d6b8378a78e38983cf0f6e7fd6d0c765da679c3afd6d388dd2939976d3"
+    }
+  ]
+}

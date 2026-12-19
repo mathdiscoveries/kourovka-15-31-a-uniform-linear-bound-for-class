@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Kourovka1531AUniformLinearBoundForClass.pgroup_three_halves",
+    "Kourovka1531AUniformLinearBoundForClass.pgroup_near_linear",
+    "Kourovka1531AUniformLinearBoundForClass.pgroup_records",
+    "Kourovka1531AUniformLinearBoundForClass.pgroup_subexp_two_thirds",
+    "Kourovka1531AUniformLinearBoundForClass.pgroup_subexp_five",
+    "Kourovka1531AUniformLinearBoundForClass.pgroup_sqrtlog",
+    "Kourovka1531AUniformLinearBoundForClass.pgroup_quarter_square"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}
