@@ -10,11 +10,16 @@ public import Kourovka1531AUniformLinearBoundForClass.SubexpLie
 
 /-!
 End-to-end pure-kernel Lean 4 formalization of the unconditional sub-exponential
-class bound `c < n * 2 ^ (5 * A ^ 2)` (`c <= n * exp(O((log n)^(2/3)))` with
-improved universal constant `5` vs `6` from `SubexpLie.lean`) for EVERY integer
-`n >= 1`, `A >= 1` (`2 * n <= 2 ^ (A ^ 3)`), and every characteristic-free
-content-graded alternating Lie ring `L : GradedLieRing d` (valid over any field
-including char 2, and over Z).
+class bound `word.length < n * 2 ^ (5 * A ^ 2)` (with improved universal constant
+`5` vs `6` from `SubexpLie.lean`) for EVERY pair of integers `n >= 1` and `A >= 1`
+satisfying `2 * n <= 2 ^ (A ^ 3)`, every characteristic-free content-graded
+alternating Lie ring `L : GradedLieRing d` (valid over any field including char 2,
+and over Z) with per-generator active-output budgets `|H_b| <= n` (`hRank`), and
+every nonzero left-normed word `word : List (Fin d)` using all `d` generators
+(`hall : ∀ b : Fin d, b ∈ word`, `hnz : evalWord L word ≠ L.zero`).
+
+Asymptotic note (outside Lean): optimizing `A` as a function of `n` yields
+`c <= n * exp(O((log n)^(2/3)))`.
 
 Architecture (implementing median-resolution window decoding on top of `SubexpLie.lean` with
 zero duplication of the Jacobi transfer / minimal-split sliding / backward decoding

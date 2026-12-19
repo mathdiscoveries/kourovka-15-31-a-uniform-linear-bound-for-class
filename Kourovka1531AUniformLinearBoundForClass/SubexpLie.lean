@@ -9,10 +9,15 @@ public import Kourovka1531AUniformLinearBoundForClass.RecordsLie
 
 /-!
 End-to-end pure-kernel Lean 4 formalization of the unconditional sub-exponential
-class bound `c < n * 2 ^ (6 * A ^ 2)` (`c <= n * exp(O((log n)^(2/3)))`) for every
-integer `n >= 2` (`2 * n <= 2 ^ (A ^ 3)`) and every characteristic-free content-graded
-alternating Lie ring `L : GradedLieRing d` (valid over any field including char 2,
-and over Z).
+class bound `word.length < n * 2 ^ (6 * A ^ 2)` for every pair of integers
+`n >= 2` and `A >= 1` satisfying `2 * n <= 2 ^ (A ^ 3)`, every characteristic-free
+content-graded alternating Lie ring `L : GradedLieRing d` (valid over any field
+including char 2, and over Z) with per-generator active-output budgets `|H_b| <= n`
+(`hRank`), and every nonzero left-normed word `word : List (Fin d)` using all `d`
+generators (`hall : ∀ b : Fin d, b ∈ word`, `hnz : evalWord L word ≠ L.zero`).
+
+Asymptotic note (outside Lean): optimizing `A` as a function of `n` yields
+`c <= n * exp(O((log n)^(2/3)))`.
 
 Architecture (combining the window-decoding and monotone-plateau
 one-piece zero-division pure-Nat recipe with exact Jacobi split-set transfer and

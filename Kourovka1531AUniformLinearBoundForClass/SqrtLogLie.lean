@@ -13,8 +13,10 @@ public import Kourovka1531AUniformLinearBoundForClass.SqrtLogCore
 Lie-ring side of the sqrt-log transport class bound:
 
 For every `n ≥ 1`, every `A ≥ 8` with `2 * n ≤ 2 ^ (A ^ 2)`, and every content-graded alternating
-Lie ring `L : GradedLieRing d` with per-generator active output budgets `|H_b| ≤ n`, every nonzero
-left-normed word satisfies `word.length < n * 2 ^ (19 * A)`.
+Lie ring `L : GradedLieRing d` with per-generator active output budgets `|H_b| ≤ n` (`hRank`),
+every nonzero left-normed word `word : List (Fin d)` using all `d` generators
+(`_hall : ∀ b : Fin d, b ∈ word`, `hnz : evalWord L word ≠ L.zero`) satisfies
+`word.length < n * 2 ^ (19 * A)`.
 
 With `A = max(8, ⌈√(log₂ (2n))⌉)` this is `c ≤ n · exp(O(√(log n)))` as `n` grows
 (asymptotic corollary remark; not a Lean statement).
