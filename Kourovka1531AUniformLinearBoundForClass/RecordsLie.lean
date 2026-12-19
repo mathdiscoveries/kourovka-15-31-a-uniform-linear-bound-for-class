@@ -7,7 +7,7 @@ module
 
 /-!
 End-to-end pure-kernel Lean 4 formalization of the records-based Lie class bound and
-content multiplicity bound (`m_i + d - 2 <= n => 3 <= d < n`):
+content multiplicity bound (`m_i + d - 2 <= n`, which together with the long-word hypothesis `2 * n < word.length` yields `3 <= d < n`):
 
   For every integer A >= 1, K = 4 ^ A = 2 ^ (2 * A), n >= 1, and every
   Z_{>=0}^d-graded alternating Lie ring L (valid over any field of any
@@ -849,7 +849,7 @@ theorem sliding_N_le_two_n_deg {d : Nat} (L : GradedLieRing d) (n : Nat)
       simp only [degsR, List.length_map] at hcard; omega
     omega
 
-/-! ## 3. Content pivot charge (`m_i + d - 2 <= n => 3 <= d < n`) -/
+/-! ## 3. Content pivot charge (`m_i + d - 2 <= n`; with `2 * n < word.length`, `3 <= d < n`) -/
 
 theorem pivot_word_to_front {d : Nat} (L : GradedLieRing d)
     (w : List (Fin d)) (y : Fin d) (hy : y ∈ w) (hnz : evalWord L w ≠ L.zero) :

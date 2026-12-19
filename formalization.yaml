@@ -40,7 +40,7 @@ sources:
       - "V. D. Mazurov"
     id: "https://arxiv.org/abs/1401.0300"
     type: paper
-    location: "arXiv:1401.0300v51 (2026)"
+    location: "arXiv:1401.0300v51 (2014; v51 2026)"
     relationship: background
     author_endorsement: n/a
     note: >-
@@ -66,7 +66,7 @@ sources:
       - "James Wiegold"
     id: "https://doi.org/10.1515/jgth.1999.026"
     type: paper
-    location: "J. Group Theory (1999), doi:10.1515/jgth.1999.026"
+    location: "J. Group Theory 2 (1999), 373-375, doi:10.1515/jgth.1999.026"
     relationship: background
     author_endorsement: n/a
     note: >-
@@ -111,7 +111,7 @@ sources:
       - "Dan Segal"
     id: "https://doi.org/10.1142/S0218196707004074"
     type: paper
-    location: "Internat. J. Algebra Comput. 17 (2007), no. 5-6, 1073, doi:10.1142/S0218196707004074"
+    location: "Internat. J. Algebra Comput. 17 (2007), no. 5-6, 1073-1083, doi:10.1142/S0218196707004074"
     relationship: background
     author_endorsement: n/a
     note: >-
@@ -169,11 +169,11 @@ sources:
       the p = 2 case.
   - title: "On the class-breadth conjecture for algebras and T-groups"
     authors:
-      - "Eick"
-      - "Fernandez Ayala"
+      - "Bettina Eick"
+      - "Óscar Fernández Ayala"
     id: "https://doi.org/10.1016/j.jalgebra.2025.04.023"
     type: paper
-    location: "J. Algebra (2026), doi:10.1016/j.jalgebra.2025.04.023"
+    location: "J. Algebra 703 (2026), 65-76, doi:10.1016/j.jalgebra.2025.04.023"
     relationship: background
     author_endorsement: n/a
     note: >-
@@ -236,7 +236,7 @@ sources:
       - "A. A. Skutin"
     id: "https://doi.org/10.1070/sm9350"
     type: paper
-    location: "IOP Publishing (2020), doi:10.1070/sm9350"
+    location: "Sbornik: Mathematics 211 (2020), 1795-1800, doi:10.1070/sm9350"
     relationship: background
     author_endorsement: n/a
     note: >-
@@ -268,30 +268,21 @@ automation:
     - method: agent
       framework: "AI systems"
       models: []
-      tool_setup: >-
-        Role split: the human maintainer (Tyler B. Hughes) operated the workflow
-        and curated the repository without manually authoring or refereeing
-        proofs; autonomous AI systems handled mathematical proof discovery,
-        Lean 4 proof construction, and standalone Lean 4.35.0 packaging
-        (specific AI model names and versions are unrecorded in sanitized
-        reader exports where models is empty); mechanical proof checking is
-        performed by the Lean 4.35.0 kernel via lake build on Solution.lean,
-        the library, Sanity.lean, and Verify.lean (Challenge.lean intentionally
-        holds the Palomar Comparator sorry placeholders).
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "ephemeral cloud build"
+    - method: agent
+      framework: "AI systems (statement-fidelity audit)"
+      models: []
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local machine and cloud build VM"
   spend_usd: "not tracked"
-  notes: >-
-    Generated and checked by AI systems. Role split: the human maintainer
-    operated the workflow and curated the repository without manually authoring
-    or refereeing proofs; autonomous AI systems handled mathematical proof
-    discovery, standalone Lean 4 formalization, and packaging (specific AI model
-    identities are unrecorded where models is empty); the Lean 4.35.0 kernel
-    mechanically checks all proofs and axioms in Solution.lean and the library
-    outside Challenge.lean. Partial result toward Kourovka 15.31; does not
-    answer Problem 15.31. No human mathematician has yet refereed the proof.
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
 
 fidelity:
   divergences: >-
@@ -305,13 +296,26 @@ fidelity:
     Lean.
 
 review:
-  status: unchecked
-  reviewers: []
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
   notes: >-
-    Checked via Kourovka1531AUniformLinearBoundForClass/Verify.lean (818 explicitly listed
-    public theorems of Kourovka1531AUniformLinearBoundForClass, excluding compiler-generated auxiliary
-    theorems and calibration checks in Kourovka1531AUniformLinearBoundForClass/Sanity.lean; zero sorry outside
-    Challenge.lean, zero native_decide, standard axioms only). No human
+    Exposes 7 compared theorem specifications in Challenge.lean (which
+    intentionally holds Palomar Comparator sorry placeholders) proved in
+    Solution.lean and verified via Kourovka1531AUniformLinearBoundForClass/Verify.lean
+    (818 explicitly listed public theorems of Kourovka1531AUniformLinearBoundForClass,
+    excluding compiler-generated auxiliary theorems and calibration checks in
+    Kourovka1531AUniformLinearBoundForClass/Sanity.lean; zero sorry outside
+    Challenge.lean, zero native_decide, standard axioms only); comparator.json
+    restricts all 7 compared theorems to the standard axioms, and Palomar
+    submission and Comparator verification of Solution.lean against
+    Challenge.lean are pending. An automated statement-fidelity assessment
+    mapped the 7 formal Lean theorem statements and trusted definitions
+    (SmallGenerators) against their informal mathematical statements; the pinned
+    Kourovka1531AUniformLinearBoundForClass/fidelity.json records the
+    claim-mapping ledger and hypothesis-satisfiability witness references backed
+    by Kourovka1531AUniformLinearBoundForClass/Sanity.lean (internal auditor
+    session entries and raw verdicts are omitted from public exports). No human
     mathematician has yet refereed the proof.
 
 alignment:

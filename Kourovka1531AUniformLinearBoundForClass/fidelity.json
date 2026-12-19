@@ -2,7 +2,7 @@
   "target": "Kourovka1531AUniformLinearBoundForClass",
   "spec_module": "Challenge",
   "spec_sha256": "027bad5452be642692f2583ede055f4d0fadc0e44dbec1fd95dad7f93778452f",
-  "sources_sha256": "970f3b9d0e2cf755d9f400dabf14605c11b7dff8e6639292cf142ba05d8a4ce4",
+  "sources_sha256": "a71772d29c2a3e2f7bc45ffb0d24bc29294fbf934b18cb0619e1c65e69593e31",
   "schema_version": 2,
   "discipline": "pure-math",
   "verdict": "PASS",

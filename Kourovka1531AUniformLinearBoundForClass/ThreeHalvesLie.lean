@@ -7,7 +7,7 @@ module
 
 /-!
 End-to-end pure-kernel Lean 4 formalization of the Lie-algebraic core of
-the 3/2-power Lie class bound and content multiplicity bound (`m_i + d - 2 <= n => d < n`):
+the 3/2-power Lie class bound and content multiplicity bound (`m_i + d - 2 <= n`, which together with the long-word hypothesis `2 * n < word.length` yields `3 <= d < n`):
 
   For every Z_{>=0}^d-graded alternating Lie ring L (valid over any field
   of any characteristic including char 2, and over Z) with generator active
@@ -1022,7 +1022,7 @@ theorem peel_step_activeOutput {d : Nat} (L : GradedLieRing d)
       rw [h0, L.br_zero_left, actLetters_zero]
     exact L.activeOutput_of_br hP' hbr_nz
 
-/-! ## 6. Content pivot charge (`m_i + d - 2 <= n => 3 <= d < n`) -/
+/-! ## 6. Content pivot charge (`m_i + d - 2 <= n`; with `2 * n < word.length`, `3 <= d < n`) -/
 
 theorem filter_len_add_not {α : Type} (L : List α) (p : α → Bool) :
     (L.filter p).length + (L.filter (fun x => !p x)).length = L.length := by
