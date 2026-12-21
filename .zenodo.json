@@ -25,6 +25,11 @@
   ],
   "related_identifiers": [
     {
+      "identifier": "https://doi.org/10.5281/zenodo.25505731",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
       "identifier": "https://mathdiscoveries.org/results/kourovka-15-31-a-uniform-linear-bound-for-class",
       "relation": "isSupplementTo",
       "scheme": "url"

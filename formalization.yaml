@@ -19,9 +19,9 @@ sources:
   - title: "Partial Sub-Quadratic Nilpotency Class Bounds from Generator Breadth (Kourovka 15.31)"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/kourovka-15-31-a-uniform-linear-bound-for-class"
+    id: "https://doi.org/10.5281/zenodo.25505731"
     type: original-proof
-    location: "https://mathdiscoveries.org/results/kourovka-15-31-a-uniform-linear-bound-for-class"
+    location: "https://doi.org/10.5281/zenodo.25505731"
     relationship: other
     author_endorsement: participated
     note: >-
@@ -34,6 +34,7 @@ sources:
       outside Challenge.lean, zero native_decide, and standard axioms only.
       Generated and checked by AI systems. No human mathematician has yet
       refereed the proof.
+      Companion page: https://mathdiscoveries.org/results/kourovka-15-31-a-uniform-linear-bound-for-class.
   - title: "Unsolved Problems in Group Theory: The Kourovka Notebook (Problem 15.31)"
     authors:
       - "E. I. Khukhro"
