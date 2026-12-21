@@ -8,6 +8,7 @@ authors:
     orcid: "https://orcid.org/0000-0001-6221-9014"
 license: "Apache-2.0"
 url: "https://mathdiscoveries.org/results/kourovka-15-31-a-uniform-linear-bound-for-class"
+repository-code: "https://github.com/mathdiscoveries/kourovka-15-31-a-uniform-linear-bound-for-class"
 abstract: >-
   Standalone Lean 4 + Mathlib (v4.35.0) formalization proving seven compared
   theorems (six unconditional all-prime sub-quadratic nilpotency class bounds
