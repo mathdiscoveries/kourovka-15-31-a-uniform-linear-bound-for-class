@@ -1,0 +1,3813 @@
+{
+  "schema_version": 2,
+  "paper_title": "Partial Sub-Quadratic Nilpotency Class Bounds from Generator Breadth",
+  "human_referee_status": "pending",
+  "lean": {
+    "enabled": true,
+    "leandir": "lean",
+    "target": "Kourovka1531AUniformLinearBoundForClass",
+    "root_module": "Kourovka1531AUniformLinearBoundForClass.Verify",
+    "verify_file": "Kourovka1531AUniformLinearBoundForClass/Verify.lean",
+    "axioms_out": "Kourovka1531AUniformLinearBoundForClass/axioms.out",
+    "receipt_json": "Kourovka1531AUniformLinearBoundForClass/receipt.json",
+    "allow_native_decide": false,
+    "allow_partial_in_helpers": false,
+    "require_full_verify_coverage": false,
+    "closure_hashes": {
+      "Kourovka1531AUniformLinearBoundForClass.lean": "45ae087985daca3cc4b418ab4c20d75721e00ad629c09e5ea14e1b94ab71bca0",
+      "Kourovka1531AUniformLinearBoundForClass/Activity.lean": "173b284a579b08dd15c3f01614fbf6251c7dc4c9157e6142f578bace20fb37cc",
+      "Kourovka1531AUniformLinearBoundForClass/Alternating.lean": "df130ae79ce286703762dd4fdc0836fa13bfccf398a34182c2cacd5fa4812513",
+      "Kourovka1531AUniformLinearBoundForClass/Basic.lean": "c84c2b465830fa3bd9e80f85e122b78764dc477e89d9a4d017c142e408bef457",
+      "Kourovka1531AUniformLinearBoundForClass/Charge.lean": "d69c77d1b3fe62e57b3f507a5f9a9ccb813fc1fe9c8b3562d107bbb2edc10b52",
+      "Kourovka1531AUniformLinearBoundForClass/Charging.lean": "be6b9fceb7281135f39e444ca791ed25599dc83dd88d4c8607a01e3da618526e",
+      "Kourovka1531AUniformLinearBoundForClass/Depth.lean": "e5534b2c51a7cd8f24352fe9ed44a5ca0deed1057327d5c62d280752a0f5e665",
+      "Kourovka1531AUniformLinearBoundForClass/NearLinearLie.lean": "2d3abadea505fba552b6c76fafb89c1d31518ef56646ae3d072ef9be812af10f",
+      "Kourovka1531AUniformLinearBoundForClass/PGroupBounds.lean": "b0441ee215906d93f9093dff05a98d2f9b3b2e9c70df272871628d2dd7a2eee0",
+      "Kourovka1531AUniformLinearBoundForClass/PGroupBridge.lean": "d023556e33d7e62a336cb891e6ba43ba978edf826001d33286328bc7353231f5",
+      "Kourovka1531AUniformLinearBoundForClass/PGroupSqrtLog.lean": "ccaf59b6c2863ebf319160737a5bd28c5992a8818b9172a6712c13ed85fee3af",
+      "Kourovka1531AUniformLinearBoundForClass/QuarterSquare.lean": "6a30bfbb1fc817fe89ee17b5ebf7eb099918ef1f47c3b89ef6b85a0d133ec201",
+      "Kourovka1531AUniformLinearBoundForClass/RecordsLie.lean": "681c008765d06ab91a71069aaa2d20cf93e8e1ded3a287d7088344995591476f",
+      "Kourovka1531AUniformLinearBoundForClass/Reuse.lean": "6433e0e9a823556665f1531028d9ebf8ec6ed93465b870ca3bd0dd4e87564b68",
+      "Kourovka1531AUniformLinearBoundForClass/Spec.lean": "eec760b54961066fe47198503320f6cc094c3caff0486d45748756c52996d1a5",
+      "Kourovka1531AUniformLinearBoundForClass/SqrtLogArith.lean": "c6f07b91fad1af9d9ccc56f5c2987fd4eff510014ff4d3540f721db1af04599e",
+      "Kourovka1531AUniformLinearBoundForClass/SqrtLogCore.lean": "73ef072eb4a479be6b5f891d088b4b42abc62242faa5c4abe22232f267c22053",
+      "Kourovka1531AUniformLinearBoundForClass/SqrtLogCount.lean": "783a62321c87697e374e5edeb2b3db91913dc90161a1c3933ccb7dc9d392a940",
+      "Kourovka1531AUniformLinearBoundForClass/SqrtLogDefs.lean": "c9e9583059b6a2dc6d0fa06ede69930773be26e955321c74a08c4bcda39e3b71",
+      "Kourovka1531AUniformLinearBoundForClass/SqrtLogEvents.lean": "d443e3b00340b2a45f8b1fc7f3ab1a2ef2e5402c7bd335a9cf7d0bd183d8e453",
+      "Kourovka1531AUniformLinearBoundForClass/SqrtLogForest.lean": "23b4b5dac94d297bfbf89cf8ea81d95b14205f5cbe96a43362ae17c6b44e38e0",
+      "Kourovka1531AUniformLinearBoundForClass/SqrtLogHalve.lean": "5b6e6fa4add3a37ad0147e38bc4219613bb2d43d24ad64e64c0558e5d9f4693b",
+      "Kourovka1531AUniformLinearBoundForClass/SqrtLogLie.lean": "f1eadf02730e7aeaddac4d2d8178e405619690764ab0bbcd45ad13ccde12a69e",
+      "Kourovka1531AUniformLinearBoundForClass/SqrtLogLocal.lean": "97afda49fc5edf1bda93eb33cdfb190f55afbda5c2d24d80f8691678950de2a5",
+      "Kourovka1531AUniformLinearBoundForClass/SqrtLogPath.lean": "ed54a3a9631209663be3faef2ce2b67964ce7524d94a3c728b0c8beabc2015a9",
+      "Kourovka1531AUniformLinearBoundForClass/SqrtLogPathHit.lean": "58384774aeae3ecffdd3c7f1f69d8549853a2546577429d9b24dafabdba5ed45",
+      "Kourovka1531AUniformLinearBoundForClass/SqrtLogTerm.lean": "853a6caa9c0ea5202900e6a4d92c7938e8e30286a999bc352cfbad8bcb0403bc",
+      "Kourovka1531AUniformLinearBoundForClass/SqrtLogTransport.lean": "033e4483d4c9a472bd23e0b15e6ff6436460937671b95aa050af4db6a394adda",
+      "Kourovka1531AUniformLinearBoundForClass/SqrtLogWalk.lean": "3c2ad408b24c37492b75bfb525f4c471707a84fcab8789df536e244185573ab3",
+      "Kourovka1531AUniformLinearBoundForClass/SubexpFiveLie.lean": "1c253ea59853eb7ff2a525179594b4e8fd50ab53beaaea555f3434495a887c4e",
+      "Kourovka1531AUniformLinearBoundForClass/SubexpLie.lean": "355a8c412e56aba4045483b9e9a254fc09b8da17562b354aaa8e0d80cde660fa",
+      "Kourovka1531AUniformLinearBoundForClass/ThreeHalvesLie.lean": "7c1a3f5885f51ce0d42c54cc2bb842b9fcee17a294d1d54647285fdeb87be369",
+      "Kourovka1531AUniformLinearBoundForClass/Verify.lean": "fc52b240abb04c0f6fefb920f0aca1d38a81332a97c15c08f1bca7fd8c3366ce"
+    },
+    "closure_code_signatures": {
+      "Kourovka1531AUniformLinearBoundForClass.lean": {
+        "code_sha256": "6ae7016b770942cd22d5c012f6a51eaf5a9b9a2dfe265c6c1fefe1e98947128f",
+        "code_lines": 62,
+        "doc_slots": [
+          [
+            18,
+            false,
+            "mod_doc"
+          ],
+          [
+            20,
+            false,
+            "decl_doc"
+          ],
+          [
+            25,
+            false,
+            "decl_doc"
+          ],
+          [
+            32,
+            false,
+            "decl_doc"
+          ],
+          [
+            38,
+            false,
+            "decl_doc"
+          ],
+          [
+            44,
+            false,
+            "decl_doc"
+          ],
+          [
+            50,
+            false,
+            "decl_doc"
+          ],
+          [
+            56,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "Kourovka1531AUniformLinearBoundForClass/Activity.lean": {
+        "code_sha256": "592433aa1fd5dd41b57c716b10b0f4a3aade97539ddae1057bb632c74eafbdf4",
+        "code_lines": 63,
+        "doc_slots": [
+          [
+            2,
+            false,
+            "mod_doc"
+          ],
+          [
+            6,
+            false,
+            "decl_doc"
+          ],
+          [
+            9,
+            false,
+            "decl_doc"
+          ],
+          [
+            30,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "Kourovka1531AUniformLinearBoundForClass/Alternating.lean": {
+        "code_sha256": "5c2c321ff1bac1c43e310a643d4b2d206514e69e2bba2255226e565288b1d85a",
+        "code_lines": 83,
+        "doc_slots": [
+          [
+            4,
+            false,
+            "mod_doc"
+          ],
+          [
+            11,
+            false,
+            "decl_doc"
+          ],
+          [
+            14,
+            false,
+            "decl_doc"
+          ],
+          [
+            23,
+            false,
+            "decl_doc"
+          ],
+          [
+            33,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "Kourovka1531AUniformLinearBoundForClass/Basic.lean": {
+        "code_sha256": "e54064a4cb8ccaed9dbb382251d2f42427e4982686a66c567856f438876203c8",
+        "code_lines": 4,
+        "doc_slots": [
+          [
+            1,
+            false,
+            "mod_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "Kourovka1531AUniformLinearBoundForClass/Charge.lean": {
+        "code_sha256": "e68091a5162a784b0eee0fadb1ab82efb315b614c579ece72e0223438a54b540",
+        "code_lines": 206,
+        "doc_slots": [
+          [
+            2,
+            false,
+            "mod_doc"
+          ],
+          [
+            9,
+            false,
+            "decl_doc"
+          ],
+          [
+            56,
+            false,
+            "decl_doc"
+          ],
+          [
+            92,
+            false,
+            "decl_doc"
+          ],
+          [
+            118,
+            false,
+            "decl_doc"
+          ],
+          [
+            158,
+            false,
+            "decl_doc"
+          ],
+          [
+            193,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "Kourovka1531AUniformLinearBoundForClass/Charging.lean": {
+        "code_sha256": "d6328140cea5e9391897997b6d403e65bdefb81e8132906725c4fa21b42e3290",
+        "code_lines": 56,
+        "doc_slots": [
+          [
+            2,
+            false,
+            "mod_doc"
+          ],
+          [
+            5,
+            false,
+            "decl_doc"
+          ],
+          [
+            41,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "Kourovka1531AUniformLinearBoundForClass/Depth.lean": {
+        "code_sha256": "ee5a891cfe58b53084cb75a5144f2c94a0e926e5d947d20af3ebaf16dcb41950",
+        "code_lines": 147,
+        "doc_slots": [
+          [
+            1,
+            false,
+            "mod_doc"
+          ],
+          [
+            26,
+            false,
+            "decl_doc"
+          ],
+          [
+            70,
+            false,
+            "decl_doc"
+          ],
+          [
+            133,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "Kourovka1531AUniformLinearBoundForClass/NearLinearLie.lean": {
+        "code_sha256": "8870f5c1d6548d3a9d720bdf75f3bf02a8d5c174de58440eeae8486f13c0e276",
+        "code_lines": 2551,
+        "doc_slots": [
+          [
+            1,
+            false,
+            "mod_doc"
+          ],
+          [
+            3,
+            false,
+            "mod_doc"
+          ],
+          [
+            103,
+            false,
+            "decl_doc"
+          ],
+          [
+            154,
+            false,
+            "decl_doc"
+          ],
+          [
+            156,
+            false,
+            "decl_doc"
+          ],
+          [
+            170,
+            false,
+            "decl_doc"
+          ],
+          [
+            197,
+            false,
+            "decl_doc"
+          ],
+          [
+            338,
+            false,
+            "mod_doc"
+          ],
+          [
+            405,
+            false,
+            "decl_doc"
+          ],
+          [
+            462,
+            false,
+            "decl_doc"
+          ],
+          [
+            556,
+            false,
+            "decl_doc"
+          ],
+          [
+            605,
+            false,
+            "decl_doc"
+          ],
+          [
+            718,
+            false,
+            "mod_doc"
+          ],
+          [
+            1071,
+            false,
+            "mod_doc"
+          ],
+          [
+            1071,
+            false,
+            "decl_doc"
+          ],
+          [
+            1074,
+            false,
+            "decl_doc"
+          ],
+          [
+            1079,
+            false,
+            "decl_doc"
+          ],
+          [
+            1162,
+            false,
+            "decl_doc"
+          ],
+          [
+            1189,
+            false,
+            "decl_doc"
+          ],
+          [
+            1201,
+            false,
+            "decl_doc"
+          ],
+          [
+            1218,
+            false,
+            "decl_doc"
+          ],
+          [
+            1300,
+            false,
+            "decl_doc"
+          ],
+          [
+            1302,
+            false,
+            "decl_doc"
+          ],
+          [
+            1304,
+            false,
+            "decl_doc"
+          ],
+          [
+            1501,
+            false,
+            "mod_doc"
+          ],
+          [
+            1501,
+            false,
+            "decl_doc"
+          ],
+          [
+            1580,
+            false,
+            "decl_doc"
+          ],
+          [
+            1617,
+            false,
+            "decl_doc"
+          ],
+          [
+            1680,
+            false,
+            "decl_doc"
+          ],
+          [
+            1696,
+            false,
+            "mod_doc"
+          ],
+          [
+            1753,
+            false,
+            "decl_doc"
+          ],
+          [
+            1784,
+            false,
+            "decl_doc"
+          ],
+          [
+            1815,
+            false,
+            "decl_doc"
+          ],
+          [
+            1968,
+            false,
+            "decl_doc"
+          ],
+          [
+            2012,
+            false,
+            "mod_doc"
+          ],
+          [
+            2012,
+            false,
+            "decl_doc"
+          ],
+          [
+            2083,
+            false,
+            "decl_doc"
+          ],
+          [
+            2118,
+            false,
+            "decl_doc"
+          ],
+          [
+            2523,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "Kourovka1531AUniformLinearBoundForClass/PGroupBounds.lean": {
+        "code_sha256": "274366422a39b2fd54b103eabf495b275ed5809c53aa35f10d13e57b373af503",
+        "code_lines": 196,
+        "doc_slots": [
+          [
+            9,
+            false,
+            "mod_doc"
+          ],
+          [
+            12,
+            false,
+            "decl_doc"
+          ],
+          [
+            41,
+            false,
+            "decl_doc"
+          ],
+          [
+            70,
+            false,
+            "decl_doc"
+          ],
+          [
+            99,
+            false,
+            "decl_doc"
+          ],
+          [
+            116,
+            false,
+            "decl_doc"
+          ],
+          [
+            132,
+            false,
+            "decl_doc"
+          ],
+          [
+            147,
+            false,
+            "decl_doc"
+          ],
+          [
+            181,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "Kourovka1531AUniformLinearBoundForClass/PGroupBridge.lean": {
+        "code_sha256": "ae089c82aea5c3cb67909e2fc08c740c557f48e3d7a35802e944ab02ef9a73ae",
+        "code_lines": 2635,
+        "doc_slots": [
+          [
+            14,
+            false,
+            "mod_doc"
+          ],
+          [
+            17,
+            false,
+            "mod_doc"
+          ],
+          [
+            111,
+            false,
+            "decl_doc"
+          ],
+          [
+            157,
+            false,
+            "mod_doc"
+          ],
+          [
+            242,
+            false,
+            "mod_doc"
+          ],
+          [
+            244,
+            false,
+            "decl_doc"
+          ],
+          [
+            251,
+            false,
+            "decl_doc"
+          ],
+          [
+            255,
+            false,
+            "decl_doc"
+          ],
+          [
+            267,
+            false,
+            "decl_doc"
+          ],
+          [
+            297,
+            false,
+            "decl_doc"
+          ],
+          [
+            317,
+            false,
+            "decl_doc"
+          ],
+          [
+            332,
+            false,
+            "decl_doc"
+          ],
+          [
+            347,
+            false,
+            "decl_doc"
+          ],
+          [
+            351,
+            false,
+            "decl_doc"
+          ],
+          [
+            374,
+            false,
+            "decl_doc"
+          ],
+          [
+            381,
+            false,
+            "decl_doc"
+          ],
+          [
+            397,
+            false,
+            "decl_doc"
+          ],
+          [
+            411,
+            false,
+            "decl_doc"
+          ],
+          [
+            418,
+            false,
+            "decl_doc"
+          ],
+          [
+            427,
+            false,
+            "decl_doc"
+          ],
+          [
+            477,
+            false,
+            "decl_doc"
+          ],
+          [
+            533,
+            false,
+            "decl_doc"
+          ],
+          [
+            589,
+            false,
+            "decl_doc"
+          ],
+          [
+            695,
+            false,
+            "decl_doc"
+          ],
+          [
+            778,
+            false,
+            "decl_doc"
+          ],
+          [
+            797,
+            false,
+            "decl_doc"
+          ],
+          [
+            799,
+            false,
+            "decl_doc"
+          ],
+          [
+            814,
+            false,
+            "decl_doc"
+          ],
+          [
+            829,
+            false,
+            "decl_doc"
+          ],
+          [
+            903,
+            false,
+            "decl_doc"
+          ],
+          [
+            949,
+            false,
+            "decl_doc"
+          ],
+          [
+            958,
+            false,
+            "decl_doc"
+          ],
+          [
+            1087,
+            false,
+            "mod_doc"
+          ],
+          [
+            1087,
+            false,
+            "decl_doc"
+          ],
+          [
+            1089,
+            false,
+            "decl_doc"
+          ],
+          [
+            1095,
+            false,
+            "decl_doc"
+          ],
+          [
+            1135,
+            false,
+            "decl_doc"
+          ],
+          [
+            1147,
+            false,
+            "decl_doc"
+          ],
+          [
+            1192,
+            false,
+            "decl_doc"
+          ],
+          [
+            1218,
+            false,
+            "decl_doc"
+          ],
+          [
+            1360,
+            false,
+            "decl_doc"
+          ],
+          [
+            1393,
+            false,
+            "decl_doc"
+          ],
+          [
+            1398,
+            false,
+            "decl_doc"
+          ],
+          [
+            1490,
+            false,
+            "mod_doc"
+          ],
+          [
+            1491,
+            false,
+            "decl_doc"
+          ],
+          [
+            1565,
+            false,
+            "decl_doc"
+          ],
+          [
+            1589,
+            false,
+            "decl_doc"
+          ],
+          [
+            1607,
+            false,
+            "decl_doc"
+          ],
+          [
+            1615,
+            false,
+            "decl_doc"
+          ],
+          [
+            1619,
+            false,
+            "decl_doc"
+          ],
+          [
+            1647,
+            false,
+            "decl_doc"
+          ],
+          [
+            1714,
+            false,
+            "decl_doc"
+          ],
+          [
+            1717,
+            false,
+            "decl_doc"
+          ],
+          [
+            1734,
+            false,
+            "decl_doc"
+          ],
+          [
+            1742,
+            false,
+            "decl_doc"
+          ],
+          [
+            1749,
+            false,
+            "decl_doc"
+          ],
+          [
+            1786,
+            false,
+            "decl_doc"
+          ],
+          [
+            1800,
+            false,
+            "decl_doc"
+          ],
+          [
+            1872,
+            false,
+            "decl_doc"
+          ],
+          [
+            1873,
+            false,
+            "decl_doc"
+          ],
+          [
+            1907,
+            false,
+            "decl_doc"
+          ],
+          [
+            1970,
+            false,
+            "decl_doc"
+          ],
+          [
+            2190,
+            false,
+            "decl_doc"
+          ],
+          [
+            2196,
+            false,
+            "decl_doc"
+          ],
+          [
+            2237,
+            false,
+            "decl_doc"
+          ],
+          [
+            2269,
+            false,
+            "decl_doc"
+          ],
+          [
+            2429,
+            false,
+            "mod_doc"
+          ],
+          [
+            2429,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "Kourovka1531AUniformLinearBoundForClass/PGroupSqrtLog.lean": {
+        "code_sha256": "8b3e942ba10f4baca256e616cb875d058e5a338ec9d08dc9d45b6f739d684221",
+        "code_lines": 22,
+        "doc_slots": [
+          [
+            4,
+            false,
+            "mod_doc"
+          ],
+          [
+            7,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "Kourovka1531AUniformLinearBoundForClass/QuarterSquare.lean": {
+        "code_sha256": "a085e921bb3ccf1c51bcc14c3661a0ce34c92adacff5eba70a4b77229e9dc316",
+        "code_lines": 66,
+        "doc_slots": [
+          [
+            4,
+            false,
+            "mod_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "Kourovka1531AUniformLinearBoundForClass/RecordsLie.lean": {
+        "code_sha256": "4153402185d534ead719d9cc7ce75c083dc6b4a2ff8474dc6ddc747dd66cb228",
+        "code_lines": 2587,
+        "doc_slots": [
+          [
+            1,
+            false,
+            "mod_doc"
+          ],
+          [
+            3,
+            false,
+            "mod_doc"
+          ],
+          [
+            103,
+            false,
+            "decl_doc"
+          ],
+          [
+            154,
+            false,
+            "decl_doc"
+          ],
+          [
+            156,
+            false,
+            "decl_doc"
+          ],
+          [
+            170,
+            false,
+            "decl_doc"
+          ],
+          [
+            197,
+            false,
+            "decl_doc"
+          ],
+          [
+            338,
+            false,
+            "mod_doc"
+          ],
+          [
+            405,
+            false,
+            "decl_doc"
+          ],
+          [
+            462,
+            false,
+            "decl_doc"
+          ],
+          [
+            556,
+            false,
+            "decl_doc"
+          ],
+          [
+            605,
+            false,
+            "decl_doc"
+          ],
+          [
+            718,
+            false,
+            "mod_doc"
+          ],
+          [
+            1071,
+            false,
+            "mod_doc"
+          ],
+          [
+            1071,
+            false,
+            "decl_doc"
+          ],
+          [
+            1074,
+            false,
+            "decl_doc"
+          ],
+          [
+            1079,
+            false,
+            "decl_doc"
+          ],
+          [
+            1162,
+            false,
+            "decl_doc"
+          ],
+          [
+            1189,
+            false,
+            "decl_doc"
+          ],
+          [
+            1201,
+            false,
+            "decl_doc"
+          ],
+          [
+            1218,
+            false,
+            "decl_doc"
+          ],
+          [
+            1300,
+            false,
+            "decl_doc"
+          ],
+          [
+            1302,
+            false,
+            "decl_doc"
+          ],
+          [
+            1304,
+            false,
+            "decl_doc"
+          ],
+          [
+            1501,
+            false,
+            "mod_doc"
+          ],
+          [
+            1501,
+            false,
+            "decl_doc"
+          ],
+          [
+            1598,
+            false,
+            "decl_doc"
+          ],
+          [
+            1635,
+            false,
+            "decl_doc"
+          ],
+          [
+            1698,
+            false,
+            "decl_doc"
+          ],
+          [
+            1714,
+            false,
+            "mod_doc"
+          ],
+          [
+            1788,
+            false,
+            "decl_doc"
+          ],
+          [
+            1819,
+            false,
+            "decl_doc"
+          ],
+          [
+            1850,
+            false,
+            "decl_doc"
+          ],
+          [
+            2003,
+            false,
+            "decl_doc"
+          ],
+          [
+            2047,
+            false,
+            "mod_doc"
+          ],
+          [
+            2047,
+            false,
+            "decl_doc"
+          ],
+          [
+            2054,
+            false,
+            "decl_doc"
+          ],
+          [
+            2115,
+            false,
+            "decl_doc"
+          ],
+          [
+            2143,
+            false,
+            "decl_doc"
+          ],
+          [
+            2560,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "Kourovka1531AUniformLinearBoundForClass/Reuse.lean": {
+        "code_sha256": "810a4cbf1a5054eb1545871ee16e59bceae92b44a341511907d8f27b863870c4",
+        "code_lines": 204,
+        "doc_slots": [
+          [
+            1,
+            false,
+            "mod_doc"
+          ],
+          [
+            8,
+            false,
+            "decl_doc"
+          ],
+          [
+            28,
+            false,
+            "decl_doc"
+          ],
+          [
+            55,
+            false,
+            "decl_doc"
+          ],
+          [
+            106,
+            false,
+            "decl_doc"
+          ],
+          [
+            173,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "Kourovka1531AUniformLinearBoundForClass/Spec.lean": {
+        "code_sha256": "1669fbf53ddbce3bfe9263cbec5f6f0f6dcdff6529398c160615e467a9c6d44f",
+        "code_lines": 15,
+        "doc_slots": [
+          [
+            2,
+            false,
+            "mod_doc"
+          ],
+          [
+            4,
+            false,
+            "decl_doc"
+          ],
+          [
+            6,
+            false,
+            "decl_doc"
+          ],
+          [
+            10,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "Kourovka1531AUniformLinearBoundForClass/SqrtLogArith.lean": {
+        "code_sha256": "b50adf7be7bc55b2394fd528dbc71c562d306b26ea52767712bc40221c4e42d0",
+        "code_lines": 203,
+        "doc_slots": [
+          [
+            2,
+            false,
+            "mod_doc"
+          ],
+          [
+            5,
+            false,
+            "mod_doc"
+          ],
+          [
+            64,
+            false,
+            "mod_doc"
+          ],
+          [
+            76,
+            false,
+            "mod_doc"
+          ],
+          [
+            130,
+            false,
+            "mod_doc"
+          ],
+          [
+            146,
+            false,
+            "mod_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "Kourovka1531AUniformLinearBoundForClass/SqrtLogCore.lean": {
+        "code_sha256": "5dfa834286a370da69483a136ca81eac5499a1f927aea57c5e6ea44cdd46d6be",
+        "code_lines": 252,
+        "doc_slots": [
+          [
+            5,
+            false,
+            "mod_doc"
+          ],
+          [
+            8,
+            false,
+            "mod_doc"
+          ],
+          [
+            8,
+            false,
+            "decl_doc"
+          ],
+          [
+            16,
+            false,
+            "decl_doc"
+          ],
+          [
+            25,
+            false,
+            "decl_doc"
+          ],
+          [
+            45,
+            false,
+            "decl_doc"
+          ],
+          [
+            57,
+            false,
+            "decl_doc"
+          ],
+          [
+            68,
+            false,
+            "decl_doc"
+          ],
+          [
+            75,
+            false,
+            "decl_doc"
+          ],
+          [
+            92,
+            false,
+            "mod_doc"
+          ],
+          [
+            95,
+            false,
+            "decl_doc"
+          ],
+          [
+            97,
+            false,
+            "decl_doc"
+          ],
+          [
+            123,
+            false,
+            "decl_doc"
+          ],
+          [
+            142,
+            false,
+            "decl_doc"
+          ],
+          [
+            167,
+            false,
+            "decl_doc"
+          ],
+          [
+            213,
+            false,
+            "mod_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "Kourovka1531AUniformLinearBoundForClass/SqrtLogCount.lean": {
+        "code_sha256": "9f2293177f4655b34e001790a79f556082d246a98eeac46804707cc0994757de",
+        "code_lines": 295,
+        "doc_slots": [
+          [
+            2,
+            false,
+            "mod_doc"
+          ],
+          [
+            5,
+            false,
+            "mod_doc"
+          ],
+          [
+            5,
+            false,
+            "decl_doc"
+          ],
+          [
+            27,
+            false,
+            "decl_doc"
+          ],
+          [
+            49,
+            false,
+            "decl_doc"
+          ],
+          [
+            71,
+            false,
+            "decl_doc"
+          ],
+          [
+            80,
+            false,
+            "mod_doc"
+          ],
+          [
+            199,
+            false,
+            "mod_doc"
+          ],
+          [
+            225,
+            false,
+            "mod_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "Kourovka1531AUniformLinearBoundForClass/SqrtLogDefs.lean": {
+        "code_sha256": "6579aa829aa8376569e29679787e83748e982860cd61e776e66fc4c48d851832",
+        "code_lines": 33,
+        "doc_slots": [
+          [
+            3,
+            false,
+            "mod_doc"
+          ],
+          [
+            6,
+            false,
+            "mod_doc"
+          ],
+          [
+            6,
+            false,
+            "decl_doc"
+          ],
+          [
+            10,
+            false,
+            "decl_doc"
+          ],
+          [
+            11,
+            false,
+            "decl_doc"
+          ],
+          [
+            12,
+            false,
+            "decl_doc"
+          ],
+          [
+            14,
+            false,
+            "decl_doc"
+          ],
+          [
+            15,
+            false,
+            "mod_doc"
+          ],
+          [
+            15,
+            false,
+            "decl_doc"
+          ],
+          [
+            18,
+            false,
+            "decl_doc"
+          ],
+          [
+            20,
+            false,
+            "decl_doc"
+          ],
+          [
+            22,
+            false,
+            "decl_doc"
+          ],
+          [
+            24,
+            false,
+            "mod_doc"
+          ],
+          [
+            24,
+            false,
+            "decl_doc"
+          ],
+          [
+            26,
+            false,
+            "decl_doc"
+          ],
+          [
+            28,
+            false,
+            "decl_doc"
+          ],
+          [
+            30,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "Kourovka1531AUniformLinearBoundForClass/SqrtLogEvents.lean": {
+        "code_sha256": "95696d187e2f14f31980ca4f1e44abe1f2d170497e0d52b4a08f23922a43acb3",
+        "code_lines": 29,
+        "doc_slots": [
+          [
+            2,
+            false,
+            "mod_doc"
+          ],
+          [
+            8,
+            false,
+            "decl_doc"
+          ],
+          [
+            12,
+            false,
+            "decl_doc"
+          ],
+          [
+            20,
+            false,
+            "decl_doc"
+          ],
+          [
+            26,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "Kourovka1531AUniformLinearBoundForClass/SqrtLogForest.lean": {
+        "code_sha256": "3de8ea43296ef4ab2d3581f0ee47de43f16ac6efddd249681c791225c41bfa82",
+        "code_lines": 427,
+        "doc_slots": [
+          [
+            2,
+            false,
+            "mod_doc"
+          ],
+          [
+            5,
+            false,
+            "mod_doc"
+          ],
+          [
+            68,
+            false,
+            "mod_doc"
+          ],
+          [
+            74,
+            false,
+            "decl_doc"
+          ],
+          [
+            115,
+            false,
+            "mod_doc"
+          ],
+          [
+            129,
+            false,
+            "decl_doc"
+          ],
+          [
+            141,
+            false,
+            "decl_doc"
+          ],
+          [
+            178,
+            false,
+            "mod_doc"
+          ],
+          [
+            178,
+            false,
+            "decl_doc"
+          ],
+          [
+            182,
+            false,
+            "decl_doc"
+          ],
+          [
+            202,
+            false,
+            "decl_doc"
+          ],
+          [
+            227,
+            false,
+            "decl_doc"
+          ],
+          [
+            248,
+            false,
+            "mod_doc"
+          ],
+          [
+            248,
+            false,
+            "decl_doc"
+          ],
+          [
+            358,
+            false,
+            "decl_doc"
+          ],
+          [
+            409,
+            false,
+            "mod_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "Kourovka1531AUniformLinearBoundForClass/SqrtLogHalve.lean": {
+        "code_sha256": "86b113c963ae896d95bbdc0b473a4929225f31d99a3921f0c7c35670c022fd7c",
+        "code_lines": 143,
+        "doc_slots": [
+          [
+            3,
+            false,
+            "mod_doc"
+          ],
+          [
+            6,
+            false,
+            "decl_doc"
+          ],
+          [
+            9,
+            false,
+            "decl_doc"
+          ],
+          [
+            21,
+            false,
+            "decl_doc"
+          ],
+          [
+            40,
+            false,
+            "decl_doc"
+          ],
+          [
+            67,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "Kourovka1531AUniformLinearBoundForClass/SqrtLogLie.lean": {
+        "code_sha256": "2f191009368552958cfa36c7f3e63f1e6a48e50c4d763cf4e0013794c4d27586",
+        "code_lines": 38,
+        "doc_slots": [
+          [
+            4,
+            false,
+            "mod_doc"
+          ],
+          [
+            7,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "Kourovka1531AUniformLinearBoundForClass/SqrtLogLocal.lean": {
+        "code_sha256": "9ce031bf65e8d31fdcf285889989e5c178ec129b28637bf33a6366901a83694b",
+        "code_lines": 273,
+        "doc_slots": [
+          [
+            1,
+            false,
+            "mod_doc"
+          ],
+          [
+            2,
+            false,
+            "mod_doc"
+          ],
+          [
+            8,
+            false,
+            "decl_doc"
+          ],
+          [
+            14,
+            false,
+            "decl_doc"
+          ],
+          [
+            28,
+            false,
+            "decl_doc"
+          ],
+          [
+            39,
+            false,
+            "decl_doc"
+          ],
+          [
+            71,
+            false,
+            "decl_doc"
+          ],
+          [
+            113,
+            false,
+            "decl_doc"
+          ],
+          [
+            123,
+            false,
+            "decl_doc"
+          ],
+          [
+            129,
+            false,
+            "decl_doc"
+          ],
+          [
+            220,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "Kourovka1531AUniformLinearBoundForClass/SqrtLogPath.lean": {
+        "code_sha256": "757de34bf3c7a0e7fa5f47c26113855d92ca5a52076e7093f7ce2b89401575fb",
+        "code_lines": 519,
+        "doc_slots": [
+          [
+            2,
+            false,
+            "mod_doc"
+          ],
+          [
+            5,
+            false,
+            "mod_doc"
+          ],
+          [
+            5,
+            false,
+            "decl_doc"
+          ],
+          [
+            6,
+            false,
+            "decl_doc"
+          ],
+          [
+            8,
+            false,
+            "decl_doc"
+          ],
+          [
+            48,
+            false,
+            "decl_doc"
+          ],
+          [
+            70,
+            false,
+            "mod_doc"
+          ],
+          [
+            84,
+            false,
+            "mod_doc"
+          ],
+          [
+            96,
+            false,
+            "decl_doc"
+          ],
+          [
+            177,
+            false,
+            "mod_doc"
+          ],
+          [
+            199,
+            false,
+            "mod_doc"
+          ],
+          [
+            226,
+            false,
+            "mod_doc"
+          ],
+          [
+            258,
+            false,
+            "mod_doc"
+          ],
+          [
+            258,
+            false,
+            "decl_doc"
+          ],
+          [
+            263,
+            false,
+            "decl_doc"
+          ],
+          [
+            268,
+            false,
+            "decl_doc"
+          ],
+          [
+            279,
+            false,
+            "decl_doc"
+          ],
+          [
+            285,
+            false,
+            "decl_doc"
+          ],
+          [
+            318,
+            false,
+            "decl_doc"
+          ],
+          [
+            495,
+            false,
+            "mod_doc"
+          ],
+          [
+            495,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "Kourovka1531AUniformLinearBoundForClass/SqrtLogPathHit.lean": {
+        "code_sha256": "334bb192a8a0320ce808ce91363c345a5cb4809f68a7211adc8c2a56aae507d6",
+        "code_lines": 156,
+        "doc_slots": [
+          [
+            5,
+            false,
+            "mod_doc"
+          ],
+          [
+            8,
+            false,
+            "mod_doc"
+          ],
+          [
+            8,
+            false,
+            "decl_doc"
+          ],
+          [
+            9,
+            false,
+            "decl_doc"
+          ],
+          [
+            20,
+            false,
+            "decl_doc"
+          ],
+          [
+            44,
+            false,
+            "decl_doc"
+          ],
+          [
+            52,
+            false,
+            "decl_doc"
+          ],
+          [
+            75,
+            false,
+            "decl_doc"
+          ],
+          [
+            127,
+            false,
+            "mod_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "Kourovka1531AUniformLinearBoundForClass/SqrtLogTerm.lean": {
+        "code_sha256": "f22557baed4755d53d97ee3a0ded9101c0e26f220318df55846c02c92e9c257b",
+        "code_lines": 374,
+        "doc_slots": [
+          [
+            4,
+            false,
+            "mod_doc"
+          ],
+          [
+            7,
+            false,
+            "mod_doc"
+          ],
+          [
+            30,
+            false,
+            "decl_doc"
+          ],
+          [
+            44,
+            false,
+            "decl_doc"
+          ],
+          [
+            72,
+            false,
+            "decl_doc"
+          ],
+          [
+            95,
+            false,
+            "decl_doc"
+          ],
+          [
+            157,
+            false,
+            "mod_doc"
+          ],
+          [
+            180,
+            false,
+            "mod_doc"
+          ],
+          [
+            209,
+            false,
+            "mod_doc"
+          ],
+          [
+            228,
+            false,
+            "mod_doc"
+          ],
+          [
+            228,
+            false,
+            "decl_doc"
+          ],
+          [
+            231,
+            false,
+            "decl_doc"
+          ],
+          [
+            235,
+            false,
+            "decl_doc"
+          ],
+          [
+            317,
+            false,
+            "mod_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "Kourovka1531AUniformLinearBoundForClass/SqrtLogTransport.lean": {
+        "code_sha256": "c3694befb6550f16555feb247502f2eebe058648aacd3fabf79478635f951078",
+        "code_lines": 211,
+        "doc_slots": [
+          [
+            1,
+            false,
+            "mod_doc"
+          ],
+          [
+            2,
+            false,
+            "mod_doc"
+          ],
+          [
+            17,
+            false,
+            "decl_doc"
+          ],
+          [
+            53,
+            false,
+            "decl_doc"
+          ],
+          [
+            102,
+            false,
+            "decl_doc"
+          ],
+          [
+            136,
+            false,
+            "decl_doc"
+          ],
+          [
+            141,
+            false,
+            "decl_doc"
+          ],
+          [
+            157,
+            false,
+            "decl_doc"
+          ],
+          [
+            185,
+            false,
+            "decl_doc"
+          ],
+          [
+            204,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "Kourovka1531AUniformLinearBoundForClass/SqrtLogWalk.lean": {
+        "code_sha256": "6fd171fe452e188b00998c6d2473d2941eff48d68393b9fbf2081b183a248b35",
+        "code_lines": 623,
+        "doc_slots": [
+          [
+            2,
+            false,
+            "mod_doc"
+          ],
+          [
+            147,
+            false,
+            "decl_doc"
+          ],
+          [
+            167,
+            false,
+            "decl_doc"
+          ],
+          [
+            187,
+            false,
+            "decl_doc"
+          ],
+          [
+            207,
+            false,
+            "decl_doc"
+          ],
+          [
+            228,
+            false,
+            "decl_doc"
+          ],
+          [
+            233,
+            false,
+            "decl_doc"
+          ],
+          [
+            264,
+            false,
+            "mod_doc"
+          ],
+          [
+            422,
+            false,
+            "mod_doc"
+          ],
+          [
+            506,
+            false,
+            "decl_doc"
+          ],
+          [
+            570,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "Kourovka1531AUniformLinearBoundForClass/SubexpFiveLie.lean": {
+        "code_sha256": "fe0aaa6918aa2bc09125bdd0b6a25f45f4a4a0a4ea6f168e7d0d5b25f81293b6",
+        "code_lines": 2660,
+        "doc_slots": [
+          [
+            3,
+            false,
+            "mod_doc"
+          ],
+          [
+            7,
+            false,
+            "mod_doc"
+          ],
+          [
+            192,
+            false,
+            "decl_doc"
+          ],
+          [
+            212,
+            false,
+            "decl_doc"
+          ],
+          [
+            221,
+            false,
+            "decl_doc"
+          ],
+          [
+            522,
+            false,
+            "decl_doc"
+          ],
+          [
+            627,
+            false,
+            "mod_doc"
+          ],
+          [
+            835,
+            false,
+            "mod_doc"
+          ],
+          [
+            1209,
+            false,
+            "mod_doc"
+          ],
+          [
+            1209,
+            false,
+            "decl_doc"
+          ],
+          [
+            1227,
+            false,
+            "decl_doc"
+          ],
+          [
+            1953,
+            false,
+            "mod_doc"
+          ],
+          [
+            1953,
+            false,
+            "decl_doc"
+          ],
+          [
+            2002,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "Kourovka1531AUniformLinearBoundForClass/SubexpLie.lean": {
+        "code_sha256": "3447d401a95e9a988fae2492e28a5d586b7bb31e8fb97f1b8b9ead78ee5dbf70",
+        "code_lines": 3519,
+        "doc_slots": [
+          [
+            2,
+            false,
+            "mod_doc"
+          ],
+          [
+            5,
+            false,
+            "mod_doc"
+          ],
+          [
+            5,
+            false,
+            "decl_doc"
+          ],
+          [
+            93,
+            false,
+            "mod_doc"
+          ],
+          [
+            93,
+            false,
+            "decl_doc"
+          ],
+          [
+            123,
+            false,
+            "decl_doc"
+          ],
+          [
+            175,
+            false,
+            "decl_doc"
+          ],
+          [
+            186,
+            false,
+            "decl_doc"
+          ],
+          [
+            207,
+            false,
+            "mod_doc"
+          ],
+          [
+            207,
+            false,
+            "decl_doc"
+          ],
+          [
+            216,
+            false,
+            "decl_doc"
+          ],
+          [
+            224,
+            false,
+            "decl_doc"
+          ],
+          [
+            241,
+            false,
+            "decl_doc"
+          ],
+          [
+            287,
+            false,
+            "decl_doc"
+          ],
+          [
+            304,
+            false,
+            "decl_doc"
+          ],
+          [
+            309,
+            false,
+            "decl_doc"
+          ],
+          [
+            341,
+            false,
+            "decl_doc"
+          ],
+          [
+            386,
+            false,
+            "decl_doc"
+          ],
+          [
+            412,
+            false,
+            "decl_doc"
+          ],
+          [
+            443,
+            false,
+            "decl_doc"
+          ],
+          [
+            465,
+            false,
+            "decl_doc"
+          ],
+          [
+            478,
+            false,
+            "decl_doc"
+          ],
+          [
+            483,
+            false,
+            "decl_doc"
+          ],
+          [
+            524,
+            false,
+            "decl_doc"
+          ],
+          [
+            587,
+            false,
+            "decl_doc"
+          ],
+          [
+            614,
+            false,
+            "decl_doc"
+          ],
+          [
+            630,
+            false,
+            "decl_doc"
+          ],
+          [
+            659,
+            false,
+            "decl_doc"
+          ],
+          [
+            661,
+            false,
+            "decl_doc"
+          ],
+          [
+            700,
+            false,
+            "decl_doc"
+          ],
+          [
+            747,
+            false,
+            "mod_doc"
+          ],
+          [
+            747,
+            false,
+            "decl_doc"
+          ],
+          [
+            780,
+            false,
+            "decl_doc"
+          ],
+          [
+            829,
+            false,
+            "decl_doc"
+          ],
+          [
+            839,
+            false,
+            "decl_doc"
+          ],
+          [
+            853,
+            false,
+            "decl_doc"
+          ],
+          [
+            859,
+            false,
+            "decl_doc"
+          ],
+          [
+            867,
+            false,
+            "decl_doc"
+          ],
+          [
+            913,
+            false,
+            "decl_doc"
+          ],
+          [
+            950,
+            false,
+            "decl_doc"
+          ],
+          [
+            1021,
+            false,
+            "decl_doc"
+          ],
+          [
+            1114,
+            false,
+            "decl_doc"
+          ],
+          [
+            1144,
+            false,
+            "decl_doc"
+          ],
+          [
+            1245,
+            false,
+            "mod_doc"
+          ],
+          [
+            1245,
+            false,
+            "decl_doc"
+          ],
+          [
+            1279,
+            false,
+            "decl_doc"
+          ],
+          [
+            1406,
+            false,
+            "decl_doc"
+          ],
+          [
+            1422,
+            false,
+            "decl_doc"
+          ],
+          [
+            1483,
+            false,
+            "decl_doc"
+          ],
+          [
+            1526,
+            false,
+            "decl_doc"
+          ],
+          [
+            1543,
+            false,
+            "decl_doc"
+          ],
+          [
+            1625,
+            false,
+            "decl_doc"
+          ],
+          [
+            1631,
+            false,
+            "decl_doc"
+          ],
+          [
+            1666,
+            false,
+            "decl_doc"
+          ],
+          [
+            1811,
+            false,
+            "decl_doc"
+          ],
+          [
+            1814,
+            false,
+            "decl_doc"
+          ],
+          [
+            2407,
+            false,
+            "mod_doc"
+          ],
+          [
+            2407,
+            false,
+            "decl_doc"
+          ],
+          [
+            2423,
+            false,
+            "decl_doc"
+          ],
+          [
+            2572,
+            false,
+            "mod_doc"
+          ],
+          [
+            2634,
+            false,
+            "decl_doc"
+          ],
+          [
+            2703,
+            false,
+            "decl_doc"
+          ],
+          [
+            2760,
+            false,
+            "decl_doc"
+          ],
+          [
+            2799,
+            false,
+            "decl_doc"
+          ],
+          [
+            2929,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "Kourovka1531AUniformLinearBoundForClass/ThreeHalvesLie.lean": {
+        "code_sha256": "d19266546405b691ca9d2f40bebc21023125cebb49093d5899a5640155ab0b55",
+        "code_lines": 2798,
+        "doc_slots": [
+          [
+            1,
+            false,
+            "mod_doc"
+          ],
+          [
+            3,
+            false,
+            "mod_doc"
+          ],
+          [
+            136,
+            false,
+            "decl_doc"
+          ],
+          [
+            187,
+            false,
+            "decl_doc"
+          ],
+          [
+            196,
+            false,
+            "mod_doc"
+          ],
+          [
+            329,
+            false,
+            "decl_doc"
+          ],
+          [
+            346,
+            false,
+            "mod_doc"
+          ],
+          [
+            346,
+            false,
+            "decl_doc"
+          ],
+          [
+            378,
+            false,
+            "decl_doc"
+          ],
+          [
+            398,
+            false,
+            "decl_doc"
+          ],
+          [
+            522,
+            false,
+            "mod_doc"
+          ],
+          [
+            522,
+            false,
+            "decl_doc"
+          ],
+          [
+            587,
+            false,
+            "decl_doc"
+          ],
+          [
+            687,
+            false,
+            "mod_doc"
+          ],
+          [
+            687,
+            false,
+            "decl_doc"
+          ],
+          [
+            689,
+            false,
+            "decl_doc"
+          ],
+          [
+            713,
+            false,
+            "decl_doc"
+          ],
+          [
+            787,
+            false,
+            "decl_doc"
+          ],
+          [
+            856,
+            false,
+            "mod_doc"
+          ],
+          [
+            862,
+            false,
+            "decl_doc"
+          ],
+          [
+            891,
+            false,
+            "decl_doc"
+          ],
+          [
+            908,
+            false,
+            "decl_doc"
+          ],
+          [
+            987,
+            false,
+            "decl_doc"
+          ],
+          [
+            1025,
+            false,
+            "decl_doc"
+          ],
+          [
+            1227,
+            false,
+            "decl_doc"
+          ],
+          [
+            1286,
+            false,
+            "mod_doc"
+          ],
+          [
+            1286,
+            false,
+            "mod_doc"
+          ],
+          [
+            1654,
+            false,
+            "mod_doc"
+          ],
+          [
+            1691,
+            false,
+            "decl_doc"
+          ],
+          [
+            1819,
+            false,
+            "decl_doc"
+          ],
+          [
+            1954,
+            false,
+            "mod_doc"
+          ],
+          [
+            2042,
+            false,
+            "decl_doc"
+          ],
+          [
+            2080,
+            false,
+            "decl_doc"
+          ],
+          [
+            2458,
+            false,
+            "mod_doc"
+          ],
+          [
+            2548,
+            false,
+            "decl_doc"
+          ],
+          [
+            2777,
+            false,
+            "decl_doc"
+          ],
+          [
+            2788,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "Kourovka1531AUniformLinearBoundForClass/Verify.lean": {
+        "code_sha256": "e3928a60591bcf74845a10628bd4849ae4c781698e0524014c024ecf4aad7a81",
+        "code_lines": 820,
+        "doc_slots": [
+          [
+            2,
+            false,
+            "mod_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      }
+    },
+    "config_hashes": {
+      "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+      "lake-manifest.json": "840bdfc490bb103c86317d3016e6aa1b22dcb15cf68d0eef246df27ba8fd1f68",
+      "lakefile_stanzas": "dad3d63693fd187b51418c223b897c43e9af9fc5c7c659bb671a7ee6d7d259ce"
+    },
+    "snapshot_json": "trust-snapshot.json"
+  },
+  "core_definitions": [
+    {
+      "name": "Kourovka1531AUniformLinearBoundForClass.SmallGenerators",
+      "role": "core",
+      "prose_ref": "Generator-breadth hypothesis SmallGenerators(p, n, S) (Section 2)",
+      "note": "Subgroup.closure S = top and every x in S satisfies (Subgroup.centralizer {x}).index <= p^n (at most p^n conjugates in G); no bound is imposed on |S| or on products of generators."
+    }
+  ],
+  "sanity_witnesses": [],
+  "theorem_signatures": [
+    {
+      "claim_id": "thm_sqrtlog",
+      "decl": "Kourovka1531AUniformLinearBoundForClass.pgroup_sqrtlog",
+      "applicability": "instantiable",
+      "assumptions_plain": "p is prime (including p = 2), n >= 1, A >= 8, 2n <= 2^(A^2), G is a finite p-group, and S generates G with every x in S having at most p^n conjugates.",
+      "witness_status": "verified",
+      "witness_decl": "Kourovka1531AUniformLinearBoundForClass.pgroup_sqrtlog_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_quarter_square",
+      "decl": "Kourovka1531AUniformLinearBoundForClass.pgroup_quarter_square",
+      "applicability": "instantiable",
+      "assumptions_plain": "p is prime, n is any natural number, G is a finite p-group, and S generates G with every x in S having at most p^n conjugates.",
+      "witness_status": "verified",
+      "witness_decl": "Kourovka1531AUniformLinearBoundForClass.pgroup_quarter_square_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_three_halves",
+      "decl": "Kourovka1531AUniformLinearBoundForClass.pgroup_three_halves",
+      "applicability": "instantiable",
+      "assumptions_plain": "p is prime, n >= 1, G is a finite p-group, and S generates G with every x in S having at most p^n conjugates.",
+      "witness_status": "verified",
+      "witness_decl": "Kourovka1531AUniformLinearBoundForClass.pgroup_three_halves_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_near_linear",
+      "decl": "Kourovka1531AUniformLinearBoundForClass.pgroup_near_linear",
+      "applicability": "instantiable",
+      "assumptions_plain": "p is prime, A >= 1 (with h = 2A and K = h^A), n >= 1, G is a finite p-group, and S generates G with every x in S having at most p^n conjugates.",
+      "witness_status": "verified",
+      "witness_decl": "Kourovka1531AUniformLinearBoundForClass.pgroup_near_linear_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_records",
+      "decl": "Kourovka1531AUniformLinearBoundForClass.pgroup_records",
+      "applicability": "instantiable",
+      "assumptions_plain": "p is prime, A >= 1 (with K = 4^A), n >= 1, G is a finite p-group, and S generates G with every x in S having at most p^n conjugates.",
+      "witness_status": "verified",
+      "witness_decl": "Kourovka1531AUniformLinearBoundForClass.pgroup_records_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_subexp_five",
+      "decl": "Kourovka1531AUniformLinearBoundForClass.pgroup_subexp_five",
+      "applicability": "instantiable",
+      "assumptions_plain": "p is prime, n >= 1, A >= 1, 2n <= 2^(A^3), G is a finite p-group, and S generates G with every x in S having at most p^n conjugates.",
+      "witness_status": "verified",
+      "witness_decl": "Kourovka1531AUniformLinearBoundForClass.pgroup_subexp_five_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_subexp_two_thirds",
+      "decl": "Kourovka1531AUniformLinearBoundForClass.pgroup_subexp_two_thirds",
+      "applicability": "instantiable",
+      "assumptions_plain": "p is prime, n >= 1, A >= 1, 2n <= 2^(A^3), G is a finite p-group, and S generates G with every x in S having at most p^n conjugates.",
+      "witness_status": "verified",
+      "witness_decl": "Kourovka1531AUniformLinearBoundForClass.pgroup_subexp_two_thirds_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    }
+  ],
+  "type_trap_audit": [
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.Charge.pivot",
+      "trap": "nat_mod",
+      "operand_key": "% (2^s)",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; integer remainder uses Lean standard Nat.mod; the proofs of the seven compared theorems do not use this lemma."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.Depth.root_cap",
+      "trap": "nat_sub",
+      "operand_key": "- D",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub; the proofs of the seven compared theorems do not use this lemma."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.NearLinearLie.backwards_suffix_bound",
+      "trap": "nat_sub",
+      "operand_key": "- h",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.NearLinearLie.exists_bin",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.NearLinearLie.near_linear_final_arith",
+      "trap": "nat_sub",
+      "operand_key": "- 2 * A",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.PGroupBridge.W_mod_nsmul",
+      "trap": "nat_mod",
+      "operand_key": "% p",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; integer remainder uses Lean standard Nat.mod and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.PGroupBridge.evalTreeW_comb_eq_injW",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.PGroupBridge.span_leftNormed_W_eq_top",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.PGroupBridge.sum_finrank_adW_le",
+      "trap": "finset_range",
+      "operand_key": "Finset.range",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; Finset.range indexing follows Lean standard half-open [0, k) convention and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.PGroupBridge.top_W_nontrivial",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.RecordsLie.backwards_suffix_bound",
+      "trap": "nat_sub",
+      "operand_key": "- h",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.RecordsLie.exists_bin",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.RecordsLie.records_final_arith",
+      "trap": "nat_sub",
+      "operand_key": "- A",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.LocalTransport.budget",
+      "trap": "nat_sub",
+      "operand_key": "- 3",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.LocalTransport.path_bound",
+      "trap": "nat_div",
+      "operand_key": "/ 3",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; Euclidean integer floor division uses Lean standard Nat.div and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.LocalTransport.width",
+      "trap": "nat_sub",
+      "operand_key": "- 3",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.Transport.endpoints",
+      "trap": "nat_sub",
+      "operand_key": "- i",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub; the proofs of the seven compared theorems do not use this lemma."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.Transport.force_length",
+      "trap": "nat_sub",
+      "operand_key": "- 3",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub; the proofs of the seven compared theorems do not use this lemma."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.Transport.force_length",
+      "trap": "nat_sub",
+      "operand_key": "- 2",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub; the proofs of the seven compared theorems do not use this lemma."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.Transport.prescription_bound",
+      "trap": "nat_sub",
+      "operand_key": "- 3",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub; the proofs of the seven compared theorems do not use this lemma."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.Transport.two_unselected",
+      "trap": "nat_sub",
+      "operand_key": "- 3",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub; the proofs of the seven compared theorems do not use this lemma."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.Transport.two_unselected",
+      "trap": "nat_sub",
+      "operand_key": "- 2",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub; the proofs of the seven compared theorems do not use this lemma."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.arith_le_two_pow_pred",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.arith_sP_eq",
+      "trap": "nat_sub",
+      "operand_key": "- i",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.arith_sP_eq",
+      "trap": "nat_sub",
+      "operand_key": "- e",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.arith_sP_eq",
+      "trap": "nat_sub",
+      "operand_key": "- 2 * n",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.core_arith",
+      "trap": "nat_sub",
+      "operand_key": "- 5",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.core_bad_le",
+      "trap": "nat_sub",
+      "operand_key": "- 5",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.core_contra",
+      "trap": "nat_sub",
+      "operand_key": "- 5",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.node_step",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.path_blocks",
+      "trap": "nat_sub",
+      "operand_key": "- P",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.path_blocks",
+      "trap": "nat_div",
+      "operand_key": "/ 3",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; Euclidean integer floor division uses Lean standard Nat.div and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.path_blocks",
+      "trap": "nat_mod",
+      "operand_key": "% 3",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; integer remainder uses Lean standard Nat.mod and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.path_cover",
+      "trap": "nat_div",
+      "operand_key": "/ 3",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; Euclidean integer floor division uses Lean standard Nat.div and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.path_flags_getD",
+      "trap": "nat_div",
+      "operand_key": "/ 3",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; Euclidean integer floor division uses Lean standard Nat.div and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.path_flags_getD",
+      "trap": "nat_mod",
+      "operand_key": "% 3",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; integer remainder uses Lean standard Nat.mod and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.path_stage_evidence",
+      "trap": "nat_sub",
+      "operand_key": "- pAt",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.path_step_arith",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.path_step_arith",
+      "trap": "nat_sub",
+      "operand_key": "- zj",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.path_step_arith",
+      "trap": "nat_sub",
+      "operand_key": "- zj1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.path_step_arith",
+      "trap": "nat_sub",
+      "operand_key": "- p",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.run_slack",
+      "trap": "nat_sub",
+      "operand_key": "- pAt",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.run_step",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.run_tree",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_channels",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_channels",
+      "trap": "nat_sub",
+      "operand_key": "- pAt",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_count",
+      "trap": "nat_sub",
+      "operand_key": "- 5",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_final_arith",
+      "trap": "nat_sub",
+      "operand_key": "- 4",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_final_arith",
+      "trap": "nat_sub",
+      "operand_key": "- 5",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_left_arith",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_left_arith",
+      "trap": "nat_sub",
+      "operand_key": "- 4",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_left_count",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_left_end",
+      "trap": "nat_sub",
+      "operand_key": "- p",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_pigeon",
+      "trap": "nat_sub",
+      "operand_key": "- p",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_right_arith",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_right_arith",
+      "trap": "nat_sub",
+      "operand_key": "- 4",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_right_count",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_right_end",
+      "trap": "nat_sub",
+      "operand_key": "- p'",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.term_right_end",
+      "trap": "nat_sub",
+      "operand_key": "- p",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.walk_exact_bin_inputs",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.walk_nodeInputs_full",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.walk_node_input",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.walk_slack_arith",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.walk_slack_arith",
+      "trap": "nat_sub",
+      "operand_key": "- pr",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SqrtLog.walk_slack_arith",
+      "trap": "nat_sub",
+      "operand_key": "- ps",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.A_le_pow2_half",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; Euclidean integer floor division uses Lean standard Nat.div and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.M5_le_pow2",
+      "trap": "nat_sub",
+      "operand_key": "- 4 * A",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.M5_le_pow2",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.absDiff_of_ge",
+      "trap": "nat_sub",
+      "operand_key": "- b",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.absDiff_of_le",
+      "trap": "nat_sub",
+      "operand_key": "- a",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.chooseInputs5_spec",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.decode_window_profile_median",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.decode_window_profile_median",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; Euclidean integer floor division uses Lean standard Nat.div and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.exact_bin_inputs_ge5",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.lag_sum_le",
+      "trap": "nat_sub",
+      "operand_key": "- x",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.left_dev_sum_le",
+      "trap": "nat_sub",
+      "operand_key": "- x",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.right_dev_sum_le",
+      "trap": "nat_sub",
+      "operand_key": "- x",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.telescoping",
+      "trap": "nat_sub",
+      "operand_key": "- x",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.tri_eq_div2",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; Euclidean integer floor division uses Lean standard Nat.div; the proofs of the seven compared theorems do not use this lemma."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.u5_succ_le_pow2",
+      "trap": "nat_sub",
+      "operand_key": "- 3 * A",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.win5_budget_lt",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.win5_span_gt",
+      "trap": "nat_sub",
+      "operand_key": "- 2",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.win5_span_gt",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpFiveLie.window_absDiff_split",
+      "trap": "nat_sub",
+      "operand_key": "- x",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpLie.A_le_pow2_half",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpLie.A_le_pow2_half",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; Euclidean integer floor division uses Lean standard Nat.div and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpLie.chooseInputs_spec",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpLie.decode_window_profile",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpLie.decode_window_profile",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; Euclidean integer floor division uses Lean standard Nat.div and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpLie.exact_bin_inputs_ge",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpLie.final_contradiction_A_ge_7",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpLie.final_contradiction_A_ge_7",
+      "trap": "nat_sub",
+      "operand_key": "- 2",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpLie.final_contradiction_A_ge_7",
+      "trap": "nat_sub",
+      "operand_key": "- schEtot",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpLie.minSplitChain_jacobi",
+      "trap": "nat_sub",
+      "operand_key": "- ps",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpLie.minSplitChain_jacobi",
+      "trap": "nat_sub",
+      "operand_key": "- idx",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpLie.minSplitChain_jacobi",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpLie.minSplitChain_rightNest",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpLie.min_split_slide",
+      "trap": "nat_sub",
+      "operand_key": "- p",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpLie.mono_diff_eq_sum",
+      "trap": "nat_sub",
+      "operand_key": "- x",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpLie.overlap_sum_le",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpLie.overlap_sum_le",
+      "trap": "nat_sub",
+      "operand_key": "- x",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpLie.overlap_sum_le",
+      "trap": "nat_sub",
+      "operand_key": "- 2",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpLie.prodD_schD",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpLie.prodD_schD",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; Euclidean integer floor division uses Lean standard Nat.div and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpLie.schH_le_pow2",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpLie.schH_le_pow2",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; Euclidean integer floor division uses Lean standard Nat.div and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpLie.split_transfer",
+      "trap": "nat_sub",
+      "operand_key": "- w",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpLie.twoA_plus1_le_pow2",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; Euclidean integer floor division uses Lean standard Nat.div and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.SubexpLie.window_coeff_le_pow2",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.allPairs_length",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.allPairs_length",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; Euclidean integer floor division uses Lean standard Nat.div and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.comb_prefix_activeOutput",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.comb_prefix_activeOutput",
+      "trap": "nat_sub",
+      "operand_key": "- h",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.interval_classify",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.interval_classify",
+      "trap": "nat_sub",
+      "operand_key": "- i",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.peel_claim",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.peel_claim",
+      "trap": "nat_sub",
+      "operand_key": "- i",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.peel_claim",
+      "trap": "nat_sub",
+      "operand_key": "- h",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.peel_induction",
+      "trap": "nat_sub",
+      "operand_key": "- h",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.peel_step_activeOutput",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.peel_step_activeOutput",
+      "trap": "nat_sub",
+      "operand_key": "- h",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.pigeonhole_side_bound",
+      "trap": "nat_sub",
+      "operand_key": "- q",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.quadratic_from_intervals",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.quadratic_from_intervals",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; Euclidean integer floor division uses Lean standard Nat.div and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.short_pairs_le",
+      "trap": "nat_sub",
+      "operand_key": "- p.1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.three_halves_bound",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.three_halves_bound",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; Euclidean integer floor division uses Lean standard Nat.div and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.three_halves_interval_bound",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.ThreeHalvesLie.three_halves_interval_bound",
+      "trap": "nat_div",
+      "operand_key": "/ 2",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; Euclidean integer floor division uses Lean standard Nat.div and feeds only the final pure-Nat class inequalities."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.activity_budget",
+      "trap": "finset_range",
+      "operand_key": "Finset.range",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; Finset.range indexing follows Lean standard half-open [0, k) convention; the proofs of the seven compared theorems do not use this lemma."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.activity_cost",
+      "trap": "finset_range",
+      "operand_key": "Finset.range",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; Finset.range indexing follows Lean standard half-open [0, k) convention; the proofs of the seven compared theorems do not use this lemma."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.charge_generator",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub; the proofs of the seven compared theorems do not use this lemma."
+    },
+    {
+      "decl": "Kourovka1531AUniformLinearBoundForClass.count_pairs",
+      "trap": "nat_sub",
+      "operand_key": "- 1",
+      "category": "intended_convention",
+      "disposition": "Internal auxiliary lemma outside the seven compared theorem statements; natural-number subtraction uses Lean standard Nat.sub; the proofs of the seven compared theorems do not use this lemma."
+    }
+  ],
+  "external_artifacts": [],
+  "claims": [
+    {
+      "id": "thm_sqrtlog",
+      "tex_label": "thm:sqrtlog",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "For every prime p (including p = 2), every n >= 1, every A >= 8 with 2n <= 2^(A^2), and every finite p-group G generated by elements each having at most p^n conjugates, Group.nilpotencyClass G < n * 2^(19 A).",
+      "tier": "lean_kernel",
+      "lean_decl": "Kourovka1531AUniformLinearBoundForClass.pgroup_sqrtlog",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_quarter_square",
+      "tex_label": "prop:quarter-square",
+      "in_main": false,
+      "in_abstract": true,
+      "paper_claim": "For every prime p, every n >= 0, and every finite p-group G generated by elements each having at most p^n conjugates, 4 * Group.nilpotencyClass G <= (n + 2)^2.",
+      "tier": "lean_kernel",
+      "lean_decl": "Kourovka1531AUniformLinearBoundForClass.pgroup_quarter_square",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_three_halves",
+      "tex_label": "prop:three-halves",
+      "in_main": false,
+      "in_abstract": true,
+      "paper_claim": "For every prime p, every n >= 1, and every finite p-group G generated by elements each having at most p^n conjugates, (Group.nilpotencyClass G)^2 <= 1024 * n^3.",
+      "tier": "lean_kernel",
+      "lean_decl": "Kourovka1531AUniformLinearBoundForClass.pgroup_three_halves",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_near_linear",
+      "tex_label": "prop:near-linear",
+      "in_main": false,
+      "in_abstract": true,
+      "paper_claim": "For every prime p, every A >= 1 (with h = 2A and K = h^A), every n >= 1, and every finite p-group G generated by elements each having at most p^n conjugates, (Group.nilpotencyClass G)^h <= (12 K^2 2^K (K + 1))^h * A * n^(h + 4).",
+      "tier": "lean_kernel",
+      "lean_decl": "Kourovka1531AUniformLinearBoundForClass.pgroup_near_linear",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_records",
+      "tex_label": "prop:records",
+      "in_main": false,
+      "in_abstract": true,
+      "paper_claim": "For every prime p, every A >= 1 (with K = 4^A), every n >= 1, and every finite p-group G generated by elements each having at most p^n conjugates, (Group.nilpotencyClass G)^A <= (12 A K^2 (K + 1) 2^K)^A * n^(A + 3).",
+      "tier": "lean_kernel",
+      "lean_decl": "Kourovka1531AUniformLinearBoundForClass.pgroup_records",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_subexp_five",
+      "tex_label": "prop:subexp-five",
+      "in_main": false,
+      "in_abstract": true,
+      "paper_claim": "For every prime p, every n >= 1, every A >= 1 with 2n <= 2^(A^3), and every finite p-group G generated by elements each having at most p^n conjugates, Group.nilpotencyClass G < n * 2^(5 A^2).",
+      "tier": "lean_kernel",
+      "lean_decl": "Kourovka1531AUniformLinearBoundForClass.pgroup_subexp_five",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_subexp_two_thirds",
+      "tex_label": "prop:subexp-two-thirds",
+      "in_main": false,
+      "in_abstract": true,
+      "paper_claim": "For every prime p, every n >= 1, every A >= 1 with 2n <= 2^(A^3), and every finite p-group G generated by elements each having at most p^n conjugates, Group.nilpotencyClass G < n * 2^(6 A^2).",
+      "tier": "lean_kernel",
+      "lean_decl": "Kourovka1531AUniformLinearBoundForClass.pgroup_subexp_two_thirds",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    }
+  ]
+}

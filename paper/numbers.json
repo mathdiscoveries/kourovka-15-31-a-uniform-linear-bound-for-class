@@ -1,0 +1,371 @@
+{
+  "checks": [
+    {
+      "detail": "1/1 main, 7/7 compared, 7 signatures",
+      "name": "claim_totals",
+      "ok": true
+    },
+    {
+      "detail": "PASS, comment_only_certified, 818 declarations",
+      "name": "receipt_pass",
+      "ok": true
+    },
+    {
+      "detail": "class 5 does not exceed breadth + 1 for G_128",
+      "name": "g128_no_class_breadth_counterexample",
+      "ok": true
+    },
+    {
+      "detail": "three-halves exact crossovers 1024, 1026, and 16376",
+      "name": "th_endpoints",
+      "ok": true
+    },
+    {
+      "detail": "Concept in Action box reproduces the emitted crossovers",
+      "name": "concept_box",
+      "ok": true
+    },
+    {
+      "detail": "sqrtlog vs three-halves exact dyadic intervals",
+      "name": "sq_vs_th_bounds",
+      "ok": true
+    },
+    {
+      "detail": "c0_le, triples, and 5A^2 checked through A=60",
+      "name": "schedules_verified",
+      "ok": true
+    },
+    {
+      "detail": "12 ranges; tail and remaining families checked",
+      "name": "best_bound_map",
+      "ok": true
+    },
+    {
+      "detail": "class at most 2, 3, 6 for n = 1, 2, 3",
+      "name": "small_breadth",
+      "ok": true
+    }
+  ],
+  "input_params": [
+    {
+      "key": "arith_check_A_max",
+      "note": "input_param: upper A for exact Pascal/schedule arithmetic verification",
+      "raw": "60"
+    },
+    {
+      "key": "best_scan_exp",
+      "note": "input_param: exponent e, the map is compared exactly for n <= 2^e",
+      "raw": "4095"
+    },
+    {
+      "key": "crossover_scan_max",
+      "note": "input_param: upper bound of direct n scan for three-halves crossover",
+      "raw": "2000"
+    }
+  ],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "best_bound_table": "$1$ & $16{,}375$ & $\\lfloor (n+2)^2/4\\rfloor$ \\\\\n$16{,}376$ & $2^{990}-1$ & $\\lfloor (1024n^3)^{1/2}\\rfloor$ \\\\\n$2^{990}$ & $2^{999}$ & $n\\cdot 2^{5A^2}-1$ \\\\\n$2^{999}+1$ & $2^{1200}-1$ & $\\lfloor (1024n^3)^{1/2}\\rfloor$ \\\\\n$2^{1200}$ & $2^{1330}$ & $n\\cdot 2^{5A^2}-1$ \\\\\n$2^{1330}+1$ & $2^{1430}-1$ & $\\lfloor (1024n^3)^{1/2}\\rfloor$ \\\\\n$2^{1430}$ & $2^{1727}$ & $n\\cdot 2^{5A^2}-1$ \\\\\n$2^{1727}+1$ & $2^{1935}$ & $n\\cdot 2^{19A}-1$ \\\\\n$2^{1935}+1$ & $2^{2196}$ & $n\\cdot 2^{5A^2}-1$ \\\\\n$2^{2196}+1$ & $2^{2600}$ & $n\\cdot 2^{19A}-1$ \\\\\n$2^{2600}+1$ & $2^{2743}$ & $n\\cdot 2^{5A^2}-1$ \\\\\n$2^{2743}+1$ & $\\text{no upper limit}$ & $n\\cdot 2^{19A}-1$ \\\\",
+    "crossover_table": "$1{,}023$ & $1{,}047{,}040$ & $1{,}046{,}530$ & $1{,}045{,}507$ \\\\\n$1{,}024$ & $1{,}048{,}576$ & $1{,}048{,}577$ & $1{,}047{,}553$ \\\\\n$1{,}025$ & $1{,}050{,}112$ & $1{,}050{,}626$ & $1{,}049{,}601$ \\\\\n$1{,}026$ & $1{,}051{,}649$ & $1{,}052{,}677$ & $1{,}051{,}651$ \\\\",
+    "witness_table": "$C_3$ & $3$ & $3$ & $1$ & $1$ & $1$ \\\\\n$D_8$ & $2$ & $8$ & $1$ & $2$ & $2$ \\\\\n$D_{16}$ & $2$ & $16$ & $2$ & $4$ & $3$ \\\\\n$Q_8$ & $2$ & $8$ & $1$ & $2$ & $2$ \\\\\n$H_{27} = \\mathrm{UT}_3(\\mathbb{F}_3)$ & $3$ & $27$ & $1$ & $3$ & $2$ \\\\\n$G_{128}$ & $2$ & $128$ & $3$ & $8$ & $5$ \\\\"
+  },
+  "values": {
+    "all_claims": {
+      "auxiliary": false,
+      "key": "all_claims",
+      "note": "All compared claims in trust-boundary.json",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "all_lean": {
+      "auxiliary": false,
+      "key": "all_lean",
+      "note": "All compared claims verified in Lean kernel",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "arith_check_A_max": {
+      "auxiliary": false,
+      "key": "arith_check_A_max",
+      "note": "input_param: upper A for exact Pascal/schedule arithmetic verification",
+      "ratio": null,
+      "raw": "60",
+      "tex": "60",
+      "word": "sixty"
+    },
+    "best_five_first_exp": {
+      "auxiliary": false,
+      "key": "best_five_first_exp",
+      "note": "Exponent e: the 5 A^2 bound is first smallest at n = 2^e",
+      "ratio": null,
+      "raw": "990",
+      "tex": "990",
+      "word": "nine hundred ninety"
+    },
+    "best_main_first_exp": {
+      "auxiliary": false,
+      "key": "best_main_first_exp",
+      "note": "Exponent e: the main theorem is first smallest at n = 2^e + 1",
+      "ratio": null,
+      "raw": "1727",
+      "tex": "1727",
+      "word": "one thousand seven hundred twenty-seven"
+    },
+    "best_main_tail_exp": {
+      "auxiliary": false,
+      "key": "best_main_tail_exp",
+      "note": "Exponent e: the main theorem is smallest for all n > 2^e",
+      "ratio": null,
+      "raw": "2743",
+      "tex": "2743",
+      "word": "two thousand seven hundred forty-three"
+    },
+    "best_scan_exp": {
+      "auxiliary": false,
+      "key": "best_scan_exp",
+      "note": "input_param: exponent e, the map is compared exactly for n <= 2^e",
+      "ratio": null,
+      "raw": "4095",
+      "tex": "4095",
+      "word": "four thousand ninety-five"
+    },
+    "crossover_scan_max": {
+      "auxiliary": false,
+      "key": "crossover_scan_max",
+      "note": "input_param: upper bound of direct n scan for three-halves crossover",
+      "ratio": null,
+      "raw": "2000",
+      "tex": "2000",
+      "word": "two thousand"
+    },
+    "decls_verified": {
+      "auxiliary": false,
+      "key": "decls_verified",
+      "note": "Declarations with audited axioms in the full-kernel receipt",
+      "ratio": null,
+      "raw": "818",
+      "tex": "818",
+      "word": "eight hundred eighteen"
+    },
+    "g128_class": {
+      "auxiliary": false,
+      "key": "g128_class",
+      "note": "Class of G_128, above n + 1 = 4",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "g128_largest_class": {
+      "auxiliary": false,
+      "key": "g128_largest_class",
+      "note": "Largest conjugacy class of the whole group G_128",
+      "ratio": null,
+      "raw": "16",
+      "tex": "16",
+      "word": "sixteen"
+    },
+    "main_claims": {
+      "auxiliary": false,
+      "key": "main_claims",
+      "note": "Headline main claims in trust-boundary.json",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "main_lean": {
+      "auxiliary": false,
+      "key": "main_lean",
+      "note": "Headline main claims verified in Lean kernel",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "mann_at_1026": {
+      "auxiliary": false,
+      "key": "mann_at_1026",
+      "note": "1026^2 - 1026 + 1",
+      "ratio": null,
+      "raw": "1051651",
+      "tex": "1{,}051{,}651",
+      "word": null
+    },
+    "pivot_at_1024": {
+      "auxiliary": false,
+      "key": "pivot_at_1024",
+      "note": "floor((1024 + 2)^2 / 4) from the quarter-square bound",
+      "ratio": null,
+      "raw": "263169",
+      "tex": "263{,}169",
+      "word": "two hundred sixty-three thousand one hundred sixty-nine"
+    },
+    "quad_at_1024": {
+      "auxiliary": false,
+      "key": "quad_at_1024",
+      "note": "1024^2 + 1",
+      "ratio": null,
+      "raw": "1048577",
+      "tex": "1{,}048{,}577",
+      "word": null
+    },
+    "small_upper_3": {
+      "auxiliary": false,
+      "key": "small_upper_3",
+      "note": "min(floor(25/4), 7), the class bound at n = 3",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "sq_first_A": {
+      "auxiliary": false,
+      "key": "sq_first_A",
+      "note": "Least A >= 8 where pgroup_sqrtlog beats n^2 + 1",
+      "ratio": null,
+      "raw": "20",
+      "tex": "20",
+      "word": "twenty"
+    },
+    "sq_quad_exp": {
+      "auxiliary": false,
+      "key": "sq_quad_exp",
+      "note": "Exponent e so n = 2^e is first crossover vs n^2 + 1",
+      "ratio": null,
+      "raw": "380",
+      "tex": "380",
+      "word": "three hundred eighty"
+    },
+    "sq_vs_th_e38_hi": {
+      "auxiliary": false,
+      "key": "sq_vs_th_e38_hi",
+      "note": "38^2 - 1",
+      "ratio": null,
+      "raw": "1443",
+      "tex": "1443",
+      "word": "one thousand four hundred forty-three"
+    },
+    "sq_vs_th_e38_lo": {
+      "auxiliary": false,
+      "key": "sq_vs_th_e38_lo",
+      "note": "38*38 - 10",
+      "ratio": null,
+      "raw": "1434",
+      "tex": "1434",
+      "word": "one thousand four hundred thirty-four"
+    },
+    "sq_vs_th_e39_hi": {
+      "auxiliary": false,
+      "key": "sq_vs_th_e39_hi",
+      "note": "39^2 - 1",
+      "ratio": null,
+      "raw": "1520",
+      "tex": "1520",
+      "word": "one thousand five hundred twenty"
+    },
+    "sq_vs_th_e39_lo": {
+      "auxiliary": false,
+      "key": "sq_vs_th_e39_lo",
+      "note": "38*39 - 10",
+      "ratio": null,
+      "raw": "1472",
+      "tex": "1472",
+      "word": "one thousand four hundred seventy-two"
+    },
+    "sq_vs_th_first_A": {
+      "auxiliary": false,
+      "key": "sq_vs_th_first_A",
+      "note": "First A where sqrtlog beats three-halves",
+      "ratio": null,
+      "raw": "38",
+      "tex": "38",
+      "word": "thirty-eight"
+    },
+    "sq_vs_th_full_A": {
+      "auxiliary": false,
+      "key": "sq_vs_th_full_A",
+      "note": "First A where sqrtlog beats three-halves on full bin",
+      "ratio": null,
+      "raw": "40",
+      "tex": "40",
+      "word": "forty"
+    },
+    "subexp5_a6_lhs": {
+      "auxiliary": false,
+      "key": "subexp5_a6_lhs",
+      "note": "M * F_5(6) in the 5 A^2 schedule",
+      "ratio": null,
+      "raw": "3629",
+      "tex": "3629",
+      "word": "three thousand six hundred twenty-nine"
+    },
+    "subexp5_a6_rhs": {
+      "auxiliary": false,
+      "key": "subexp5_a6_rhs",
+      "note": "(A-2)(A-1)^2 A^2 at A=6",
+      "ratio": null,
+      "raw": "3600",
+      "tex": "3600",
+      "word": "three thousand six hundred"
+    },
+    "th_at_1024": {
+      "auxiliary": false,
+      "key": "th_at_1024",
+      "note": "floor(sqrt(1024 * 1024^3))",
+      "ratio": null,
+      "raw": "1048576",
+      "tex": "1{,}048{,}576",
+      "word": null
+    },
+    "th_at_1026": {
+      "auxiliary": false,
+      "key": "th_at_1026",
+      "note": "floor(sqrt(1024 * 1026^3))",
+      "ratio": null,
+      "raw": "1051649",
+      "tex": "1{,}051{,}649",
+      "word": null
+    },
+    "th_mann_n": {
+      "auxiliary": false,
+      "key": "th_mann_n",
+      "note": "First n where floor(sqrt(1024 n^3)) < n^2 - n + 1",
+      "ratio": null,
+      "raw": "1026",
+      "tex": "1026",
+      "word": "one thousand twenty-six"
+    },
+    "th_pivot_n": {
+      "auxiliary": false,
+      "key": "th_pivot_n",
+      "note": "First n where floor(sqrt(1024 n^3)) < floor((n + 2)^2 / 4)",
+      "ratio": null,
+      "raw": "16376",
+      "tex": "16{,}376",
+      "word": "sixteen thousand three hundred seventy-six"
+    },
+    "th_quad_n": {
+      "auxiliary": false,
+      "key": "th_quad_n",
+      "note": "First n where floor(sqrt(1024 n^3)) < n^2 + 1",
+      "ratio": null,
+      "raw": "1024",
+      "tex": "1024",
+      "word": "one thousand twenty-four"
+    },
+    "witness_group_count": {
+      "auxiliary": false,
+      "key": "witness_group_count",
+      "note": "Finite p-groups checked by direct subgroup enumeration",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    }
+  }
+}
