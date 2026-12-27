@@ -118,6 +118,11 @@
       "identifier": "https://doi.org/10.1070/sm9350",
       "relation": "references",
       "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1017/s1446788700015834",
+      "relation": "references",
+      "resource_type": "publication-article"
     }
   ],
   "notes": "Unrefereed. Generated and checked by AI systems."

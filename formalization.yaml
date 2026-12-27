@@ -20,9 +20,9 @@ sources:
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25505731"
-    type: original-proof
+    type: paper
     location: "https://doi.org/10.5281/zenodo.25505731"
-    relationship: other
+    relationship: formalizes
     author_endorsement: participated
     note: >-
       Archive record for this standalone Lean 4 + Mathlib (v4.35.0)
@@ -126,10 +126,7 @@ sources:
     location: "arXiv:1804.01745v1 (2018), Zbl 1426.20011"
     relationship: background
     author_endorsement: n/a
-    note: >-
-      Full text unread; cited from abstract and zbMATH metadata. Studies
-      generation of finite p-groups by elements of breadth at least n
-      (Kourovka 4.69), not upper class bounds from small-breadth generators.
+    note: "Full text unread; cited from abstract and zbMATH metadata. Studies generation of finite p-groups by elements of breadth at least n (Kourovka 4.69), not upper class bounds from small-breadth generators. Published/alternate record: arXiv:1901.09540."
   - title: "On the lower central series of a large family of non-periodic GGS-groups"
     authors:
       - "Fernandez-Alcober"
@@ -244,6 +241,15 @@ sources:
       Full text unread; cited from abstract. Relates breadth to the dimension
       of the commutator subalgebra of a nilpotent Lie algebra, not to
       nilpotency class.
+  - title: "Elements of minimal breadth in finite p -groups and lie algebras"
+    authors:
+      - "Avinoam Mann"
+    id: "doi:10.1017/s1446788700015834"
+    type: paper
+    location: "https://doi.org/10.1017/s1446788700015834"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
 
 related_formalizations: []
 
@@ -269,7 +275,7 @@ automation:
     - method: agent
       framework: "AI systems"
       models: []
-      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (archived lake build and Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders and verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with Lean 4 kernel checking (archived lake build and Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders and verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
@@ -277,13 +283,13 @@ automation:
     - method: agent
       framework: "AI systems (statement-fidelity audit)"
       models: []
-      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (archived lake build and Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders and verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with Lean 4 kernel checking (archived lake build and Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders and verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "local machine and cloud build VM"
   spend_usd: "not tracked"
-  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
 
 fidelity:
   divergences: >-
