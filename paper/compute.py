@@ -1,8 +1,11 @@
 """Hermetic exact verification for Kourovka 15.31 partial class bounds.
 
-Computes and emits all quantitative entries referenced in the manuscript:
-  1. Claim totals read from trust-boundary.json (main vs. all compared) and
-     the declaration count read from the bundled full-kernel receipt.
+Computes and emits the entries of Tables 1 and 2 and the computed numbers of
+Sections 1, 4, 5 and 6 of the manuscript (items 2 to 5 below). The 822
+declarations of Section 7 and Table 3 do not come from this program.
+  1. Claim totals, counted by this program from the claim records and their
+     tiers in trust-boundary.json (main and all compared), and the declaration
+     count, read as declarations_verified from the bundled Lean receipt.
   2. Direct finite-group enumeration of C_3, D_8, Q_8, D_16, H_27 = UT_3(F_3)
      and SmallGroup(128, 136), confirming nilpotency class and maximum
      generator conjugacy-class size.
