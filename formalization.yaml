@@ -126,7 +126,7 @@ sources:
     location: "arXiv:1804.01745v1 (2018), Zbl 1426.20011"
     relationship: background
     author_endorsement: n/a
-    note: "Full text unread; cited from abstract and zbMATH metadata. Studies generation of finite p-groups by elements of breadth at least n (Kourovka 4.69), not upper class bounds from small-breadth generators. Published/alternate record: arXiv:1901.09540."
+    note: "Full text unread; cited from abstract and zbMATH metadata. Studies generation of finite p-groups by elements of breadth at least n (Kourovka 4.69), not upper class bounds from small-breadth generators."
   - title: "On the lower central series of a large family of non-periodic GGS-groups"
     authors:
       - "Fernandez-Alcober"
@@ -234,7 +234,7 @@ sources:
       - "A. A. Skutin"
     id: "https://doi.org/10.1070/sm9350"
     type: paper
-    location: "Sbornik: Mathematics 211 (2020), 1795-1800, doi:10.1070/sm9350"
+    location: "Sbornik: Mathematics 211 (2020), 1795-1800, doi:10.1070/sm9350, arXiv:1901.09540"
     relationship: background
     author_endorsement: n/a
     note: >-
