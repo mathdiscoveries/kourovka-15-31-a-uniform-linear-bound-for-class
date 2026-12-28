@@ -13,10 +13,11 @@ public import Kourovka1531AUniformLinearBoundForClass.SqrtLogLie
 End-to-end pure-kernel Lean 4 finite p-group class bound from the transport argument
 (Kourovka 15.31):
 
-Wires the frozen `PGroupBridge.lean` (`SmallGenerators p n S` from `Spec.lean` -> `GradedLieRing d`
-with a nonzero full-support left-normed word of length `Group.nilpotencyClass G` and per-generator
-active output budgets `|H_b| ≤ n`) to `SqrtLogLie.sqrtlog_lie`, through the frozen field-for-field adapter
-`PGroupBounds.toRecords` (imported, not copied):
+For a group of positive class, `PGroupBridge.pgroup_to_gradedLieRing` turns
+`SmallGenerators p n S` (from `Spec.lean`) into a `GradedLieRing d` with a nonzero full-support
+left-normed word of length `Group.nilpotencyClass G` and per-generator active output budgets
+`|H_b| ≤ n`. The theorem `SqrtLog.sqrtlog_lie` (in `SqrtLogLie.lean`) applies to it through the
+field-for-field adapter `PGroupBounds.toRecords`, and class zero is handled directly. The result is:
 
     `Group.nilpotencyClass G < n * 2 ^ (19 * A)`
     for all `n ≥ 1`, `A ≥ 8`, `2 * n ≤ 2 ^ (A ^ 2)`

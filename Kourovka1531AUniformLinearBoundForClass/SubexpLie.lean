@@ -25,7 +25,7 @@ minimal-split sliding on `GradedLieRing d`):
   1. Quadratic base case `quad_lie_bound`: `c <= n * n` for `n >= 2`, forcing `A >= 7`
      whenever `c >= n * 2 ^ (6 * A ^ 2)`.
   2. Exact char-free Jacobi split-set transfer (`split_transfer`) and minimal-split
-     sliding (`min_split_slide`, `minSplit_chain_jacobi`) on `GradedLieRing d`
+     sliding (`min_split_slide`, `minSplitChain_jacobi`) on `GradedLieRing d`
      (reusing `RecordsLie.stepStage_exists` and `RecordsLie.nested_jacobi_activeDeg`).
   3. Quantile doubling (`quantile_doubling`) and variable-branching monotone-bin tree
      (`D_i = 2^(i - 1) * n`, `P(i, d) = (u + 1 - i) * (u + 1)^(h - d) * h * 2^(u - 1) * n`).
@@ -600,9 +600,8 @@ def compActLeft {d : Nat} {L : GradedLieRing d} (ctx : LinearCtx L) (E : List (F
   hadd := fun X Y => by rw [actLeft_add, ctx.hadd]
   hneg := fun X => by rw [actLeft_neg, ctx.hneg]
 
-/-- Key vanishing invariant: if `st` has no admissible split in `[p, w_min - 1]`,
-    then bracketing any list `E` of outer letters around `[T1, T2]` vanishes under `st.ctx`
-    whenever `p <= cDeg T1.content` and `cDeg T1.content + E.length < w_min`. -/
+/-- Vanishing step for `min_split_slide_aux`: it removes the terms in which an outer letter
+    joins the second factor. `E`, `T1` and `T2` together carry exactly the slot content. -/
 theorem outer_letters_vanish {d : Nat} {L : GradedLieRing d}
     (st : StageState L) (p w_min : Nat) (hp1 : 1 ≤ p) (hwk : w_min < st.k)
     (hmin : ∀ v, p ≤ v → v < w_min → ¬ isAdmissible st v) :
@@ -645,9 +644,9 @@ theorem outer_letters_vanish {d : Nat} {L : GradedLieRing d}
       (L.neg (st.ctx.fn (actLeft L es (L.br (L.br (L.gen e) (T2.eval L)) (T1.eval L))))) = L.zero
     rw [h1, h2, L.neg_zero, L.zero_add]
 
-/-- Minimal-split sliding lemma: if `w_min` is the least admissible split weight `>= p` of `st`,
-    and `actLeft E ([actLetters Q R, T_U])` is nonzero under `st.ctx` with `|Q| >= p` and
-    `|Q| + |R| + |E| = w_min`, then sliding all letters of `R` outside preserves non-vanishing! -/
+/-- Minimal-split sliding step: the letters of `R` are moved off `Q` one at a time, using
+    that no weight in `[p, w_min)` is an admissible split. `E`, `Q`, `R` and `T_U` together
+    carry exactly the slot content. The new outer list `E'` is only asserted to exist. -/
 theorem min_split_slide_aux {d : Nat} {L : GradedLieRing d}
     (st : StageState L) (p w_min : Nat) (hp1 : 1 ≤ p) (hwk : w_min < st.k)
     (hmin : ∀ v, p ≤ v → v < w_min → ¬ isAdmissible st v) :
@@ -1332,10 +1331,8 @@ theorem prodD_schD (n start len : Nat) (hstart : 1 ≤ start) :
       _ = n ^ (len + 1) * 2 ^ ((len + 1) * (start - 1) + (len + 1) * len / 2) := by
             rw [Nat.pow_succ, Nat.mul_comm (n ^ len) n, ← Nat.pow_add, hexp]
 
-/-- Counting lemma over `idxSpace`: if for every prefix `p1 ∈ idxSpace D start l1` and every
-    suffix `p3 ∈ idxSpace D (start + l1 + l2) l3`, at most `B` middle segments `p2 ∈ idxSpace D (start + l1) l2`
-    satisfy `pred (p1 ++ p2 ++ p3)` (in fact, even simpler: when `pred` depends ONLY on `p1 ++ p2`,
-    multiply by `prodD D (start + l1 + l2) l3`!). -/
+/-- Counting identity over `idxSpace`: the vectors of length `l1 + l2` that satisfy `pred`,
+    counted by summing over their prefixes of length `l1`. -/
 theorem filter_idxSpace_split (D : Nat → Nat) (start l1 l2 : Nat) (pred : List Nat → Bool) :
     ((idxSpace D start (l1 + l2)).filter pred).length =
     ((idxSpace D start l1).map fun p1 =>

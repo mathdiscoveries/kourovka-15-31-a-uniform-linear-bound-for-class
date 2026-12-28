@@ -14,8 +14,9 @@ public import Kourovka1531AUniformLinearBoundForClass.SubexpLie
 Cutoffs, forest-action step, tree-level stabilizer, and endpoint predicates
 for the transport and per-block local-charging proof.
 
-Core-only (no Mathlib). Every later `SqrtLog*` module imports this file so
-that the cutoffs, the tree-level stabilizer and the endpoint predicates
+Core-only (no Mathlib). Every other `SqrtLog*` module except the self-contained
+`SqrtLogLocal` and `SqrtLogTransport` imports this file, directly or through another
+module, so that the cutoffs, the tree-level stabilizer and the endpoint predicates
 are one definition each.
 -/
 
@@ -48,7 +49,7 @@ def c0 (n A : Nat) : Nat := 2 * (8 * A) * sP n A 1 1
 
 /-! ## Trees, the stabilizer and pairs -/
 
-/-- Right-nested tree `[b₁,[b₂,…,[b_m,y]]]` (`right` of `Transport.lean` at `br = node`). -/
+/-- Right-nested tree `[b₁,[b₂,…,[b_m,y]]]` (`Transport.right` of `SqrtLogTransport.lean` at `br = node`). -/
 def treeRight {d : Nat} : List (Tree d) → Tree d → Tree d
   | [], y => y
   | b :: bs, y => Tree.node b (treeRight bs y)

@@ -8,7 +8,8 @@ module
 /-!
 # Kourovka 15.31 · A uniform linear bound for class from generator breadth (`Kourovka1531AUniformLinearBoundForClass`)
 
-Core definitions and pure-kernel theorems for `kourovka-15-31-a-uniform-linear-bound-for-class`.
+This module declares nothing and only opens the project namespace. The seven class bounds are
+exported by the root module `Kourovka1531AUniformLinearBoundForClass`.
 Attribution: Generated and checked by AI systems.
 -/
 

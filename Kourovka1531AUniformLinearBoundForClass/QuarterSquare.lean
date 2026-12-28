@@ -12,10 +12,15 @@ import Mathlib.Tactic.Ring
 /-!
 # Quarter-Square Class Bound (`4 * c ≤ (n + 2)^2`) for Finite `p`-Groups
 
-Sums the pivot-charge multiplicity bound `wordContent word x + d ≤ n + 2` over the `d`
-generators to obtain `word.length ≤ d * (n + 2 - d)` and hence `4 * word.length ≤ (n + 2)^2`,
-then carries the bound to finite `p`-groups via `PGroupBridge.pgroup_to_gradedLieRing`.
-Beats Mann's `n^2 - n + 1` for every `n ≥ 3` (and holds unconditionally for all `n : ℕ`).
+Let `p` be a prime, `n : ℕ`, and `G` a finite `p`-group of class `c` with a set `S` satisfying
+`SmallGenerators p n S`. Then `4 * c ≤ (n + 2)^2` (`pgroup_quarter_square`).
+
+On the Lie side (`quarter_square_lie`), take a nonzero word that uses all `d` letters, where each
+letter has at most `n` active output contents. Summing the pivot-charge multiplicity bound
+`wordContent word x + d ≤ n + 2` over the `d` letters gives `word.length ≤ d * (n + 2 - d)` and
+hence `4 * word.length ≤ (n + 2)^2`. For groups of positive class the bound is carried over by
+`PGroupBridge.pgroup_to_gradedLieRing`, and class zero is immediate.
+The bound beats Mann's `n^2 - n + 1` for every `n ≥ 3`.
 -/
 
 @[expose] public section

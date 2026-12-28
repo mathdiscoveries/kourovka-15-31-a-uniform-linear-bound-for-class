@@ -150,8 +150,9 @@ theorem mem_iff_wordContent_pos {d : Nat} (w : List (Fin d)) (b : Fin d) :
       have : y = b := of_decide_eq_true hyb
       exact this ▸ hyw
 
-/-- Content-graded alternating Lie ring on d generators.
-    Valid over any field of any characteristic (including char 2) and over Z. -/
+/-- Alternating Lie ring with `d` distinguished elements `gen b` and, for each content
+    `α`, an additive subgroup `hasContent α`. The bracket adds contents. The distinguished
+    elements need not generate the ring, and no direct sum decomposition is required. -/
 structure GradedLieRing (d : Nat) where
   A : Type
   zero : A
@@ -212,7 +213,7 @@ theorem add_ne_zero_elim {x y : L.A} (h : L.add x y ≠ L.zero) :
 theorem neg_ne_zero {x : L.A} (h : L.neg x ≠ L.zero) : x ≠ L.zero := by
   intro hx; apply h; rw [hx, L.neg_zero]
 
-/-- Active output content of generator b: α ∈ H_b iff [A_{α - e_b}, b] ≠ 0. -/
+/-- Active output content of generator b: α ∈ H_b iff 1 ≤ α b and [A_{α - e_b}, gen b] ≠ 0. -/
 def ActiveOutput (b : Fin d) (α : Content d) : Prop :=
   ∃ x : L.A, L.hasContent (cSub α (cUnit b)) x ∧ 1 ≤ α b ∧ L.br x (L.gen b) ≠ L.zero
 
@@ -1808,7 +1809,7 @@ theorem window_count (ps T : List Nat) (B J W : Nat) (D : Nat → Nat)
   have h := nodup_le_of_subset (source.map encode) target nd incl
   simpa only [source, target, List.length_map, pair_count, List.length_range] using h
 
-/-- Least R >= 1 with 2 * n <= R ^ A (exact integer ceil((2n)^(1/A))). -/
+/-- Ceiling-root step: an integer `R` that stands in for `(2n)^(1/A)`. -/
 theorem exists_ceilRoot (n A : Nat) (hn : 1 ≤ n) (hA : 1 ≤ A) :
     ∃ R : Nat, 2 ≤ R ∧ 2 * n ≤ R ^ A ∧ R ^ A ≤ 3 ^ A * n := by
   have hex : ∃ R ≤ 2 * n, 2 * n ≤ R ^ A := by
@@ -1873,7 +1874,7 @@ theorem exists_ceilRoot (n A : Nat) (hn : 1 ≤ n) (hA : 1 ≤ A) :
       exact Nat.mul_le_mul_right n h2A
     omega
 
-/-- Least bin a in [1, A] with N <= R ^ a (for 1 <= N <= R ^ A). -/
+/-- Binning step: places `N` between two consecutive powers of `R`. -/
 theorem exists_bin (R A N : Nat) (_hR : 1 ≤ R) (hA : 1 ≤ A) (hN1 : 1 ≤ N) (hNA : N ≤ R ^ A) :
     ∃ a : Nat, 1 ≤ a ∧ a ≤ A ∧ R ^ (a - 1) ≤ N ∧ N ≤ R ^ a := by
   have hleast : ∀ B, 1 ≤ B → N ≤ R ^ B →
@@ -1954,7 +1955,7 @@ theorem allTuples_spec (M K : Nat) :
     · omega
     · exact htx x hxt
 
-/-- Zero-based K-tuples over [0, K-1] of length h (size K^h), for enumerating selected indices. -/
+/-- All `K^h` tuples of length `h` with entries in `[0, K-1]`, for enumerating selected indices. -/
 def allIdxTuples (K : Nat) : Nat → List (List Nat)
   | 0 => [[]]
   | h + 1 => (List.range K).flatMap fun a => (allIdxTuples K h).map fun t => a :: t
@@ -2769,7 +2770,7 @@ theorem near_linear_lie_deg {d : Nat} (L : GradedLieRing d) (A n : Nat)
 
 /-- Unconditional end-to-end pure-kernel Lean 4 near-linear Lie bound:
     For every integer A >= 1 (h = 2*A, K = h^A), every n >= 1, and every char-free
-    content-graded alternating Lie ring L on d generators with per-generator active
+    content-graded alternating Lie ring L : GradedLieRing d with per-generator active
     output budget |H_b| <= n, any nonzero full-support left-normed word satisfies
       word.length ^ h <= (12 * K * K * 2 ^ K * (K + 1)) ^ h * A * n ^ (h + 4)
     (exact integer form of c <= 12 * K^2 * A^(1/h) * 2^K * (K + 1) * n^(1 + 2/A)). -/

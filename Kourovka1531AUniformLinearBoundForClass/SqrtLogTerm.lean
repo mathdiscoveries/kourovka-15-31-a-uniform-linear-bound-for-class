@@ -16,9 +16,10 @@ If the leaf `c` is not closed at some stage `i ∈ [6A, 8A]`, every slide degree
 `dd ∈ [p_i, w_i]` puts `dd + 1` or `dd + k_i` into the degree list `T` of `c`
 (`term_hit`).  By pigeonhole one of two intervals is `T`-dense (`term_pigeon`):
 either `1 + p_i` is a left endpoint, or, using the slack at stage `i - 1`, the
-point `k_{i-2} - p_{i-1}` is a right endpoint (`term_channels`).  Both points are
-injective images of the last index coordinate, so the sparse endpoint bounds of
-`SqrtLogCount` count each channel (`term_left_count`, `term_right_count`), and a
+point `k_{i-2} - p_{i-1}` is a right endpoint (`term_channels`).  With the
+earlier coordinates fixed, the left point is injective in index coordinate `i` and the
+right point in coordinate `i - 1`, so the sparse endpoint bounds of `SqrtLogCount`
+count each channel (`term_left_count`, `term_right_count`), and a
 union over the `2A + 1` stages gives `term_count`.
 -/
 

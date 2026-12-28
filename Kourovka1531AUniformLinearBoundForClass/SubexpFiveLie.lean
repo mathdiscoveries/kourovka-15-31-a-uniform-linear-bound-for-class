@@ -283,7 +283,7 @@ theorem median_overlap_odd_le (x : Nat → Nat) (mono : ∀ i, x i ≤ x (i + 1)
       _ = p * (p + 1) * B := by rw [two_mul_tri]
   omega
 
-/-- Five division-free polynomials for `c < n * 2 ^ (5 * A ^ 2)` (`A >= 6`). -/
+/-- Four division-free schedule polynomials (`u5`, `s0_5`, `L5`, `M5`) for `c < n * 2 ^ (5 * A ^ 2)` (`A >= 6`). -/
 def u5 (A : Nat) : Nat := 4 * A ^ 2 - 3 * A
 def s0_5 (A : Nat) : Nat := 3 * A ^ 2 - A - 3
 def L5 (A : Nat) : Nat := 2 * A - 2

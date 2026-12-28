@@ -14,9 +14,11 @@ Core-only (no Mathlib).
 
 * `hit_terminal`, `hit_path`, `hit_initial`: Jacobi expansions turning a
   surviving bracket into an active output degree of the generator `c`.
-* `forest_bound`: if no selected chain of length `≥ D0` survives against the
-  slot functional `F`, a nonzero comb `F(combFrom (leaf b0) bs)` of slot content
-  `γ` has `|bs| ≤ 2 D0 · (#unselected marks of γ)`.
+* `forest_bound`: let `D0 ≥ 1`, let every selected letter lie in the stabilizer
+  `InC F γ`, and let no selected chain of length `≥ D0` survive in a pair
+  `pairAt F γ`. Then a comb `combFrom (leaf b0) bs` of slot content `γ` with
+  nonzero value under the slot functional `F` has
+  `|bs| ≤ 2 D0 · (#unselected marks of γ)`.
 
 Proof of `forest_bound`: the comb is rewritten as a right-nested product of
 letters (`forest_comb_nz`). Letters are processed outermost first, keeping a

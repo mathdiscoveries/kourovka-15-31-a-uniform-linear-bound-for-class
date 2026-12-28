@@ -3,20 +3,86 @@
   "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that the audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does.",
   "files": [
     {
-      "path": ".zenodo.json",
-      "source_sha256": "1f74efb24f55d6b4146470eeb628b9c74a8809b0afe9bf4d10941e4b12636d3d",
-      "source_lines": 119,
-      "reader_sha256": "a8148669bf8e7f45b932507acae636b1d79d3a44ec70608d12cb84a6659ad81a",
-      "reader_lines": 129,
+      "path": "CITATION.cff",
+      "source_sha256": "8480f7385c1bd981ed0ea5df0b220ddb29e8545d32c7dd3115c49cd2aa56aab7",
+      "source_lines": 21,
+      "reader_sha256": "f7c955ecce1acd430de89690d192c53cc6a8be8c6e85177e81587e9c0f4df6f9",
+      "reader_lines": 22,
       "summary": "standalone reader metadata export"
     },
     {
-      "path": "CITATION.cff",
-      "source_sha256": "4870a211f3eb381da39604ac69ca77f2795e076cee250a04ea25f723424cb0f8",
-      "source_lines": 21,
-      "reader_sha256": "7c883f7fa2ac24c72f59e839165aa020abfa403a9b604b175de5aaeeb5297d90",
-      "reader_lines": 22,
-      "summary": "standalone reader metadata export"
+      "path": "Challenge.lean",
+      "source_sha256": "9f1c0e74f807966c47f209b99a5516ddffa95811f9bacfbc4d32d458f2541e88",
+      "source_lines": 102,
+      "reader_sha256": "9f1c0e74f807966c47f209b99a5516ddffa95811f9bacfbc4d32d458f2541e88",
+      "reader_lines": 102,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "027bad5452be642692f2583ede055f4d0fadc0e44dbec1fd95dad7f93778452f",
+      "dossier_code_sha256": "042b062efe01fa313fa43f8e848e20f6f18977bf22a37aa51102b80bfaa00558",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "Kourovka1531AUniformLinearBoundForClass/Basic.lean",
+      "source_sha256": "a90b5449c28bbe4043c18a7bebd9ab9fa72310fe983cdeb2c1e652d2dbfa184a",
+      "source_lines": 20,
+      "reader_sha256": "a90b5449c28bbe4043c18a7bebd9ab9fa72310fe983cdeb2c1e652d2dbfa184a",
+      "reader_lines": 20,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "c84c2b465830fa3bd9e80f85e122b78764dc477e89d9a4d017c142e408bef457",
+      "dossier_code_sha256": "e54064a4cb8ccaed9dbb382251d2f42427e4982686a66c567856f438876203c8",
+      "dossier_doc_slots": [
+        [
+          1,
+          false,
+          "mod_doc"
+        ]
+      ]
     },
     {
       "path": "Kourovka1531AUniformLinearBoundForClass/Charge.lean",
@@ -99,12 +165,12 @@
     },
     {
       "path": "Kourovka1531AUniformLinearBoundForClass/NearLinearLie.lean",
-      "source_sha256": "2d3abadea505fba552b6c76fafb89c1d31518ef56646ae3d072ef9be812af10f",
-      "source_lines": 2805,
-      "reader_sha256": "2d3abadea505fba552b6c76fafb89c1d31518ef56646ae3d072ef9be812af10f",
-      "reader_lines": 2805,
+      "source_sha256": "028017f3785f4b1e8134675ffe87b85a2d536762f7f2646b11bbae4bfe37edd7",
+      "source_lines": 2806,
+      "reader_sha256": "028017f3785f4b1e8134675ffe87b85a2d536762f7f2646b11bbae4bfe37edd7",
+      "reader_lines": 2806,
       "summary": "Comments edited after the audit; Lean code unchanged.",
-      "dossier_sha256": "2006e38dc9ead8fd3d141c06edfc57107ed4fe6d519a35e0e3290aaad3016c89",
+      "dossier_sha256": "2d3abadea505fba552b6c76fafb89c1d31518ef56646ae3d072ef9be812af10f",
       "dossier_code_sha256": "8870f5c1d6548d3a9d720bdf75f3bf02a8d5c174de58440eeae8486f13c0e276",
       "dossier_doc_slots": [
         [
@@ -304,18 +370,19 @@
         ]
       ],
       "dossier_sha256s": [
+        "2d3abadea505fba552b6c76fafb89c1d31518ef56646ae3d072ef9be812af10f",
         "2006e38dc9ead8fd3d141c06edfc57107ed4fe6d519a35e0e3290aaad3016c89",
         "45e2cb8f30871c5a3f9e284af3c8a43d0fb8d813e4debae764375ab99dd88af0"
       ]
     },
     {
       "path": "Kourovka1531AUniformLinearBoundForClass/PGroupBounds.lean",
-      "source_sha256": "b0441ee215906d93f9093dff05a98d2f9b3b2e9c70df272871628d2dd7a2eee0",
-      "source_lines": 278,
-      "reader_sha256": "b0441ee215906d93f9093dff05a98d2f9b3b2e9c70df272871628d2dd7a2eee0",
-      "reader_lines": 278,
+      "source_sha256": "1b312922e4848d9d07fe5693ac77d4e6a3910b7d601115aab2c77df6ec650ccb",
+      "source_lines": 280,
+      "reader_sha256": "1b312922e4848d9d07fe5693ac77d4e6a3910b7d601115aab2c77df6ec650ccb",
+      "reader_lines": 280,
       "summary": "Comments edited after the audit; Lean code unchanged.",
-      "dossier_sha256": "dbf6eb5423bb9b1845711e16b4af593721255200f0742f74edbbe81cedbbd60b",
+      "dossier_sha256": "b0441ee215906d93f9093dff05a98d2f9b3b2e9c70df272871628d2dd7a2eee0",
       "dossier_code_sha256": "274366422a39b2fd54b103eabf495b275ed5809c53aa35f10d13e57b373af503",
       "dossier_doc_slots": [
         [
@@ -365,18 +432,19 @@
         ]
       ],
       "dossier_sha256s": [
+        "b0441ee215906d93f9093dff05a98d2f9b3b2e9c70df272871628d2dd7a2eee0",
         "dbf6eb5423bb9b1845711e16b4af593721255200f0742f74edbbe81cedbbd60b",
         "5883861c3ef90ca178cc9f2869a244524df2e5015d4722a596cce7ec7474f672"
       ]
     },
     {
       "path": "Kourovka1531AUniformLinearBoundForClass/PGroupBridge.lean",
-      "source_sha256": "d023556e33d7e62a336cb891e6ba43ba978edf826001d33286328bc7353231f5",
-      "source_lines": 2984,
-      "reader_sha256": "d023556e33d7e62a336cb891e6ba43ba978edf826001d33286328bc7353231f5",
-      "reader_lines": 2984,
+      "source_sha256": "e0b5ad6d98a63a7513ee5613e771ba6ac6c02c54eb8d7961a1b82cdbc3d66df8",
+      "source_lines": 2986,
+      "reader_sha256": "e0b5ad6d98a63a7513ee5613e771ba6ac6c02c54eb8d7961a1b82cdbc3d66df8",
+      "reader_lines": 2986,
       "summary": "Comments edited after the audit; Lean code unchanged.",
-      "dossier_sha256": "a31321049c8ff91b84c6809ddd502389c43937f6514e76bcead35dc2a47130e4",
+      "dossier_sha256": "d023556e33d7e62a336cb891e6ba43ba978edf826001d33286328bc7353231f5",
       "dossier_code_sha256": "ae089c82aea5c3cb67909e2fc08c740c557f48e3d7a35802e944ab02ef9a73ae",
       "dossier_doc_slots": [
         [
@@ -721,18 +789,19 @@
         ]
       ],
       "dossier_sha256s": [
+        "d023556e33d7e62a336cb891e6ba43ba978edf826001d33286328bc7353231f5",
         "a31321049c8ff91b84c6809ddd502389c43937f6514e76bcead35dc2a47130e4",
         "94de9f95d381e360a5c84231bbf6356e29883e8a2e4dd0c2cdebd6434ec61ad5"
       ]
     },
     {
       "path": "Kourovka1531AUniformLinearBoundForClass/PGroupSqrtLog.lean",
-      "source_sha256": "ccaf59b6c2863ebf319160737a5bd28c5992a8818b9172a6712c13ed85fee3af",
-      "source_lines": 58,
-      "reader_sha256": "ccaf59b6c2863ebf319160737a5bd28c5992a8818b9172a6712c13ed85fee3af",
-      "reader_lines": 58,
+      "source_sha256": "40b991fb56373ae7ec2017e3de8b10d4abd71ed982aaf1a1c3f38bb66f41b567",
+      "source_lines": 59,
+      "reader_sha256": "40b991fb56373ae7ec2017e3de8b10d4abd71ed982aaf1a1c3f38bb66f41b567",
+      "reader_lines": 59,
       "summary": "Comments edited after the audit; Lean code unchanged.",
-      "dossier_sha256": "1af0c8853adcc37dfcbaa25ed40590572a6ba6abf625f7533eedd915c7f41e25",
+      "dossier_sha256": "ccaf59b6c2863ebf319160737a5bd28c5992a8818b9172a6712c13ed85fee3af",
       "dossier_code_sha256": "8b3e942ba10f4baca256e616cb875d058e5a338ec9d08dc9d45b6f739d684221",
       "dossier_doc_slots": [
         [
@@ -745,16 +814,37 @@
           false,
           "decl_doc"
         ]
+      ],
+      "dossier_sha256s": [
+        "ccaf59b6c2863ebf319160737a5bd28c5992a8818b9172a6712c13ed85fee3af",
+        "1af0c8853adcc37dfcbaa25ed40590572a6ba6abf625f7533eedd915c7f41e25"
+      ]
+    },
+    {
+      "path": "Kourovka1531AUniformLinearBoundForClass/QuarterSquare.lean",
+      "source_sha256": "583f09b8164950b985f929de116d1ecf71e5c5f31e446630d9d647b210084254",
+      "source_lines": 92,
+      "reader_sha256": "583f09b8164950b985f929de116d1ecf71e5c5f31e446630d9d647b210084254",
+      "reader_lines": 92,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "6a30bfbb1fc817fe89ee17b5ebf7eb099918ef1f47c3b89ef6b85a0d133ec201",
+      "dossier_code_sha256": "a085e921bb3ccf1c51bcc14c3661a0ce34c92adacff5eba70a4b77229e9dc316",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
       ]
     },
     {
       "path": "Kourovka1531AUniformLinearBoundForClass/RecordsLie.lean",
-      "source_sha256": "681c008765d06ab91a71069aaa2d20cf93e8e1ded3a287d7088344995591476f",
-      "source_lines": 2845,
-      "reader_sha256": "681c008765d06ab91a71069aaa2d20cf93e8e1ded3a287d7088344995591476f",
-      "reader_lines": 2845,
+      "source_sha256": "29da1fefcbf800f12821af482775cde53ccabfd6008b0280cdcc7f78597ec516",
+      "source_lines": 2846,
+      "reader_sha256": "29da1fefcbf800f12821af482775cde53ccabfd6008b0280cdcc7f78597ec516",
+      "reader_lines": 2846,
       "summary": "Comments edited after the audit; Lean code unchanged.",
-      "dossier_sha256": "c23579d75f575f23de923fae64d7a5f5acaa920186208e8af029ab9fcabce93a",
+      "dossier_sha256": "681c008765d06ab91a71069aaa2d20cf93e8e1ded3a287d7088344995591476f",
       "dossier_code_sha256": "4153402185d534ead719d9cc7ce75c083dc6b4a2ff8474dc6ddc747dd66cb228",
       "dossier_doc_slots": [
         [
@@ -959,6 +1049,7 @@
         ]
       ],
       "dossier_sha256s": [
+        "681c008765d06ab91a71069aaa2d20cf93e8e1ded3a287d7088344995591476f",
         "c23579d75f575f23de923fae64d7a5f5acaa920186208e8af029ab9fcabce93a",
         "fca808cffc594b865629005fc29d83b183fd746e3f74d854294d720de4bf5da7"
       ]
@@ -1007,12 +1098,12 @@
     },
     {
       "path": "Kourovka1531AUniformLinearBoundForClass/SqrtLogCore.lean",
-      "source_sha256": "73ef072eb4a479be6b5f891d088b4b42abc62242faa5c4abe22232f267c22053",
-      "source_lines": 318,
-      "reader_sha256": "73ef072eb4a479be6b5f891d088b4b42abc62242faa5c4abe22232f267c22053",
-      "reader_lines": 318,
+      "source_sha256": "441abc0a85dbf9056638bfd949d50a4c68b3feb9b0f2bb2687a5659ee76a1084",
+      "source_lines": 320,
+      "reader_sha256": "441abc0a85dbf9056638bfd949d50a4c68b3feb9b0f2bb2687a5659ee76a1084",
+      "reader_lines": 320,
       "summary": "Comments edited after the audit; Lean code unchanged.",
-      "dossier_sha256": "9a4b1095e95f8247d4939f16be5911df7485938576a45236a04435eebd2afab4",
+      "dossier_sha256": "73ef072eb4a479be6b5f891d088b4b42abc62242faa5c4abe22232f267c22053",
       "dossier_code_sha256": "5dfa834286a370da69483a136ca81eac5499a1f927aea57c5e6ea44cdd46d6be",
       "dossier_doc_slots": [
         [
@@ -1095,6 +1186,10 @@
           false,
           "mod_doc"
         ]
+      ],
+      "dossier_sha256s": [
+        "73ef072eb4a479be6b5f891d088b4b42abc62242faa5c4abe22232f267c22053",
+        "9a4b1095e95f8247d4939f16be5911df7485938576a45236a04435eebd2afab4"
       ]
     },
     {
@@ -1156,12 +1251,12 @@
     },
     {
       "path": "Kourovka1531AUniformLinearBoundForClass/SqrtLogDefs.lean",
-      "source_sha256": "c9e9583059b6a2dc6d0fa06ede69930773be26e955321c74a08c4bcda39e3b71",
-      "source_lines": 87,
-      "reader_sha256": "c9e9583059b6a2dc6d0fa06ede69930773be26e955321c74a08c4bcda39e3b71",
-      "reader_lines": 87,
+      "source_sha256": "9dbdc3958b6de09425559ab348d56b19d596308698667f00a84b9ae288302c48",
+      "source_lines": 88,
+      "reader_sha256": "9dbdc3958b6de09425559ab348d56b19d596308698667f00a84b9ae288302c48",
+      "reader_lines": 88,
       "summary": "Comments edited after the audit; Lean code unchanged.",
-      "dossier_sha256": "6c7333072bdfab5dc716f49ad4004fd5b6172b4329e497ba576d56c588e7cc0b",
+      "dossier_sha256": "c9e9583059b6a2dc6d0fa06ede69930773be26e955321c74a08c4bcda39e3b71",
       "dossier_code_sha256": "6579aa829aa8376569e29679787e83748e982860cd61e776e66fc4c48d851832",
       "dossier_doc_slots": [
         [
@@ -1249,6 +1344,10 @@
           false,
           "decl_doc"
         ]
+      ],
+      "dossier_sha256s": [
+        "c9e9583059b6a2dc6d0fa06ede69930773be26e955321c74a08c4bcda39e3b71",
+        "6c7333072bdfab5dc716f49ad4004fd5b6172b4329e497ba576d56c588e7cc0b"
       ]
     },
     {
@@ -1290,12 +1389,12 @@
     },
     {
       "path": "Kourovka1531AUniformLinearBoundForClass/SqrtLogForest.lean",
-      "source_sha256": "23b4b5dac94d297bfbf89cf8ea81d95b14205f5cbe96a43362ae17c6b44e38e0",
-      "source_lines": 510,
-      "reader_sha256": "23b4b5dac94d297bfbf89cf8ea81d95b14205f5cbe96a43362ae17c6b44e38e0",
-      "reader_lines": 510,
+      "source_sha256": "2330644d2042ddc89d6859df5a9db8562491cecc36afac659676ea61ecf0a171",
+      "source_lines": 512,
+      "reader_sha256": "2330644d2042ddc89d6859df5a9db8562491cecc36afac659676ea61ecf0a171",
+      "reader_lines": 512,
       "summary": "Comments edited after the audit; Lean code unchanged.",
-      "dossier_sha256": "15240376a98b0d7a5dceee9d8b755923474e07382a3881ab5839149cbeabe5f6",
+      "dossier_sha256": "23b4b5dac94d297bfbf89cf8ea81d95b14205f5cbe96a43362ae17c6b44e38e0",
       "dossier_code_sha256": "3de8ea43296ef4ab2d3581f0ee47de43f16ac6efddd249681c791225c41bfa82",
       "dossier_doc_slots": [
         [
@@ -1378,6 +1477,10 @@
           false,
           "mod_doc"
         ]
+      ],
+      "dossier_sha256s": [
+        "23b4b5dac94d297bfbf89cf8ea81d95b14205f5cbe96a43362ae17c6b44e38e0",
+        "15240376a98b0d7a5dceee9d8b755923474e07382a3881ab5839149cbeabe5f6"
       ]
     },
     {
@@ -1424,12 +1527,12 @@
     },
     {
       "path": "Kourovka1531AUniformLinearBoundForClass/SqrtLogLie.lean",
-      "source_sha256": "f1eadf02730e7aeaddac4d2d8178e405619690764ab0bbcd45ad13ccde12a69e",
+      "source_sha256": "5adc3ead24052167dbfb50967e81991fef6c3501b48d9a22082db1491e87e090",
       "source_lines": 72,
-      "reader_sha256": "f1eadf02730e7aeaddac4d2d8178e405619690764ab0bbcd45ad13ccde12a69e",
+      "reader_sha256": "5adc3ead24052167dbfb50967e81991fef6c3501b48d9a22082db1491e87e090",
       "reader_lines": 72,
       "summary": "Comments edited after the audit; Lean code unchanged.",
-      "dossier_sha256": "8db8e05f486f7a12dc67c0f3f3a75f0958215f2ee40e362b73a9621afd7bb21e",
+      "dossier_sha256": "f1eadf02730e7aeaddac4d2d8178e405619690764ab0bbcd45ad13ccde12a69e",
       "dossier_code_sha256": "2f191009368552958cfa36c7f3e63f1e6a48e50c4d763cf4e0013794c4d27586",
       "dossier_doc_slots": [
         [
@@ -1444,6 +1547,7 @@
         ]
       ],
       "dossier_sha256s": [
+        "f1eadf02730e7aeaddac4d2d8178e405619690764ab0bbcd45ad13ccde12a69e",
         "8db8e05f486f7a12dc67c0f3f3a75f0958215f2ee40e362b73a9621afd7bb21e",
         "9425fca92c2559d03c96d8ba7c97d76e241ca31b659d8ee8b237c47aa0aa0505"
       ]
@@ -1691,12 +1795,12 @@
     },
     {
       "path": "Kourovka1531AUniformLinearBoundForClass/SqrtLogTerm.lean",
-      "source_sha256": "853a6caa9c0ea5202900e6a4d92c7938e8e30286a999bc352cfbad8bcb0403bc",
-      "source_lines": 447,
-      "reader_sha256": "853a6caa9c0ea5202900e6a4d92c7938e8e30286a999bc352cfbad8bcb0403bc",
-      "reader_lines": 447,
+      "source_sha256": "1b9a8f214a5fbfcf3a2e4454fbe2aac29394532d62f9d27b54909bc1bfe56652",
+      "source_lines": 448,
+      "reader_sha256": "1b9a8f214a5fbfcf3a2e4454fbe2aac29394532d62f9d27b54909bc1bfe56652",
+      "reader_lines": 448,
       "summary": "Comments edited after the audit; Lean code unchanged.",
-      "dossier_sha256": "213620dd080b1648f3f9bb20b0b424d2c0d3e663f2813969460878ed1a981c10",
+      "dossier_sha256": "853a6caa9c0ea5202900e6a4d92c7938e8e30286a999bc352cfbad8bcb0403bc",
       "dossier_code_sha256": "f22557baed4755d53d97ee3a0ded9101c0e26f220318df55846c02c92e9c257b",
       "dossier_doc_slots": [
         [
@@ -1769,6 +1873,10 @@
           false,
           "mod_doc"
         ]
+      ],
+      "dossier_sha256s": [
+        "853a6caa9c0ea5202900e6a4d92c7938e8e30286a999bc352cfbad8bcb0403bc",
+        "213620dd080b1648f3f9bb20b0b424d2c0d3e663f2813969460878ed1a981c10"
       ]
     },
     {
@@ -1835,12 +1943,12 @@
     },
     {
       "path": "Kourovka1531AUniformLinearBoundForClass/SubexpFiveLie.lean",
-      "source_sha256": "1c253ea59853eb7ff2a525179594b4e8fd50ab53beaaea555f3434495a887c4e",
+      "source_sha256": "4c754bb0b8209811b7558029a177da125a7d14117369fc313343b89e2e46fb66",
       "source_lines": 2821,
-      "reader_sha256": "1c253ea59853eb7ff2a525179594b4e8fd50ab53beaaea555f3434495a887c4e",
+      "reader_sha256": "4c754bb0b8209811b7558029a177da125a7d14117369fc313343b89e2e46fb66",
       "reader_lines": 2821,
       "summary": "Comments edited after the audit; Lean code unchanged.",
-      "dossier_sha256": "6f1a11b273eb6fdd4988dcdac1f411533aee81fd46eed4f0d49547ab335d6599",
+      "dossier_sha256": "1c253ea59853eb7ff2a525179594b4e8fd50ab53beaaea555f3434495a887c4e",
       "dossier_code_sha256": "fe0aaa6918aa2bc09125bdd0b6a25f45f4a4a0a4ea6f168e7d0d5b25f81293b6",
       "dossier_doc_slots": [
         [
@@ -1915,18 +2023,19 @@
         ]
       ],
       "dossier_sha256s": [
+        "1c253ea59853eb7ff2a525179594b4e8fd50ab53beaaea555f3434495a887c4e",
         "6f1a11b273eb6fdd4988dcdac1f411533aee81fd46eed4f0d49547ab335d6599",
         "b7e38271ec49043a63bae105fbbe06220888d99dc6a177f4cc2eed89acce2846"
       ]
     },
     {
       "path": "Kourovka1531AUniformLinearBoundForClass/SubexpLie.lean",
-      "source_sha256": "355a8c412e56aba4045483b9e9a254fc09b8da17562b354aaa8e0d80cde660fa",
-      "source_lines": 3880,
-      "reader_sha256": "355a8c412e56aba4045483b9e9a254fc09b8da17562b354aaa8e0d80cde660fa",
-      "reader_lines": 3880,
+      "source_sha256": "1a0f11918570626d8c8607f0425234a6a42ddb83d438b6ab5211828345a6fe65",
+      "source_lines": 3877,
+      "reader_sha256": "1a0f11918570626d8c8607f0425234a6a42ddb83d438b6ab5211828345a6fe65",
+      "reader_lines": 3877,
       "summary": "Comments edited after the audit; Lean code unchanged.",
-      "dossier_sha256": "827c93157ef24df7e97615c3639c469a9b6ee4921b9d0a39fab2ec294b55417b",
+      "dossier_sha256": "355a8c412e56aba4045483b9e9a254fc09b8da17562b354aaa8e0d80cde660fa",
       "dossier_code_sha256": "3447d401a95e9a988fae2492e28a5d586b7bb31e8fb97f1b8b9ead78ee5dbf70",
       "dossier_doc_slots": [
         [
@@ -2256,18 +2365,19 @@
         ]
       ],
       "dossier_sha256s": [
+        "355a8c412e56aba4045483b9e9a254fc09b8da17562b354aaa8e0d80cde660fa",
         "827c93157ef24df7e97615c3639c469a9b6ee4921b9d0a39fab2ec294b55417b",
         "d2edd942342ae0ac1b7872d0ad532420dd19ae53f48a774c617db3fac28f89fc"
       ]
     },
     {
       "path": "Kourovka1531AUniformLinearBoundForClass/ThreeHalvesLie.lean",
-      "source_sha256": "7c1a3f5885f51ce0d42c54cc2bb842b9fcee17a294d1d54647285fdeb87be369",
+      "source_sha256": "d33c2b55fb64de0a084b595107bb3cdad0c38a7f1d1fd29ab7fd4da8cee189fb",
       "source_lines": 3096,
-      "reader_sha256": "7c1a3f5885f51ce0d42c54cc2bb842b9fcee17a294d1d54647285fdeb87be369",
+      "reader_sha256": "d33c2b55fb64de0a084b595107bb3cdad0c38a7f1d1fd29ab7fd4da8cee189fb",
       "reader_lines": 3096,
       "summary": "Comments edited after the audit; Lean code unchanged.",
-      "dossier_sha256": "d30ab1c08f5572fae0c96917ebc25f550ebcda0f3dc868779f4db61697ad18cf",
+      "dossier_sha256": "7c1a3f5885f51ce0d42c54cc2bb842b9fcee17a294d1d54647285fdeb87be369",
       "dossier_code_sha256": "d19266546405b691ca9d2f40bebc21023125cebb49093d5899a5640155ab0b55",
       "dossier_doc_slots": [
         [
@@ -2457,39 +2567,40 @@
         ]
       ],
       "dossier_sha256s": [
+        "7c1a3f5885f51ce0d42c54cc2bb842b9fcee17a294d1d54647285fdeb87be369",
         "d30ab1c08f5572fae0c96917ebc25f550ebcda0f3dc868779f4db61697ad18cf",
         "dcb94adc499feb8ebe5f59a0f7e77560da923ebb163abb0ab5015a03f9e2e74d"
       ]
     },
     {
       "path": "Kourovka1531AUniformLinearBoundForClass/fidelity-packet-record.json",
-      "source_sha256": "061e7947ebfff5b3bf80d481d3ca206454d5302f2306cde8b949f63a25b2497b",
+      "source_sha256": "e7254bdfab4cf846ab4cf08b6ffbb2955e41db409b191de89b625dfa7757f918",
       "source_lines": 42,
-      "reader_sha256": "9bf793e8650b1d8204f7c375f6a9169eed7c7eadf9778f215e532081e9baa2b2",
+      "reader_sha256": "4cfb1f8218e0f9e6ac6ab058138d4fffbdd1d7c2c7bef6b4ed639afc6fa81c18",
       "reader_lines": 37,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "Kourovka1531AUniformLinearBoundForClass/fidelity.json",
-      "source_sha256": "c21a2e582e0d43efb6107d1d5bae3e8cdaf2234f5fae67d6ae46601d73056d77",
-      "source_lines": 173,
-      "reader_sha256": "a442aaa4fde1598a0e8c20e5d1986bb7a44ee5f3d3d543509823fefdf41a9c18",
-      "reader_lines": 124,
-      "summary": "standalone reader metadata export; shipped source digests recomputed"
+      "source_sha256": "051ab037fcb6b2ad56389d34f5d693e8aba9fcfdd7e6238520d398344335d830",
+      "source_lines": 128,
+      "reader_sha256": "0c9c3393e4f61f9de0e02f7b60bbae8c8a0ae963c0ccff1c5ede582bf1b3d1c6",
+      "reader_lines": 110,
+      "summary": "standalone reader metadata export"
     },
     {
       "path": "Kourovka1531AUniformLinearBoundForClass/receipt.json",
-      "source_sha256": "a3b802876d08b4cc7c180cd1542548539e0d13edfc2af599159825210a0497d0",
-      "source_lines": 5024,
-      "reader_sha256": "dae7d1e805abcf909b615bee95b2c307353fd53a183638db6b4f04ce15ceaa21",
+      "source_sha256": "5dfabe89eb39e04157044f0029e87b2ef9dccd534c22d53a50d32d0215fef770",
+      "source_lines": 5058,
+      "reader_sha256": "7358f943d0d04d92b6b06483164cfe3f46bc90a724bb5dbd73bf236b48639127",
       "reader_lines": 4901,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "README.md",
-      "source_sha256": "685cbfc969d85a2c0695ac4bb6a7dcebc0303955c5a54866091464694818fb51",
+      "source_sha256": "9f00b2a891a84e9163a134292aa9159b0c5c90f0aa28659fe63c2fb93d85db1f",
       "source_lines": 87,
-      "reader_sha256": "95ea49e27bea2bdc5713d94dd66e502de1260e3bceddc8bd9f6acb3f79783f62",
+      "reader_sha256": "056f2c5e47262f407411132b1af2174e00890e546800cb5b2bebf1565d95cf43",
       "reader_lines": 89,
       "summary": "reader checksum note added"
     },
@@ -2512,10 +2623,10 @@
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "713cd78599cd3e3fb326a35c5587302db10369f9a4a803e95e72db944911f320",
-      "source_lines": 391,
-      "reader_sha256": "da45fcbfc8c7f223d56f2d94487250fb32ea24d95a9a2f64d23ac488790bccf2",
-      "reader_lines": 364,
+      "source_sha256": "1b46defa0965309039776517d910468f1c3729453aca3c51e6d4e95950f0504e",
+      "source_lines": 399,
+      "reader_sha256": "76ff73d33173f13d3b0ef102d15c419909c6f975126dafbfcb9e4e71392776cb",
+      "reader_lines": 372,
       "summary": "standalone reader metadata export"
     }
   ]

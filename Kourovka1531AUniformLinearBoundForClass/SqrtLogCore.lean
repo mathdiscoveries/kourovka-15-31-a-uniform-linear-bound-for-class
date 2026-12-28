@@ -13,8 +13,10 @@ public import Kourovka1531AUniformLinearBoundForClass.SqrtLogHalve
 /-!
 # Core transport contradiction: averaging, halving and the forest bound
 
-Given the terminal and path counts (`hterm`, `hpath`) over the index space
-`V = idxSpace (dD n) 1 (8A)`, `core_contra` derives `False`:
+Let `n ≥ 1`, `A ≥ 8` and `2n ≤ 2^(A*A)`, let every letter have at most `n` active output degrees,
+and let `st0` be a stage state with `c0 n A ≤ st0.k` (written `k₀` below). From the terminal and
+path counts (`hterm`, `hpath`) over the index space `V = idxSpace (dD n) 1 (8A)`, `core_contra`
+derives `False`:
 
 1. averaging over `V` picks `v` whose bad letters (terminal or path event) carry at most
    `2 k₀ / 2^(4A-5)` slot marks;

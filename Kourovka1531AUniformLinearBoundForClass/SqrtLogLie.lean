@@ -22,7 +22,7 @@ With `A = max(8, ⌈√(log₂ (2n))⌉)` this is `c ≤ n · exp(O(√(log n)))
 (asymptotic corollary remark; not a Lean statement).
 
 Proof: a word of length `≥ n · 2^(19A) ≥ c₀` gives an initial stage state; the terminal count
-(`SqrtLogTerm.term_count`, §2) and the path count (`SqrtLogPath.path_count`, §3) bound the bad
+(`SqrtLog.term_count`, §2) and the path count (`SqrtLog.path_count`, §3) bound the bad
 index vectors of every letter, and `core_contra` (§4: averaging, forest bound, halving) turns
 those bounds into a contradiction.
 

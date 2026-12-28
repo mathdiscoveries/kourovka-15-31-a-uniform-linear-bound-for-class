@@ -17,9 +17,11 @@ public import Mathlib.Tactic.NormNum
 /-!
 End-to-end pure-kernel Lean 4 finite p-group class bounds (Kourovka 15.31):
 
-Wires `PGroupBridge.lean` (`SmallGenerators p n S` from `Spec.lean` -> `GradedLieRing d`
-with full-support nonzero left-normed word of length `Group.nilpotencyClass G` and
-per-generator active output budgets `|H_b| ≤ n`) directly to:
+For a group of positive class, `PGroupBridge.pgroup_to_gradedLieRing` turns
+`SmallGenerators p n S` (from `Spec.lean`) into a `GradedLieRing d` with a full-support nonzero
+left-normed word of length `Group.nilpotencyClass G` and per-generator active output budgets
+`|H_b| ≤ n`. Class zero is handled directly. The word-length bounds of the following modules
+then give, for natural numbers `n` and `A`:
   1. `ThreeHalvesLie.lean` (3/2-power bound):
        `(Group.nilpotencyClass G) ^ 2 ≤ 1024 * n ^ 3`   (`c ≤ 32 n^(3/2)`)
   2. `NearLinearLie.lean` (near-linear bound):

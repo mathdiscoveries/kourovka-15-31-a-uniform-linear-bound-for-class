@@ -182,8 +182,9 @@ theorem cDeg_proj_word {d : Nat} (w : List (Fin d)) (inB : Fin d → Bool) :
       rw [hu, cDeg_zero]
       simp [hx]
 
-/-- Content-graded alternating Lie ring on d generators.
-    Valid over any field of any characteristic (including char 2) and over Z. -/
+/-- Alternating Lie ring with `d` distinguished elements `gen b` and, for each content
+    `α`, an additive subgroup `hasContent α`. The bracket adds contents. The distinguished
+    elements need not generate the ring, and no direct sum decomposition is required. -/
 structure GradedLieRing (d : Nat) where
   A : Type
   zero : A
@@ -244,7 +245,7 @@ theorem add_ne_zero_elim {x y : L.A} (h : L.add x y ≠ L.zero) :
 theorem neg_ne_zero {x : L.A} (h : L.neg x ≠ L.zero) : x ≠ L.zero := by
   intro hx; apply h; rw [hx, L.neg_zero]
 
-/-- Active output content of generator b: α ∈ H_b iff [A_{α - e_b}, b] ≠ 0. -/
+/-- Active output content of generator b: α ∈ H_b iff 1 ≤ α b and [A_{α - e_b}, gen b] ≠ 0. -/
 def ActiveOutput (b : Fin d) (α : Content d) : Prop :=
   ∃ x : L.A, L.hasContent (cSub α (cUnit b)) x ∧ 1 ≤ α b ∧ L.br x (L.gen b) ≠ L.zero
 
@@ -716,8 +717,9 @@ theorem slide_max_factor {d : Nat} (L : GradedLieRing d)
   rw [hval_eq r hr, ← hval_eq r0 hr0]
   exact hnz0
 
-/-- Existence of a maximal-weight factor U (as a left-normed comb) and external
-    single-letter list W with nonzero evaluation at every placement r <= W.length. -/
+/-- Sliding step: a comb factor U and external letters W that together have the content of
+    wInt, with nonzero evaluation at every placement r <= W.length. The proof takes U of
+    maximal weight; the conclusion does not record that. -/
 theorem exists_sliding_comb {d : Nat} (L : GradedLieRing d)
     (P0 : L.A) (wInt S0 : List (Fin d)) (hne : wInt ≠ [])
     (hnz : actLetters L (actLetters L P0 wInt) S0 ≠ L.zero) :
@@ -868,10 +870,8 @@ theorem supportedOn_mono {d : Nat} {p q : Fin d → Bool} {α : Content d}
       - intermediate element P' of content cAdd cP cL,
       - suffix S' such that actLetters L (L.br P' (U_rem.eval L)) S' ≠ 0,
         where U_rem = combFrom (leaf b0) (bs.take (bs.length - h)).
-    Moreover, if h < bs.length, one further peeling step on b = bs[bs.length - 1 - h]
-    produces an ActiveOutput of b at EITHER:
-      - Left:  cAdd (cAdd cP cL) (cUnit b)       (degree = cDeg cP + cDeg cL + 1), OR
-      - Right: cSub (cAdd cP U.content) cR        (degree = cDeg cP + U.weight - cDeg cR). -/
+    The separate lemma `peel_step_activeOutput` peels one further letter to obtain an
+    active output. -/
 theorem peel_induction {d : Nat} (L : GradedLieRing d)
     (b0 : Fin d) (bs : List (Fin d)) :
     ∀ (h : Nat), h ≤ bs.length →
@@ -950,7 +950,7 @@ theorem peel_induction {d : Nat} (L : GradedLieRing d)
         exact hbr
 
 /-- One peeling step at depth h < bs.length directly yields an ActiveOutput of
-    b = bs[bs.length - 1 - h] on EITHER Left (P + cL + e_b) OR Right (P + U.content - cR). -/
+    b = bs[bs.length - 1 - h] on EITHER Left (cP + cL + e_b) OR Right (cP + U.content - cR). -/
 theorem peel_step_activeOutput {d : Nat} (L : GradedLieRing d)
     (b0 : Fin d) (bs : List (Fin d)) (h : Nat) (hlt : h < bs.length)
     (cP : Content d) (P : L.A) (S : List (Fin d))
@@ -3064,7 +3064,7 @@ theorem three_halves_interval_bound {d : Nat} (L : GradedLieRing d) (n : Nat)
   omega
 
 /-- End-to-end pure-kernel Lean 4 3/2-power Lie class bound:
-    In any content-graded Lie ring with d generators whose active output content sets
+    In any content-graded Lie ring L : GradedLieRing d whose active output content sets
     satisfy |H_b| <= n (hRank, n >= 1), any nonzero left-normed word using all d generators
     has length c satisfying
       c^2 <= 1024 * n^3   (i.e. c <= 32 * n^(3/2)). -/
