@@ -22,14 +22,14 @@ A program below also reads records of how the paper was made. We do not publish 
 
 - `compute.py` reads `inputs/lean/receipt.json`, of which the copy here differs, see Checksums
 
-These files belong to the edition 2026-12-27-v5 of the paper.
+These files belong to the edition 2026-12-27-v6 of the paper.
 
 ## Checksums
 
 `SHA256SUMS` lists every file here; check with `shasum -a 256 -c SHA256SUMS`. These files are copies that differ from the originals the paper was built with:
 
 - `inputs/lean/receipt.json`: the record as the Lean package here holds it. SHA-256 of the original: `a3b802876d08b4cc7c180cd1542548539e0d13edfc2af599159825210a0497d0`; of this copy: `dae7d1e805abcf909b615bee95b2c307353fd53a183638db6b4f04ce15ceaa21`.
-- `numbers.json`: the name of the file format is neutral and notes of the build are left out. SHA-256 of the original: `4338a7cc97a14810316987e4ecc970ded38f64d3d8decbdb5b28a5022eb72405`; of this copy: `796d4cacfbb4449b40e814ae7e9b09741134e97b6565bca6c82f557e4578ea94`.
+- `numbers.json`: the name of the file format is neutral and notes of the build are left out. SHA-256 of the original: `b9dede89acc279d7aee55551ec1584fb7322e4310ffea31172c5513839bdc7fa`; of this copy: `d9fc5ee1681afb183c40e38520febfc68aa850e2fba9e373c0c7b5e9b8eccf9e`.
 - `ouropen_emit.py`: internal names in comments and messages are neutral, and the output always goes beside the script. SHA-256 of the original: `f5a947a8a647e84e2a21dee47c8337de977d36fbbb3e87255c241f7c8753f99d`; of this copy: `941c61859267edf4387ad4a1dba83687dce4241a965b7f071ce4a191ed51f254`.
-- `receipt.json`: the record as the Lean package here holds it. SHA-256 of the original: `01583ad759a7f67fbc1cf6b70442bb4c9800c718c7b2d2c25c7c904502b87132`; of this copy: `dae7d1e805abcf909b615bee95b2c307353fd53a183638db6b4f04ce15ceaa21`.
+- `receipt.json`: the record as the Lean package here holds it. SHA-256 of the original: `ecb697b32fe2d3c6574b01bcceb0d0bcc2c9f6a5e937b5fe006f0106ace7333f`; of this copy: `dae7d1e805abcf909b615bee95b2c307353fd53a183638db6b4f04ce15ceaa21`.
 - `trust-boundary.json`: internal keys are left out and files are named as they lie in this folder; the checksums inside it are those of the originals. SHA-256 of the original: `3ea418ba8fe5526d7c98f4dc033d1d4d068421ecf09407d5cd7cde22be403b99`; of this copy: `0a3de717eb5baca69e46b33ff6b8b14ae551ad1bfac37478c9e75c5e27d1edb4`.
