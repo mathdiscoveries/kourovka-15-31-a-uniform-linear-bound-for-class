@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 type: software
 message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below."
-title: "Partial Sub-Quadratic Nilpotency Class Bounds from Generator Breadth (Kourovka 15.31)"
+title: "Partial sub-quadratic class bounds from generator breadth (Kourovka 15.31)"
 authors:
   - family-names: "Hughes"
     given-names: "Tyler B."
