@@ -120,7 +120,7 @@ theorem core_unsel_mono {d : Nat} (sel : Fin d → Bool) (α β : Content d)
   show (if sel c = true then 0 else α c) ≤ (if sel c = true then 0 else β c)
   cases sel c <;> simp [h c]
 
-/-- The closing arithmetic of §4. -/
+/-- The closing arithmetic of the transport proof in §3.5 of the paper. -/
 theorem core_arith (A n s fv k0 k8 bs sp : Nat) (hA : 8 ≤ A) (hn : 1 ≤ n) (hs : s ≤ fv)
     (hfv : fv * 2 ^ (4 * A - 5) ≤ 2 * k0) (hfor : bs ≤ 2 * 2 ^ (2 * A) * s)
     (hk0 : k0 ≤ 4 * k8) (hk8 : k8 = 1 + bs) (hsp : sp < k8) (h4n : 4 * n ≤ sp) : False := by

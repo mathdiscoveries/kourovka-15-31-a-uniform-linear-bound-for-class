@@ -11,7 +11,7 @@ public import Kourovka1531AUniformLinearBoundForClass.SqrtLogDefs
 # Counting lemmas for the TRANSPORT formalization (c < n 2^(19A))
 
 Pure list and Nat combinatorics used by the transport endpoint counts
-and the sibling-path counts of §3:
+and the sibling-path counts of §3.4 of the paper:
 
 * `leftEnd_sparse`, `rightEnd_sparse`: the left (right) endpoints of
   intervals `I` with `|I| ≤ Q |I ∩ T|` number at most `Q |T|` (greedy

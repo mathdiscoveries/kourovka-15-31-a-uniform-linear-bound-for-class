@@ -1,6 +1,6 @@
 {
   "schema": "reader-checksums-v1",
-  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that the audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does.",
+  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. The two digests of such a file belong to two stages. Audited: `dossier_sha256` is the digest at an earlier audit, before the comments were edited. Shipped: `reader_sha256` is the digest in the commit that holds this list, and `per_file_sha256` in `receipt.json`, which was issued again after those edits, gives the same one for each file it lists. The signature of the Lean code, `dossier_code_sha256`, is the same at both stages. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
   "files": [
     {
       "path": "CITATION.cff",
@@ -1098,9 +1098,9 @@
     },
     {
       "path": "Kourovka1531AUniformLinearBoundForClass/SqrtLogCore.lean",
-      "source_sha256": "441abc0a85dbf9056638bfd949d50a4c68b3feb9b0f2bb2687a5659ee76a1084",
+      "source_sha256": "637e01e3cbc5648802b44e5e257c9e2fef5b4e20728db737d1b1beaaff835071",
       "source_lines": 320,
-      "reader_sha256": "441abc0a85dbf9056638bfd949d50a4c68b3feb9b0f2bb2687a5659ee76a1084",
+      "reader_sha256": "637e01e3cbc5648802b44e5e257c9e2fef5b4e20728db737d1b1beaaff835071",
       "reader_lines": 320,
       "summary": "Comments edited after the audit; Lean code unchanged.",
       "dossier_sha256": "73ef072eb4a479be6b5f891d088b4b42abc62242faa5c4abe22232f267c22053",
@@ -1194,12 +1194,12 @@
     },
     {
       "path": "Kourovka1531AUniformLinearBoundForClass/SqrtLogCount.lean",
-      "source_sha256": "783a62321c87697e374e5edeb2b3db91913dc90161a1c3933ccb7dc9d392a940",
+      "source_sha256": "abb529922b7ca80c81b0d572d67fee3e6e2de6eded824a935a11619ebcb2bd9a",
       "source_lines": 359,
-      "reader_sha256": "783a62321c87697e374e5edeb2b3db91913dc90161a1c3933ccb7dc9d392a940",
+      "reader_sha256": "abb529922b7ca80c81b0d572d67fee3e6e2de6eded824a935a11619ebcb2bd9a",
       "reader_lines": 359,
       "summary": "Comments edited after the audit; Lean code unchanged.",
-      "dossier_sha256": "a834045b0eeb57978295a53cb2ccd19fef6aca270c3abe91dce8dac3f74a902f",
+      "dossier_sha256": "783a62321c87697e374e5edeb2b3db91913dc90161a1c3933ccb7dc9d392a940",
       "dossier_code_sha256": "9f2293177f4655b34e001790a79f556082d246a98eeac46804707cc0994757de",
       "dossier_doc_slots": [
         [
@@ -1247,6 +1247,10 @@
           false,
           "mod_doc"
         ]
+      ],
+      "dossier_sha256s": [
+        "783a62321c87697e374e5edeb2b3db91913dc90161a1c3933ccb7dc9d392a940",
+        "a834045b0eeb57978295a53cb2ccd19fef6aca270c3abe91dce8dac3f74a902f"
       ]
     },
     {
@@ -1527,9 +1531,9 @@
     },
     {
       "path": "Kourovka1531AUniformLinearBoundForClass/SqrtLogLie.lean",
-      "source_sha256": "5adc3ead24052167dbfb50967e81991fef6c3501b48d9a22082db1491e87e090",
+      "source_sha256": "20e29b0f60ef5ce94b3f7b962a988138b6e9b9d963f2376ba5b4b91d00b3ce9a",
       "source_lines": 72,
-      "reader_sha256": "5adc3ead24052167dbfb50967e81991fef6c3501b48d9a22082db1491e87e090",
+      "reader_sha256": "20e29b0f60ef5ce94b3f7b962a988138b6e9b9d963f2376ba5b4b91d00b3ce9a",
       "reader_lines": 72,
       "summary": "Comments edited after the audit; Lean code unchanged.",
       "dossier_sha256": "f1eadf02730e7aeaddac4d2d8178e405619690764ab0bbcd45ad13ccde12a69e",
@@ -2584,23 +2588,23 @@
       "path": "Kourovka1531AUniformLinearBoundForClass/fidelity.json",
       "source_sha256": "051ab037fcb6b2ad56389d34f5d693e8aba9fcfdd7e6238520d398344335d830",
       "source_lines": 128,
-      "reader_sha256": "0c9c3393e4f61f9de0e02f7b60bbae8c8a0ae963c0ccff1c5ede582bf1b3d1c6",
-      "reader_lines": 110,
-      "summary": "standalone reader metadata export"
+      "reader_sha256": "f82c45bb9cb155d13f074264e5cb85b77eb655a63a8990adc798a6499da738f8",
+      "reader_lines": 111,
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "Kourovka1531AUniformLinearBoundForClass/receipt.json",
-      "source_sha256": "5dfabe89eb39e04157044f0029e87b2ef9dccd534c22d53a50d32d0215fef770",
-      "source_lines": 5058,
-      "reader_sha256": "7358f943d0d04d92b6b06483164cfe3f46bc90a724bb5dbd73bf236b48639127",
-      "reader_lines": 4901,
+      "source_sha256": "685597877395ac83dda0cff46b7019ecb102946246dceaef43845815072d0de1",
+      "source_lines": 5075,
+      "reader_sha256": "0fc72841a9cfe0753a00590b36339956d640de31b7d8d3d0dba956e01c932f85",
+      "reader_lines": 4902,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "README.md",
       "source_sha256": "9f00b2a891a84e9163a134292aa9159b0c5c90f0aa28659fe63c2fb93d85db1f",
       "source_lines": 87,
-      "reader_sha256": "056f2c5e47262f407411132b1af2174e00890e546800cb5b2bebf1565d95cf43",
+      "reader_sha256": "600bdd1179984307efc54d7982a11b719a41c953010f9efe79922ec83f92e18f",
       "reader_lines": 89,
       "summary": "reader checksum note added"
     },
